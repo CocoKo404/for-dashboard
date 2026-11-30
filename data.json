@@ -1,6 +1,278 @@
 {
-  "updatedAt": "2026-11-30 03:28",
+  "updatedAt": "2026-11-30 09:31",
   "news": [
+    {
+      "id": "42703df8-2d23-813b-9a9f-ea099e249ac1",
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-11-30",
+      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+    },
+    {
+      "id": "42703df8-2d23-8174-9dd2-d5d55ee017df",
+      "title": "Jensen Huang’s Congressional Testimony Dominates Busy Week",
+      "summary": "We’ve got a lot of stuff happening this week. Salesforce and Snowflake both report quarterly earnings on Wednesday. Amazon Web Services kicks off its annual Reinvent customer conference in Las Vegas tomorrow, while Nvidia stages its annual Washington, D.C., version of its GTC customer conference fro",
+      "source": "The Information",
+      "publishTime": "2026-11-30",
+      "link": "https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week"
+    },
+    {
+      "id": "42703df8-2d23-8187-95bc-c4f67d711142",
+      "title": "PS5 版《GTA6》“错误代码 CE-108255-1”等崩溃情况持续发酵，索尼破例放宽游戏退款政策",
+      "summary": "IT之家 11 月 30 日消息，对于部分玩家而言，漫长等待《GTA 6》PS5 版发售的过程最终以失望告终。由于游戏持续崩溃，索尼 PlayStation Store 已开始为部分玩家办理退款。与 Steam 不同，PlayStation Store 用户很少能够获得数字版游戏退款。Valve 允许玩家在购买游戏后游玩不超过 2 小时、购买时间不超过 14 天的情况下申请退款。相比之下，索尼通常不允许玩家在数字版游戏开始下载后申请退款，不过即便如此，此次索尼已开始破例处理针对 《GTA6》的故障，向提出申请的玩家发放退款。IT之家注意到，导致《GTA6》游戏崩溃的种种错误原因中，最臭名昭著的",
+      "source": "IT之家",
+      "publishTime": "2026-11-30",
+      "link": "https://www.ithome.com/1/034/251.htm"
+    },
+    {
+      "id": "42703df8-2d23-8178-8f65-cfaf909b481b",
+      "title": "Linux 7.4 内核安全漏洞报告流程文档完成改写：建议新手一开始只提交一份",
+      "summary": "IT之家 11 月 30 日消息，就在 Linux 7.4-rc5 版本即将于今天晚些时候发布之前，一份关于内核安全漏洞报告流程的文档刚刚完成了改写。维利 · 塔罗（Willy Tarreau）重写了 security-bugs.rst 这份文档，内容说明什么情况算安全漏洞、如何为上流内核开发者准备安全漏洞报告、如何在找漏洞时负责任地使用 AI、如何确定应该联系哪位开发者或维护者，以及如何提交报告。文档还涉及漏洞披露与保密信息的处理，以及 CVE 编号的分配。其中大部分主题在原有的安全漏洞文档中已经有所涵盖，但此次全面改写是为了让文档不那么容易混淆，读起来更清楚。更新后的文档还建议首次提交报告",
+      "source": "IT之家",
+      "publishTime": "2026-11-30",
+      "link": "https://www.ithome.com/1/034/250.htm"
+    },
+    {
+      "id": "42703df8-2d23-81a7-9e23-d293975e2d72",
+      "title": "沉浸体验的代价：实测玩《GTA 6》时 DualSense 手柄仅撑 4.5 小时，Edge 版更短",
+      "summary": "IT之家 11 月 30 日消息，如果你在 PS5 上玩 《GTA 6》 时觉得手柄电量掉得特别快，这并不是手柄出了毛病。真正的原因是 Rockstar Games 把 DualSense 手柄的各种功能用得太充分了，为的是让整体游戏体验更好。在 Game Informer 近期做的测试中，一块充满电的标准版 DualSense 手柄在玩 《GTA 6》 时大约能撑四个半小时；价格更高的 DualSense Edge 表现更差，大约只有三小时四十分钟。报道提到，如果玩《影之刃零》等其他游戏，手柄的续航时间几乎是这两倍。当然，这些数字会因玩家而异，取决于手柄的使用年限、电池状态，以及玩家在游戏里",
+      "source": "IT之家",
+      "publishTime": "2026-11-30",
+      "link": "https://www.ithome.com/1/034/248.htm"
+    },
+    {
+      "id": "42703df8-2d23-815b-a1d6-e14c31002d7e",
+      "title": "销量惨淡怪评测者：《心之眼》开发商 Build a Rocket Boy 起诉游戏博主要求其支付赔偿金",
+      "summary": "IT之家 11 月 30 日消息，由《GTA》系列前制作人 Leslie Benzies 和 Mark Gerhard 共同持有、负责开发《MindsEye（心之眼）》的工作室 Build a Rocket Boy（BARB）如今已进入破产管理程序。然而，该公司始终认为游戏销量惨淡是各路评测者导致，因此试图起诉他们获取赔偿金。综合外媒 eurogamer 报道，Build a Rocket Boy 近期便起诉了英国 YouTube 博主 CyberBoi，指控其参与了一场旨在破坏《MindsEye》游戏声誉和商业表现的行动。对此，CyberBoi 于当地时间 11 月 29 日发表声明，明确否",
+      "source": "IT之家",
+      "publishTime": "2026-11-30",
+      "link": "https://www.ithome.com/1/034/249.htm"
+    },
+    {
+      "id": "42703df8-2d23-81ef-be6f-f89cd8a968b9",
+      "title": "返回舱成功着陆，神舟二十三号载人飞行任务取得圆满成功",
+      "summary": "IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 30 日 5 时 21 分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德 · 齐尚 · 阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。4 时 30 分，北京航天飞行控制中心通过地面测控站发出返回指令，神舟二十三号载人飞船轨道舱与返回舱成功分离。之后，飞船返回制动发动机点火，返回舱与推进舱分离，返回舱成功着陆，担负搜救回收任务的搜救分队及时发现目标并抵达着陆现场。返回舱舱门打开后，医监医保人员确认航天员身",
+      "source": "IT之家",
+      "publishTime": "2026-11-30",
+      "link": "https://www.ithome.com/1/034/246.htm"
+    },
+    {
+      "id": "42703df8-2d23-814e-8371-f2cd8426f352",
+      "title": "EA 曾秘密开发的《星球大战》开放世界游戏“Orca”曝光，项目最终被取消",
+      "summary": "IT之家 11 月 30 日消息，自沙特公共投资基金（PIF）、银湖资本（Silver Lake）和 Affinity Partners 宣布收购 EA 以来，该公司以提高运营效率为由取消了多款游戏项目，并在此过程中裁撤了不少开发团队成员。综合 Reddit 游戏爆料社区 r/GamingLeaksandRumours 近日流出的疑似实机演示视频显示，EA 此前曾秘密开发一款《星球大战》开放世界游戏，但该项目目前已经取消。IT之家注意到，该项目的画面和玩法与另一款《星球大战》开放世界游戏《星球大战：亡命之徒》有些相似，游戏枪战系统、角色移动方式以及整体氛围颇有韩 · 索罗（Han Solo）题",
+      "source": "IT之家",
+      "publishTime": "2026-11-30",
+      "link": "https://www.ithome.com/1/034/247.htm"
+    },
+    {
+      "id": "42703df8-2d23-81bf-ad45-c387b4bf332c",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "source": "TechCrunch",
+      "publishTime": "2026-11-30",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    },
+    {
+      "id": "42703df8-2d23-818d-88ae-eb8f893f4002",
+      "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $100",
+      "summary": "Many of Apple's best iPads are discounted for Black Friday, including $100 off on the latest iPad Mini.",
+      "source": "Wired",
+      "publishTime": "2026-11-30",
+      "link": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/"
+    },
+    {
+      "id": "42703df8-2d23-81a7-9b99-e9f04959ff73",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, inclu",
+      "source": "The Verge",
+      "publishTime": "2026-11-30",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    },
+    {
+      "id": "42703df8-2d23-8155-886c-de61792ace79",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "source": "TechCrunch",
+      "publishTime": "2026-11-30",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+    },
+    {
+      "id": "42703df8-2d23-8159-8ea6-fbc6ce10df9d",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
+      "source": "The Verge",
+      "publishTime": "2026-11-30",
+      "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review"
+    },
+    {
+      "id": "42703df8-2d23-81c9-ae28-d37def9ee31d",
+      "title": "The author of ‘The Anxious Generation’ shares 2 tips for parents figuring out their kids' screen time",
+      "summary": "Jonathan Haidt, a social psychologist, is among the parents who have rung the alarm about the effects of screens and social media on children.",
+      "source": "Business Insider",
+      "publishTime": "2026-11-30",
+      "link": "https://www.businessinsider.com/the-anxious-generation-author-jonathan-haidt-tips-children-screen-time-2026-11"
+    },
+    {
+      "id": "42703df8-2d23-8196-ab22-cf32521137dc",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t ",
+      "source": "The Verge",
+      "publishTime": "2026-11-30",
+      "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday"
+    },
+    {
+      "id": "42703df8-2d23-81e5-90e7-f36b6eeb504c",
+      "title": "Is the newsletter business slowing down?",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "source": "TechCrunch",
+      "publishTime": "2026-11-30",
+      "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+    },
+    {
+      "id": "42703df8-2d23-81cf-8f4c-ec278d91bd6b",
+      "title": "My grandmother and mother wore the same wedding dress from 1957. I'm the third generation to walk down the aisle in it.",
+      "summary": "I wore the same vintage wedding dress as my mother and grandmother. I altered this family heirloom to make it my own while preserving its history.",
+      "source": "Business Insider",
+      "publishTime": "2026-11-30",
+      "link": "https://www.businessinsider.com/three-generations-wearing-same-dress-wedding-day-grandma-mom-photos-2026-11"
+    },
+    {
+      "id": "42703df8-2d23-8100-a81e-e4ebd8c7c545",
+      "title": "Leopold Aschenbrenner’s next big AI bet: billions of robots",
+      "summary": "Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities.",
+      "source": "Business Insider",
+      "publishTime": "2026-11-30",
+      "link": "https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11"
+    },
+    {
+      "id": "42703df8-2d23-8103-99f6-d935a1502fb1",
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-11-30",
+      "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+    },
+    {
+      "id": "42703df8-2d23-8160-8e67-c1828c6a9f83",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex",
+      "source": "The Verge",
+      "publishTime": "2026-11-30",
+      "link": "https://www.theverge.com/tech/1045947/runescape-breach"
+    },
+    {
+      "id": "42703df8-2d23-819c-9fe7-dc5e0189bdca",
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]",
+      "source": "The Verge",
+      "publishTime": "2026-11-30",
+      "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale"
+    },
+    {
+      "id": "42703df8-2d23-8196-88cf-e28f00173406",
+      "title": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+      "summary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
+      "source": "Wired",
+      "publishTime": "2026-11-30",
+      "link": "https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/"
+    },
+    {
+      "id": "42703df8-2d23-8120-98e1-d358101c983d",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "source": "TechCrunch",
+      "publishTime": "2026-11-30",
+      "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    },
+    {
+      "id": "42703df8-2d23-81c2-9451-cca3761bf8c3",
+      "title": "Trump-backed crypto token takes another dive",
+      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+      "source": "TechCrunch",
+      "publishTime": "2026-11-30",
+      "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+    },
+    {
+      "id": "42703df8-2d23-8175-b498-d87babef037a",
+      "title": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows",
+      "summary": "AI data startup Mercor is planning to open an office in Asia next year as it seeks to expand its clientele in the region, including Chinese AI model developers, according to two people with knowledge of the plan. San Francisco-based Mercor, which provides AI training data and services for companies ",
+      "source": "The Information",
+      "publishTime": "2026-11-30",
+      "link": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows"
+    },
+    {
+      "id": "42703df8-2d23-8180-bc8b-c203786db29a",
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "summary": "At over $300, the QuietOn are a pricey purchase.",
+      "source": "TechCrunch",
+      "publishTime": "2026-11-30",
+      "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/"
+    },
+    {
+      "id": "42703df8-2d23-8155-9a39-f389810cc6b0",
+      "title": "I moved hours away from my partner after landing my dream job. It worked out better than either of us imagined.",
+      "summary": "Moving hours away from my partner for a dream job opportunity felt risky, but it worked out. Years later, it helped my career, and we're married.",
+      "source": "Business Insider",
+      "publishTime": "2026-11-30",
+      "link": "https://www.businessinsider.com/moved-away-from-partner-for-dream-job-worked-out-2026-11"
+    },
+    {
+      "id": "42703df8-2d23-81b5-8717-d9a4cfc35a75",
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]",
+      "source": "The Verge",
+      "publishTime": "2026-11-30",
+      "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026"
+    },
+    {
+      "id": "42703df8-2d23-81dd-91a8-c41a9b94b537",
+      "title": "I was overwhelmed babysitting my 5 grandkids. I wrote my kids a letter setting boundaries, but it backfired.",
+      "summary": "I always dreamed of becoming a grandmother, but caring for five grandsons left me exhausted. I had to learn how to put myself first.",
+      "source": "Business Insider",
+      "publishTime": "2026-11-30",
+      "link": "https://www.businessinsider.com/grandmother-burnout-babysitting-grandkids-boundaries-2026-11"
+    },
+    {
+      "id": "42703df8-2d23-8128-a302-ed97b421bfca",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+      "source": "TechCrunch",
+      "publishTime": "2026-11-30",
+      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/"
+    },
+    {
+      "id": "42703df8-2d23-8150-abb5-dbdbe74d1513",
+      "title": "The best and worst outfits Ella Langley has worn",
+      "summary": "Ella Langley has quickly become one of the world's most popular country stars with hits like \"Choosin' Texas.\" Her fashion has evolved with her music.",
+      "source": "Business Insider",
+      "publishTime": "2026-11-30",
+      "link": "https://www.businessinsider.com/ella-langley-best-worst-outfits-2026-11"
+    },
+    {
+      "id": "42703df8-2d23-8123-9135-df4570b96ed9",
+      "title": "As a California local, my favorite weekend getaway is this lesser-known town with lots of nature, great food, and charm",
+      "summary": "As a California local, one of my favorite places to visit is Auburn, a town accessible by Amtrak. It's beautiful, with a great food and wine scene.",
+      "source": "Business Insider",
+      "publishTime": "2026-11-30",
+      "link": "https://www.businessinsider.com/favorite-california-weekend-trip-auburn-food-nature-wineries-from-local-2026-11"
+    },
+    {
+      "id": "42703df8-2d23-81c9-a237-c104cb562e21",
+      "title": "Meet Leopold Aschenbrenner, the Gen Z AI whiz behind the Situational Awareness hedge fund",
+      "summary": "Leopold Aschenbrenner is a former OpenAI employee whose hedge fund, Situational Awareness, is focused on AI. Here's what you need to know about him.",
+      "source": "Business Insider",
+      "publishTime": "2026-11-30",
+      "link": "https://www.businessinsider.com/leopold-aschenbrenner-situational-awareness-open-ai-hedge-fund-2026-7"
+    },
+    {
+      "id": "42703df8-2d23-815b-b030-db408b3dbc09",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There ",
+      "source": "The Verge",
+      "publishTime": "2026-11-30",
+      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer"
+    },
     {
       "id": "42703df8-2d23-8112-9d20-ded2f0e42601",
       "title": "Michael Dell says over 90% of the Trump Accounts he funded are still unclaimed",
@@ -40,6 +312,14 @@
       "source": "Business Insider",
       "publishTime": "2026-11-30",
       "link": "https://www.businessinsider.com/took-70-year-old-mom-bucket-list-trip-best-tips-2026-11"
+    },
+    {
+      "id": "42703df8-2d23-812d-8a27-c3cc2a561f4c",
+      "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
+      "summary": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products through November 30.",
+      "source": "Wired",
+      "publishTime": "2026-11-30",
+      "link": "https://www.wired.com/story/amazon-black-friday-deals-11-29-2026/"
     },
     {
       "id": "42703df8-2d23-81b2-994b-f1d8c884c95d",
@@ -120,286 +400,6 @@
       "source": "TechCrunch",
       "publishTime": "2026-11-29",
       "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/"
-    },
-    {
-      "id": "42703df8-2d23-8146-a4f1-fd56bd41fcef",
-      "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
-      "summary": "IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象，挨家挨户偷走内存，目标是提高 RAM Altman 每个季度的业绩。据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽车撞到，就会掉落一部分内存，这些内存可能会被加入工会的地精偷走。这款游戏还藏着许多小彩蛋和恶搞内容。例如玩家可以打开一台笔记本电脑、阅读服务条款并诱导用户同意捐出自己的内存，或者关掉智能冰箱上的广告、将所有受害者的照片上传到云端。IT之家从原",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/243.htm"
-    },
-    {
-      "id": "42703df8-2d23-81fa-bb2a-cb7abc39eb9d",
-      "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
-      "summary": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。R 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪。除全局光照之外，该机的包围体层次结构（BVH）质量也比其他主机高出一个等级，这种数据结构能够加快光追过程中",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/242.htm"
-    },
-    {
-      "id": "42703df8-2d23-810c-97fb-c7092af5e592",
-      "title": "The most famous sandwich from every state",
-      "summary": "Every state, from Alabama to Wyoming, has its own signature sandwich that locals can't get enough of.",
-      "source": "Business Insider",
-      "publishTime": "2026-11-29",
-      "link": "https://www.businessinsider.com/most-famous-iconic-sandwich-from-every-state"
-    },
-    {
-      "id": "42703df8-2d23-8190-8bf4-e949ea25c3e8",
-      "title": "Microsoft Considered Buying Substack",
-      "summary": "Microsoft held acquisition talks with Substack in the past year, thinking the newsletter startup might help fuel growth on LinkedIn, which it already owns. Those discussions eventually dissolved, and Substack instead chose to raise fresh funding. Substack and its chief startup rival, Beehiiv, ...",
-      "source": "The Information",
-      "publishTime": "2026-11-29",
-      "link": "https://www.theinformation.com/briefings/microsoft-considered-buying-substack"
-    },
-    {
-      "id": "42703df8-2d23-8162-b3ef-de300749ac04",
-      "title": "The best Cyber Monday deals on our favorite smart home gear",
-      "summary": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]",
-      "source": "The Verge",
-      "publishTime": "2026-11-29",
-      "link": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday"
-    },
-    {
-      "id": "42703df8-2d23-8153-a838-e8b8f87d4b8d",
-      "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
-      "summary": "IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后，Qoder 移动端现在也可以远程遥控 IDE 里的任务了。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。IT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。据介绍，之前 Qoder IDE 的移动端远程控制只做在 Quest 视窗里。Quest 视窗下线后，这项功能也就跟着下线了。这次 V1.42 把移动端远程控制重新加回 Qoder IDE。把 Qoder IDE 升级到 V1.42、Qoder Mobile 升",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/241.htm"
-    },
-    {
-      "id": "42703df8-2d23-8130-9897-faff1d230b1f",
-      "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
-      "summary": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.",
-      "source": "Wired",
-      "publishTime": "2026-11-29",
-      "link": "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/"
-    },
-    {
-      "id": "42703df8-2d23-81bf-92de-e954e2cd909a",
-      "title": "My parents died when my daughters were young. I didn't want our family history to disappear with them.",
-      "summary": "My parents died when my daughters were young. I used language, traditions, and family history to help them feel connected to their grandparents.",
-      "source": "Business Insider",
-      "publishTime": "2026-11-29",
-      "link": "https://www.businessinsider.com/helping-kids-connect-grandparents-they-never-knew-2026-11"
-    },
-    {
-      "id": "42703df8-2d23-8163-b3d6-f5b8123a44f4",
-      "title": "U.S. Black Friday Sales Online Top $13 Billion",
-      "summary": "American shoppers poured $13.1 billion into online stores on Friday, a record amount that came amid a growing slowdown in shopping at physical stores. The figure exceeded the forecast from Adobe Analytics, which tracks e-commerce, and represents a 11% increase from a year ago. Some of the record ...",
-      "source": "The Information",
-      "publishTime": "2026-11-29",
-      "link": "https://www.theinformation.com/briefings/u-s-black-friday-sales-online-top-13-billion"
-    },
-    {
-      "id": "42703df8-2d23-81a6-85cc-f1a658b5bfca",
-      "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
-      "summary": "IT之家 11 月 29 日消息，据韩媒 Money Today 今天报道，三星电机拒绝某全球科技巨头提出的零部件降价要求。受人工智能行业需求旺盛影响，MLCC（IT之家注：多层陶瓷电容器）供应能力持续收紧。零部件供应商在与全球科技巨头的价格谈判中占据上风，这种局面十分罕见。据报道，有观点认为，三星电机与该巨头在价格谈判中掌握主动权，属公司成立以来首次。三星电机内部认为，如果该公司不愿意提高采购价格，那么专门为其分配产能就没有实际意义。此次谈判的导火索是内存价格大幅上涨带来的成本压力。随着内存成本上升，制造商面临的生产成本负担不断加重。如今各大 IT 企业普遍开始尝试压低非内存零部件的采购价格",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/240.htm"
-    },
-    {
-      "id": "42703df8-2d23-81d3-8e25-d9cd062c54cf",
-      "title": "全球规模最大：CCF 计算机博物馆在横店正式开馆，建筑面积约 6 万平方米",
-      "summary": "IT之家 11 月 29 日消息，中国计算机学会（CCF）宣布，CCF 计算机博物馆（CCM）今日在浙江东阳横店正式开馆。博物馆占地约 120 亩，建筑面积约 6 万平方米，是目前全球规模最大的计算机专题博物馆。IT之家获悉，计算机博物馆首创性提出了历史馆（相当于美国计算机历史博物馆 CHM）、科普馆（相当于计算机科学中心）、未来馆（相当于计算机主题乐园）三馆合一的思路。历史馆位于博物馆最下层，展陈面积约 6000 平方米，以人类计算科学技术史上的伟大发现和发明为主线，按时间线分为元计算时代、主机计算时代、网络计算机时代、移动计算与万物互联时代、计算 + 与计算未来五大展区，突出展示世界计算机",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/239.htm"
-    },
-    {
-      "id": "42703df8-2d23-810e-8dec-ca6c036eb3c4",
-      "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
-      "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-      "source": "Wired",
-      "publishTime": "2026-11-29",
-      "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/"
-    },
-    {
-      "id": "42703df8-2d23-8171-ada1-d1d5c497fd36",
-      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
-      "summary": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the ",
-      "source": "The Verge",
-      "publishTime": "2026-11-29",
-      "link": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026"
-    },
-    {
-      "id": "42703df8-2d23-816b-8848-f9cd9bf18e19",
-      "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
-      "summary": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。IT之家汇总如下：vivo S70 系列：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言小米 18：无背屏无防窥的小米 18 Pro华为 nova 17 系列：麒麟 8 系 + 200MP 超大底影像荣耀 X90 Pro Max：90W + 13300mAh 额定，电池容量再创新高星芒 OSTA O1：7 英寸 1.5K 四微曲，麒麟 9020 系OPPO A7 Ultra：12000mAh 级别大电池一加 Turbo 7 系列：骁龙 8 Gen 5",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/230.htm"
-    },
-    {
-      "id": "42703df8-2d23-819d-856a-c504e39b636c",
-      "title": "iQOO 新机跑分曝光，搭载骁龙 8 Gen5 处理器",
-      "summary": "IT之家 11 月 29 日消息，一款型号为 V2642A 的 vivo 新机于 11 月 28 日现身 Geekbench 跑分平台，预计为 iQOO 旗下新机。IT之家注意到，该机在 Geekbench 7.0.0 for Android AArch64 版本，跑出来了单核 2316 分、多核 8637 分的成绩。跑分机型搭载 SM8845 处理器，也就是骁龙 8 Gen5，CPU 核心为 2 Cores @ 3.80 GHz+6 Cores @ 3.32 GHz。据博主 @数码闲聊站 此前爆料，vivo 春节前还有 vivo S70 系列、iQOO 16R 等机型登场。作为参考，iQOO",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/229.htm"
-    },
-    {
-      "id": "42703df8-2d23-8159-b430-d314d33c4806",
-      "title": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语",
-      "summary": "IT之家 11 月 29 日消息，HMD 现已在印度市场推出 Rise 智能手机。新机面向中低端市场，首发价格为 9,999 卢比（IT之家注：现汇率约合 720.5 元人民币）。据介绍，这款手机搭载 6.5 英寸水滴屏，背部采用双色设计，拥有 1300 万像素后置主摄。处理器为紫光展锐 SC9863A，搭配 4GB 内存和 64GB 存储空间，支持 microSD 卡扩容。同时，这款手机运行 Android 16 Go Edition 操作系统，官方承诺提供 2 年安全更新。机内拥有 Sarvam AI 合作开发的 Indus AI 助手，支持 22 种印度语，服务器和数据均托管在印度。此外",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/228.htm"
-    },
-    {
-      "id": "42703df8-2d23-8105-b944-c3f98ad67256",
-      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
-      "summary": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]",
-      "source": "The Verge",
-      "publishTime": "2026-11-29",
-      "link": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests"
-    },
-    {
-      "id": "42703df8-2d23-81c0-bc87-c26b060a70af",
-      "title": "LVG 二阶段 0-3 出局，中国战队告别《CS2》PGL Major 新加坡 2026",
-      "summary": "IT之家 11 月 29 日消息，《CS2》PGL Major 新加坡 2026 今日展开了第二阶段的次日争夺，唯一一支中国战队 LVG 以 0:2 的比分不敌 Eternal Fire，累计三负被淘汰出局。LVG 在本次 Major 的第一阶段以 3-2 的战绩涉险晋级。而在第二阶段中，该战队首先 9:13 负于同为亚太赛区的 The MongolZ，此后 1:13 大比分不敌 Nemiga，面对 Eternal Fire 则交出了 3:13、2:13 的答卷。IT之家了解到，与 LVG 同在今日被淘汰的还有 Imperial；G2 与 FUT 则率先晋级本次 Major 的第三阶段。",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/227.htm"
-    },
-    {
-      "id": "42703df8-2d23-81ce-ac53-ff2ae4ad2096",
-      "title": "闪鳞 11.3L 小机箱 S400AIR 在售：兼容 BKB 与标准 ITX 主板，349 元起",
-      "summary": "IT之家 11 月 29 日消息，闪鳞 (ShinySnake) 本周早些时候发售了机箱新品 S400AIR。这一型号体积约 11.3L，主要面向铭瑄 BKB 主板、也兼容标准 Mini-ITX，黑 / 白款各售 349 / 369 元。闪鳞 S400AIR 三维 340×155×215 (mm)，兼容 SFX / SFL-X 电源；主板背部可安装 337×65×154 (mm) 扩展卡；搭配 BKB 主板时，正面还兼容 200mm 以内的半高扩展卡。其支持 67mm 处理器散热器，可安装 1 块 2.5\" 硬盘；顶部提供 2 个 120mm 风扇位、底部则有 1 个 120mm 风扇位；前置",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/226.htm"
-    },
-    {
-      "id": "42703df8-2d23-81c9-8207-e1e524611a22",
-      "title": "饭山 iiyama 推出 ProLite XCB4994DQSU-B1 显示器，49 英寸 32:9 QHD 带鱼屏",
-      "summary": "IT之家 11 月 29 日消息，日本品牌 iiyama （饭山）近日宣布推出曲面显示器 ProLite XCB4994DQSU-B1。该产品主要面向办公场景，原生分辨率为 5120×1440，相当于将两台 2K（2560×1440）显示器并排放置，可为用户提供超宽工作空间，定价 668 欧元（IT之家注：现汇率约合 4,878 元人民币）。据介绍，这款显示器采用哑光 VA 面板，曲率为 1000R，最高支持 120Hz 刷新率。最高亮度 400nits，静态对比度 3000:1，灰阶响应时间为 2ms，覆盖 100% sRGB 和 80% NTSC 色域。同时，该显示器还支持 HDR10 和",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/225.htm"
-    },
-    {
-      "id": "42703df8-2d23-8154-b02b-ed43494405d7",
-      "title": "神舟二十三号载人飞船返回舱即将返回，空中分队准备就绪",
-      "summary": "IT之家 11 月 29 日消息，据新华社今日报道，神舟二十三号载人飞船即将返回地球，担负搜救回收任务的空中分队已完成各项准备，将为航天员张志远、黎家盈、穆罕默德・齐尚・阿里护航。报道称，此次任务在冬季戈壁环境开展，基本流程为暗夜搜索、凌晨处置、天亮收尾。空中分队是首批抵达现场的力量，任务是在第一时间发现返回舱、回传图像信号，并抵达着陆现场。飞行员文荃介绍，进驻着陆场以来，分队先后完成 24 次单独训练和 3 次全系统综合演练，内容涵盖空域勘察、收拢飞行、低空悬停、地形勘察及多起降点实飞实降。针对暗夜戈壁环境缺少灯光地标参照、夜间飞行时飞行员易产生错觉、沙尘干扰近地面悬停状态保持等特点，分队前",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/223.htm"
-    },
-    {
-      "id": "42703df8-2d23-8110-8bf5-f1ff1935fcc9",
-      "title": "We bought a vacation home in Japan and help others do the same. Here are 5 tips to avoid the mistakes we made.",
-      "summary": "Two friends from the US bought a ski house in Otaru, Japan. Now they help other foreigners do the same. Here are their mistakes to avoid.",
-      "source": "Business Insider",
-      "publishTime": "2026-11-29",
-      "link": "https://www.businessinsider.com/buying-cheap-home-japan-mistakes-to-avoid-2026-11"
-    },
-    {
-      "id": "42703df8-2d23-8121-9bd9-c5ce3e5f81b1",
-      "title": "优派“VA1653-3”15.6 英寸便携显示器开售：1080P 60Hz，554 元",
-      "summary": "IT之家 11 月 29 日消息，优派“VA1653-3”15.6 英寸便携显示器现已开售，标价 554 元，政府补贴到手价 499 元。这款显示器搭载了一块 15.6 英寸 IPS 面板，分辨率 1920×1080，刷新率 60Hz，亮度 250 尼特，色域覆盖 45% NTSC；重约 0.7kg，采用三边窄边框设计，自带一体隐形支架设计，倾斜角度可在 30° - 63° 范围内调节。这款显示器支持 Type-C 一线直连，配备 Mini HDMI（v1.4）、Type-C（PD 15W）以及独立 Type-C 电源接口；内置 0.8W ×2 扬声器。IT之家附这款产品主要参数：京东优派 1",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/222.htm"
-    },
-    {
-      "id": "42703df8-2d23-818c-8509-f50f45a7ce9e",
-      "title": "福瑞泰克：800 万像素摄像头模组 FVM85 规模化量产交付，获头部车企定点",
-      "summary": "IT之家 11 月 29 日消息，近日，福瑞泰克宣布 800 万像素单目前视摄像头模组 FVM85 实现规模化量产交付，进一步丰富了公司的高分辨率前视产品系列。该产品已获国内头部自主品牌车企定点，将为其多款车型提供视觉感知支持。据介绍，福瑞泰克已形成覆盖摄像头模组和毫米波雷达的感知产品矩阵。2025 年上海车展期间，公司发布了 AVC31 环视、SVM30 周视及 FVM83/84 双目前视摄像头模组，以及采用自研波导技术的 FVR50 前雷达和 CVR50 角雷达。加上 FVM85 单目前视模组和 FVR60 8T8R 边缘架构 4D 成像毫米波雷达，公司可为车企提供不同规格的前视、周视、环",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/220.htm"
-    },
-    {
-      "id": "42703df8-2d23-81ea-a272-f2cec2c87a2e",
-      "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
-      "summary": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
-      "source": "Wired",
-      "publishTime": "2026-11-29",
-      "link": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26/"
-    },
-    {
-      "id": "42703df8-2d23-81ed-95d6-efcf992022bd",
-      "title": "海贝 HiBy R6 III Ultimate Edition 音乐播放器官宣，12 月登场",
-      "summary": "IT之家 11 月 29 日消息，海贝近日在微博官宣 HiBy R6 III Ultimate Edition 音乐播放器，该产品将于 12 月登场。从官方发布的照片来看，这款播放器延续了 R6 系列的标志性外观，但配色改为金色，凸显其定位。截至目前，海贝暂未公布这款播放器的详细参数。据IT之家此前报道，海贝 R6 III 系列播放器的最新产品 HiBy R6III SE 上市于 11 月 1 日，定价为 1798 元。该机采用 4 颗 CS43198 DAC 芯片，支持 8 路独立输出。采用骁龙 665 芯片，配备 3GB 内存与 32GB 存储空间。",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/219.htm"
-    },
-    {
-      "id": "42703df8-2d23-8171-adb2-ce48aee6f111",
-      "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
-      "summary": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
-      "source": "Wired",
-      "publishTime": "2026-11-29",
-      "link": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26/"
-    },
-    {
-      "id": "42703df8-2d23-81c0-a846-d3ee0885e58c",
-      "title": "How Japan Turns Toxic Roots Into 'Miracle Noodles'",
-      "summary": "Shirataki noodles are made from konjac, a low-calorie, gluten-free food eaten in Japan for more than 1,000 years. But the industry is shrinking.",
-      "source": "Business Insider",
-      "publishTime": "2026-11-29",
-      "link": "https://www.businessinsider.com/how-japan-turns-toxic-konjac-roots-into-miracle-noodles-2026-11"
-    },
-    {
-      "id": "42703df8-2d23-81cd-9a26-ff8085cffa12",
-      "title": "The AO3 outage that threw the fanfic world into chaos",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Mi",
-      "source": "The Verge",
-      "publishTime": "2026-11-29",
-      "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic"
-    },
-    {
-      "id": "42703df8-2d23-8151-be63-e3645a5635c0",
-      "title": "SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态",
-      "summary": "IT之家 11 月 29 日消息，据韩联社今日报道，SK 计划把 AI 企业联盟“K-AI 联盟”的会员企业扩至 100 家，打造规模达 100 万亿韩元（IT之家注：现汇率约合 4,965 亿元人民币）的 AI 生态。11 月 27 日，SK AI 委员会在首尔广津区华克山庄酒店举办“K-AI 联盟首尔见面会 2026”，会上公布了这一目标。100 万亿韩元是生态内企业价值的合计规模。SK AI 委员会委员长在主题演讲中表示，当前 AI 飞轮仍停留在靠资本和投资驱动的基础设施领域，还没有延伸到应用层。他认为，未来 1 至 2 年是 AI 产业的重要分水岭，应把飞轮转向由客户价值、收益与基础设",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/218.htm"
-    },
-    {
-      "id": "42703df8-2d23-81bc-bc46-d320cb3f8485",
-      "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
-      "summary": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
-      "source": "Wired",
-      "publishTime": "2026-11-29",
-      "link": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/"
-    },
-    {
-      "id": "42703df8-2d23-8106-bdb7-c3cb02a927c7",
-      "title": "优步收购德国外卖巨头 Delivery Hero 要约获 87.13% 股本支持，交易预计 2027 年下半年完成",
-      "summary": "IT之家 11 月 29 日消息，优步前天宣布，其自愿公开收购要约的最终结果显示，在额外接受期于 11 月 24 日结束后，优步已获得德国外卖巨头 Delivery Hero 约 87.13% 的股本。优步表示，本次交易仍需满足剩余要约条件，即获得必要的合并审查及其他监管批准，交易预计将于 2027 年下半年完成。IT之家注：Delivery Hero 总部位于柏林，业务覆盖全球 60 多个市场。今年以来，该公司股价已累计上涨约 62%，市值约为 112 亿欧元（现汇率约合 817.89 亿元人民币）。",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/217.htm"
-    },
-    {
-      "id": "42703df8-2d23-81c9-a609-cb9057e4e5c0",
-      "title": "“只想颁给亲自写代码的人类”：因 AI 游戏泛滥，雅达利自制游戏奖宣布取消",
-      "summary": "IT之家 11 月 29 日消息，据 Tom's Hardware 报道，ZeroPage Homebrew 主持人詹姆斯 · 厄尔 · 奥布莱恩（James Earl O’Brien）发布的帖文显示，第九届年度雅达利自制游戏奖（Atari Homebrew Awards）今年因人工智能制作的游戏泛滥而宣布取消，该奖项旨在表彰爱好者为经典雅达利（Atari）游戏机和电脑开发的新作。他表示，大多数开发者都在一定程度上使用了 AI，部分人甚至“每周发布多款游戏”，这使得作品评审与参赛资格认定变得愈发困难。他无意将奖项颁给“大语言模型的产物，而只想颁给亲自编写代码的人类”。今年二月举办的第八届年度颁",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/215.htm"
-    },
-    {
-      "id": "42703df8-2d23-81ca-834c-d94750616f6a",
-      "title": "长城 H6L 混动版、插混版发布：手车互联全覆盖，10.59 万元起",
-      "summary": "IT之家 11 月 29 日消息，11 月 27 日，长城 H6L 混动版、插混版在 2026 广州车展上市，共推出四款配置，限时换新价 10.59 万元起。IT之家附价格如下：混动版 Hi2 电混 Max 版：11.99 万元，限时换新价 10.59 万元；混动版 Hi2 电混 Ultra 版：13.39 万元，限时换新价 11.99 万元；插混版 Hi4 210 Air 版：13.59 万元，限时换新价 13.09 万元；插混版 Hi4 210 Max 版：14.89 万元，限时换新价 14.39 万元。官方介绍称，该车采用“律动自然美学”设计，提供悠然青、暮云灰、远山灰、冰晶白、幻夜黑五",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/214.htm"
-    },
-    {
-      "id": "42703df8-2d23-815f-ac5e-d368eb298013",
-      "title": "深蓝汽车邓承浩谈华为乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
-      "summary": "IT之家 11 月 29 日消息，在 11 月 26 日晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统。IT之家注意到，深蓝汽车董事长邓承浩在 27 日发布视频，就乾崑和星驰的区别、AI 激光版老车主后续安排等问题进行了解答。邓承浩表示，乾崑是面向自动驾驶的解决方案，星驰则是专注辅助驾驶的解决方案，两者定位略有不同，但资源共享、流程质量同标。功能方面，华为星驰辅助驾驶支持高速领航驾驶辅助、全场景辅助泊车、全维防碰撞系统等能力。根据规划，已经和即将购买的 S07 AI 激光版和 L07 AI 激光版的用户，明年均会通过 OTA，免费迭",
-      "source": "IT之家",
-      "publishTime": "2026-11-29",
-      "link": "https://www.ithome.com/1/034/213.htm"
     }
   ],
   "macroEvents": [
