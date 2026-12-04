@@ -1,405 +1,405 @@
 {
-  "updatedAt": "2026-12-04 03:47",
+  "updatedAt": "2026-12-04 18:22",
   "news": [
     {
-      "id": "42b03df8-2d23-8149-9e39-d5df18572bcf",
-      "title": "Alice Huang Asked Nvidia CEO for Government Relations Job, Lawmaker Says",
-      "summary": "Alice Huang, the former Megaspeed executive who had an affair with Jensen Huang, once asked the Nvidia CEO for a government affairs job focusing on China, U.S. Representative Gregory Meeks said, citing the testimony of Nvidia general counsel Tim Teter. Teter said Alice Huang had asked for the ...",
-      "source": "The Information",
-      "publishTime": "2026-12-03",
-      "link": "https://www.theinformation.com/briefings/alice-huang-asked-nvidia-ceo-government-relations-job-lawmaker-says"
+      "id": "42c03df8-2d23-812b-ae08-d23b857f3d74",
+      "title": "美最大运营商 Verizon 扩大 5G 覆盖，纽约地铁主要隧道终于实现网络不间断",
+      "summary": "IT之家 12 月 4 日消息，在纽约，地铁列车驶离车站后，站间隧道的网络覆盖仍处于持续完善的状态。美国最大运营商 Verizon 日前宣布，用户终于能在部分路段享受不间断的 5G 网络服务。当地时间 3 日，据外媒 Android Authority 报道，Verizon 的 5G 服务正式在纽约大都会运输署（MTA）地铁系统的两个重要区段启用：跨城 G 线：覆盖皇后区法院广场站至布鲁克林霍伊特-舍默霍恩街站之间的 12 段隧道。线路途经布鲁克林多个社区，并连接多条开往曼哈顿方向的地铁线路。4 号线和 5 号线：覆盖布鲁克林区政厅站至曼哈顿富尔顿街站之间的 3 段隧道。其中包括乔拉勒蒙街隧道",
+      "source": "IT之家",
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/910.htm"
     },
     {
-      "id": "42b03df8-2d23-81f5-86b9-d8cbdb7302f9",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "id": "42c03df8-2d23-81fb-8172-d1cfa1a8ac26",
+      "title": "微软清理 Win11 底层，宣布弃用火线驱动栈等 5 项陈旧技术",
+      "summary": "IT之家 12 月 4 日消息，科技媒体 Windows Latest 昨日（12 月 3 日）发布博文，报道称微软清理 Windows 11 底层陈旧技术，已于 12 月 1 日弃用火线（IEEE 1394）驱动栈等 5 项技术，但官方尚未公布移除时间。IT之家翻译官方公告内容如下：功能详细说明与应对措施弃用公告日期 IEEE 1394（FireWire）驱动程序堆栈Windows 的 IEEE 1394 驱动程序堆栈已被弃用，且不再积极开发。对于新的硬件设计，请选用能够满足设备需求的受支持替代接口。此公告不会移除该驱动程序，也不会停用现有的 IEEE 1394 设备。2026 年 12 月",
+      "source": "IT之家",
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/906.htm"
+    },
+    {
+      "id": "42c03df8-2d23-8189-9e4a-cb79c497fe93",
+      "title": "两机构向联合国投诉 OpenAI：数据中心气候污染相当于爱尔兰、挪威两国年排放之和",
+      "summary": "IT之家 12 月 4 日消息，据外媒 The Verge 报道，国际组织 ClientEarth 与欧洲智库 Leitmotiv 向联合国人权理事会递交投诉，指称 OpenAI 未能防止高能耗 AI 数据中心加剧气候变化所带来的人权损害。投诉认为，OpenAI 没有采取足够措施，防止或减轻其业务活动和服务通过气候变化助长的人权损害。投诉方还指出，OpenAI 计划在本世纪 20 年代末前持续扩大数据中心容量，由此造成的气候污染将会相当于爱尔兰和挪威两国一年的排放总量，并加剧气候灾害。这份投诉不会要求 OpenAI 出庭，却可能引发针对 OpenAI 商业活动的人权调查，并为未来针对 Open",
+      "source": "IT之家",
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/905.htm"
+    },
+    {
+      "id": "42c03df8-2d23-8147-bf43-f1e1727ebf49",
+      "title": "Mistral 发布其首个物理基础模型 Crashtral：面向整车碰撞，可以毫米级精度预测结构形变",
+      "summary": "IT之家 12 月 4 日消息，法国人工智能初创企业 Mistral AI 当地时间 3 日发布了其首个物理基础模型 Mistral Crash Dynamics。这一简称为 Crashtral 的模型面向整车碰撞领域，计划于 2027 年 1 月开源。Crashtral 在一个涵盖八种车型的 4 万次全车碰撞有限元分析模拟数据集上预训练，仅需数秒即可以毫米级精度预测结构形变。该模型具有优秀的泛化能力：仅需不到一半的模拟次数就能适应新车辆，仅需 1/18 的模拟次数就能迁移到更高保真度的建模。根据 Mistral AI 的测试，单个 NVIDIA H200 GPU 即可在 3,000 万节点的",
+      "source": "IT之家",
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/904.htm"
+    },
+    {
+      "id": "42c03df8-2d23-81ad-87e8-c1c3b3ecfb97",
+      "title": "Adidas Promo Code | 60% Off | December 2026",
+      "summary": "Save 15% or 30% with Adidas promo codes, plus explore Adidas deals for 40% off trendy sneakers.",
+      "source": "Wired",
+      "publishTime": "2026-12-04",
+      "link": "https://www.wired.com/story/adidas-promo-code/"
+    },
+    {
+      "id": "42c03df8-2d23-81e8-866e-d522808a2aad",
+      "title": "Verizon Promo Codes: $200 Verizon Gift Cards | December 2026",
+      "summary": "Ready for an upgrade? Apply our latest promotional codes today and choose a select service plan to score a discount with Verizon.",
+      "source": "Wired",
+      "publishTime": "2026-12-04",
+      "link": "https://www.wired.com/story/verizon-promo-code/"
+    },
+    {
+      "id": "42c03df8-2d23-811d-b059-cf3875afbd19",
+      "title": "Alo Discount Code: 20% Off December 2026",
+      "summary": "Refresh your workout wardrobe. Save on buttery-soft leggings, chic streetwear, and activewear essentials with verified Alo Yoga discount codes, free shipping, and loyalty program perks.",
+      "source": "Wired",
+      "publishTime": "2026-12-04",
+      "link": "https://www.wired.com/story/alo-yoga-discount-code/"
+    },
+    {
+      "id": "42c03df8-2d23-8107-a440-d77dfc686f54",
+      "title": "30% VistaPrint Coupon & Promo Codes | December 2026",
+      "summary": "From personalized gifts to business essentials, WIRED can help you save with our selection of VistaPrint promo codes.",
+      "source": "Wired",
+      "publishTime": "2026-12-04",
+      "link": "https://www.wired.com/story/vistaprint-coupon-code/"
+    },
+    {
+      "id": "42c03df8-2d23-813e-a2b4-c84e68f9f87a",
+      "title": "Hoka Coupon Codes: 30% Off in December 2026",
+      "summary": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.",
+      "source": "Wired",
+      "publishTime": "2026-12-04",
+      "link": "https://www.wired.com/story/hoka-coupon-code/"
+    },
+    {
+      "id": "42c03df8-2d23-8139-b97b-fa81b95457e3",
+      "title": "Surfshark Promo Codes: 87% Off | December 2026",
+      "summary": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
+      "source": "Wired",
+      "publishTime": "2026-12-04",
+      "link": "https://www.wired.com/story/surfshark-coupon/"
+    },
+    {
+      "id": "42c03df8-2d23-81a7-a2a2-cda842ad3135",
+      "title": "最长可延后 1 个月：微软调整 Win11 驱动更新节奏，默认改为月度集中安装",
+      "summary": "IT之家 12 月 4 日消息，科技媒体 Windows Latest 昨日（12 月 3 日）发布博文，报道称微软为了减少 Windows 11 系统在游戏、观影或工作过程中突然重启的情况，将需要重启的驱动程序更新统一推迟至每月“补丁星期二”活动日安装。在上月（2026 年 11 月）召开的 Ignite 2026 活动中，微软表示已在 Windows 11 系统中推行“每月只需 1 次重启”更新体验，而如今进一步将驱动更新纳入该节奏。当 Windows 更新检测到需要重启的驱动程序后，系统不会立即强制安装或重启，会将其保留至当月安全更新发布后一并处理。理论上，若用户在月初收到显卡、声卡、芯",
+      "source": "IT之家",
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/903.htm"
+    },
+    {
+      "id": "42c03df8-2d23-816a-97fd-e3efd62bfd09",
+      "title": "曝英特尔将在 CES 2027 后发布桌面端 Nova Lake 处理器，移动端则更晚",
+      "summary": "IT之家 12 月 4 日消息，X 平台消息人士 @jaykihn0 近两日表示，Intel（英特尔）并不会在 2027 年伊始的 CES 消费电子展上正式发布第 4 代酷睿 Ultra \"Nova Lake\" 处理器，该系列产品的推出时间会更晚一些。这位消息人士表示，英特尔此前的计划是在 CES 上进行 \"Nova Lake\" 的品牌发布，但这些工作已于近期完成。英特尔预计会在 CES 2027 上正式发布 \"Crescent Island\" GPU 并预热 \"Diamond Rapids\" GPU。英特尔将在 CES 后的独立活动上发布 \"Nova Lake\" 的桌面版（以及 \"Rapto",
+      "source": "IT之家",
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/902.htm"
+    },
+    {
+      "id": "42c03df8-2d23-814e-b67e-f09d0d8b9006",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
       "source": "BBC Tech",
-      "publishTime": "2026-12-03",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+      "publishTime": "2026-12-04",
+      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "42b03df8-2d23-81e7-b4b6-c28fbb77c602",
-      "title": "DNP 斥资 430 亿日元建设 TGV 玻璃芯基板量产线，目标 2030 财年量产",
-      "summary": "IT之家 12 月 3 日消息，大日本印刷 (DNP) 当地时间今日宣布将斥资 430 亿日元（IT之家注：现汇率约合 17.84 亿元人民币）在埼玉县久喜工厂建设一条面向大规模生产的 TGV（玻璃通孔）玻璃芯基板产线，目标 2028 年内投产、2030 财年量产。DNP 计划在 2026~2028 财年对现有试点线旁的一栋建筑进行改造，将其打造为一座总建筑面积约 1 万平方米的生产与办公、仓储综合设施。改造工作将于 2027 年启动。DNP 于 2023 年开发了 TGV 玻璃芯基板，后续又在 2025 年建成一条试点线。该企业目前已在向半导体封装基板制造商提供样品，并持续进行实际应用的评估",
+      "id": "42c03df8-2d23-81fd-a227-cb29891e7f6a",
+      "title": "前 NASA 承包商盗窃美国月球车车轮，还试图以 2000 美元出售",
+      "summary": "IT之家 12 月 4 日消息，据英国 BBC 报道，28 岁的前 NASA 承包商克里斯托弗 · 加西亚承认，自己从月球车上偷走一个轮子，并试图在网上出售。当地时间 3 日，美国得克萨斯州南区联邦检察官发布新闻稿称，加西亚于 2025 年 6 月将车轮挂到 Facebook 上出售，标价 2,000 美元（IT之家注：现汇率约合 13,347 元人民币）。据悉，该车轮估值为 40,000 美元（现汇率约合 26.7 万元人民币）。加西亚随后删除了帖子，但在此之前，另一名 NASA 员工看到该帖后，向得克萨斯州休斯敦约翰逊航天中心有关部门举报。这名承包商定于 2027 年 2 月 25 日接受",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/390.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/901.htm"
     },
     {
-      "id": "42b03df8-2d23-8153-9559-e9b926aaf609",
-      "title": "Batten the hatches and upgrade your security encryption protocols now, tech leaders and the NSA warn",
-      "summary": "Amazon, Apple, Google, and other tech giants are calling on organizations to switch to new encryption standards.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-03",
-      "link": "https://www.businessinsider.com/cryptography-encryption-upgrade-nsa-ai-anthropic-openai-apple-google-2026-12"
-    },
-    {
-      "id": "42b03df8-2d23-81c3-8bfa-c80d02621405",
-      "title": "苹果发布全新辅助功能影片《一整天》（All Day Long），残障父母用 iPhone 从容应对育儿挑战",
-      "summary": "IT之家 12 月 3 日消息，Apple 于今日（12 月 3 日）推出全新辅助功能影片《一整天》（All Day Long），迎接今年的国际残疾人日（12 ⽉ 3 日）。该影片聚焦残障父母群体，展示他们如何利用 Apple 内置的各种辅助功能，应对育儿过程中的各种挑战，见证每一个成功的瞬间，从容融入日常生活的节奏。早在 1985 年，也就是美国《残疾人法案》通过的五年前，苹果就成立了第一个特别需求办公室（Office of Special Education & Rehabilitation）。自此，Apple 陆续推出了数十项内置辅助功能，比如旁白（VoiceOver）、放大器（Magn",
+      "id": "42c03df8-2d23-81b5-8b94-d588eb0939e1",
+      "title": "中兴日本发布努比亚 S3 智能手机：T8300，6.8\" 720×1600 120Hz 屏幕",
+      "summary": "IT之家 12 月 4 日消息，中兴 (ZTE) 当地时间昨日面向日本市场发布了努比亚 S3 智能手机。其基于紫光展锐 T8300 芯片平台，配备 6.8\" 720×1600 120Hz 屏幕。IT之家了解到，这款手机运行 Android 16 操作系统，配备 4GB 内存、128GB 存储，提供 50MP + 2MP 后摄、5MP 前摄，支持 Wi-Fi 5 & 蓝牙 5.4，拥有 microSD 卡槽、3.5mm 音频插孔，内置 5000mAh 电池，质量约 202g。努比亚 S3 支持侧面指纹识别和人脸识别，通过 MIL-STD-810G 认证，具备 IP64 防尘防水，集成 AI 欺诈",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/389.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/899.htm"
     },
     {
-      "id": "42b03df8-2d23-8128-9379-c93b3519de17",
-      "title": "小米智能门锁累计销量已突破 950 万台，距千万大关仅一步之遥",
-      "summary": "IT之家 12 月 3 日消息，今日，小米智能生态官微公布小米智能门锁最新销量数据。数据显示，截至 2026 年 11 月，小米智能门锁全渠道累计销量已突破 950 万台。IT之家从官方海报获悉，全渠道包含小米商城 / 小米之家 / 小米有品 / 各大授权电商 / 授权零售商，950 万台销量数据来源于小米数据中心以及各大电商统计平台，统计时间为 2019 年 3 月-2026 年 11 月。延伸阅读截至目前，小米智能门锁已形成覆盖多个价位段的系列产品，包括 5 Max 内外双摄（到手价 3799 元）、5 Max（3099 元）、5 人脸版（1799 元）、5 大屏猫眼版（1399 元）、5",
+      "id": "42c03df8-2d23-8173-a221-de83116ceb41",
+      "title": "部分用户反馈苹果 M5 系列 Mac 外接高刷显示器出现滚动卡顿",
+      "summary": "IT之家 12 月 4 日消息，科技媒体 MacRumors 昨日（12 月 3 日）发布博文，报道称部分搭载 M5 Pro、M5 Max 及 M5 Ultra 芯片的 Mac 用户反映，外接苹果 Studio Display XDR 及部分 120Hz 以上高刷新率显示器后，会出现滚动卡顿、画面不流畅等问题。报道称该问题可以追溯到今年 8 月，涉及 MacBook Pro、Mac mini 及 Mac Studio 等多款机型。当外接显示器刷新率设为 120Hz 或更高后，用户在应用内滚动可能出现轻微卡顿或画面撕裂。IT之家附上相关视频如下：有用户使用 Xcode Instruments 测",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/386.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/898.htm"
     },
     {
-      "id": "42b03df8-2d23-8166-8f8e-ee2a88b099ba",
-      "title": "岚图梦想家 9 右舵版香港首秀，12 月 15 日上市",
-      "summary": "IT之家 12 月 3 日消息，据易车昨天报道，岚图梦想家 9 右舵版获得千台订单后，在香港特别行政区迎来公开首秀，该车将于 12 月 15 日在香港正式上市。据报道，岚图梦想家 9 右舵版未来还将择机进入新加坡、印度尼西亚、马来西亚等市场，右舵版图持续扩容。作为参考，岚图梦想家 9 上市于今年 9 月 22 日，售价区间为 41.99 万元至 51.99 万元。岚图汽车 CBO、销售公司总经理邵明峰曾在此前透露，该车已在香港特别行政区完成路试，当地销售和售后服务体系正在同步搭建，新车预计 12 月中旬在香港上市。据IT之家此前报道，岚图梦想家 9 定位“新时代旗舰 MPV”，提供 Ultra",
+      "id": "42c03df8-2d23-811a-985d-f0bed637050c",
+      "title": "理想汽车 CEO 李想：汽车行业将走向理性化整合，具身智能形成规模化经济价值至少还需五年",
+      "summary": "IT之家 12 月 4 日消息，车百会研究院今日发文称，11 月 30 日，车百会研究院理事长张永伟一行赴理想汽车北京研发总部调研，与理想汽车董事长兼首席执行官李想、首席财务官李铁、副总裁李冠华等举行座谈。双方就汽车市场形势、汽车新消费生态、国际化出海路径以及车企 AI 转型、布局具身智能等议题展开深入交流。小红书商业交通出行新势力行业负责人李大羽及新势力策略负责人顾翔浩参加了调研。李想从产业长期视角判断，行业将走向理性化整合。企业需要更加注重渠道建设和产品开发的投入效率，让资源投入更好地匹配消费者的真实需求。对照美国 70 年代、日本 90 年代汽车产业演进经验，国内行业繁荣期的多品牌扩张特",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/385.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/897.htm"
     },
     {
-      "id": "42b03df8-2d23-8187-a7a4-e5d7d6cd7166",
-      "title": "微软承认 Win11 更新导致部分电脑无法启动：旧驱动与 VBS 存在兼容性冲突，正在努力修复",
-      "summary": "IT之家 12 月 3 日消息，当地时间周三，微软确认 2026 年 10 月 28 日及之后发布的部分 Windows 11 更新，可能导致使用旧版 PxHlpa64.sys 驱动的电脑出现启动故障。受影响设备可能在安装更新并重启后，卡在 Windows 徽标界面、反复重启，或自动进入启动修复和 Windows 恢复环境。该问题与旧版光盘刻录软件遗留的驱动有关。微软指出，当 Windows 11 的虚拟化安全（VBS）功能启用时，系统无法在启动过程中加载特定旧版本的 PxHlpa64.sys 驱动，从而引发上述故障。微软表示，PxHlpa64.sys 通常由光盘及媒体刻录软件安装，包括 Ro",
+      "id": "42c03df8-2d23-810f-809d-f1917d0906a0",
+      "title": "“你相信猫王还活着吗？”英伟达黄仁勋遭离谱提问，频现无语表情包",
+      "summary": "IT之家 12 月 4 日消息，路透社今天（12 月 4 日）发布博文，报道称在美国参议院听证会上，英伟达首席执行官黄仁勋接受超过 3 个小时的公开质询，不过共和党参议员约瑟夫 · 肯尼迪（Joseph Kennedy）抛出大量离谱问题，在镜头前黄仁勋频现“无语”表情包。黄仁勋于美国东部时间 2026 年 12 月 3 日上午 10:00（北京时间 12 月 3 日 23:00）出席美国参议院银行委员会的公开听证会，整场听证会持续 3 个多小时。两党议员围绕黄仁勋的婚外情、英伟达的商业往来以及相关国家安全风险等问题展开密集追问。IT之家援引博文介绍，在接受公开质询时，共和党参议员约瑟夫 · 肯",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/382.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/896.htm"
     },
     {
-      "id": "42b03df8-2d23-811d-85aa-f6ec2d7ccf95",
-      "title": "曝三星 Galaxy S27 Ultra 手机独享 2.0 版隐私屏幕，有望改善清晰度问题",
-      "summary": "IT之家 12 月 3 日消息，消息源 Lanzuk 爆料称三星 Galaxy S27 Ultra 有望搭载升级版“隐私屏幕 2.0”，而 Galaxy S27 Pro 或将仅配备小幅改进的“隐私屏幕 1.0+”。在 Galaxy S26 Ultra 旗舰机型上，三星首次引入了“隐私屏幕”（Privacy Display）功能，通过特殊 OLED 面板控制像素光线的出射方向，从而收窄屏幕侧向可视角度，降低旁人偷看屏幕内容的可能性。不过作为代价，开启该功能后，部分 Galaxy S26 Ultra 用户反馈不仅会收窄可视角度，而且会降低屏幕清晰度。而最新消息称 2.0 版本有望改善这个屏幕显示问",
+      "id": "42c03df8-2d23-81d2-8e5e-fae4d542511b",
+      "title": "国产抗日 FPS 游戏《烽火十四》公布 12 分钟实机演示视频",
+      "summary": "IT之家 12 月 4 日消息，国产抗日 FPS 游戏《烽火十四》今日公布了一段 12 分钟实机演示视频，表示资金和人手都有限，产品仍在打磨。这段历史，我们听过、看过很多遍，却总感觉少了些切身的实感。《烽火十四》想把这扇门再推开一些 —— 这一次，愿你不只做观者，也能真正走进那段救亡图存的烽火岁月。我们资金和人手都有限，研发才刚起步。比不了规模，只能比认真。对先辈心存敬意、对史实保持敬畏。宁可慢一点，也不敷衍、不将就。这十四年中有太多真实的鲜血与牺牲，我们不愿把它做成一场轻巧爽快的战斗。比起“打得爽”，我们更在意玩过的人能不能感到这段历史的分量。产品仍在打磨，但用心是诚恳的。每一处细节，都愿请",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/383.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/895.htm"
     },
     {
-      "id": "42b03df8-2d23-8108-b2f6-f826baec6004",
-      "title": "技嘉 BRIX 迷你主机迎新品，搭载英特尔 \"Wildcat Lake\" 处理器",
-      "summary": "IT之家 12 月 3 日消息，技嘉 (GIGABYTE) 现已推出搭载第 3 代英特尔酷睿处理器 \"Wildcat Lake\" 的新款 BRIX 迷你主机。这一型号三维 120×120×32.7 (mm)，体积仅 0.47L。技嘉 \"Wildcat Lake\" 迷你主机可选酷睿 7 处理器 350、酷睿 5 处理器 320、酷睿 3 处理器 304；提供一条 DDR5 SO-DIMM 内存插槽，可选支持 7200MT/s 的 CSO-DIMM 版本；具备 1 个 M.2 M-Key 2280 盘位，支持 PCIe Gen4 ×4 / SATA III / UFS 3.1。其配备瑞昱 RTL8",
+      "id": "42c03df8-2d23-811c-8ba2-d2729c47b475",
+      "title": "消息称追觅开启复工复产，计划以销售回款支付供应商欠款",
+      "summary": "IT之家 12 月 4 日消息，据“财经杂志”公众号，该媒体从多家供应商处了解到，家电公司追觅科技开始推动复工复产。在最近一次向供应商提出的支付计划中，追觅提出逾期货款分 24 期偿还，由追觅融资和销售回款资金支付。而对于复产所需的新物料资金，则采取现结现付。不过一些供应商透露，他们不愿意接受追觅提出的上述付款计划，但追觅目前也没有提出其他解决方案。其中，一家和追觅合作两年多的供应商负责人称，他们被追觅及其相关主体欠款总计超 200 万元，至今支付了不到一成，合作业务涉及扫地机、吸尘器在内的主营业务，也包含其他 BU（业务单元）的新业务。在今年 9 月之后，付款进度逐渐陷入僵局。同时，多名供应",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/380.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/894.htm"
     },
     {
-      "id": "42b03df8-2d23-81d6-a520-f3411686269a",
-      "title": "安克有充电宝 3C 证书暂停，客服回应称系外观调整并非质量问题",
-      "summary": "IT之家 12 月 3 日消息，据界面新闻报道，针对安克充电宝 3C 认证被暂停的传闻，安克创新回应称，经核实，上述型号对应的 3C 证书自 2026 年 11 月 30 日起处于暂停状态，已及时暂停相关产品的销售。安克创新表示，此次暂停主要涉及机身字符与产品编码映射规则的一致性调整，属字面标识印刷问题。不涉及产品硬件、电芯及安全性能。本次涉及产品的各项安全性能指标符合国家标准（GB 31241-2022、GB 47372-2026 等）要求。据悉，3C 证书的“暂停”属于认证管理中的可恢复状态，企业在限期内完成整改并通过复核后，证书即可恢复有效。Anker 其他型号移动电源的 3C 认证状态",
+      "id": "42c03df8-2d23-8112-bb31-ce40f5018e6a",
+      "title": "领克 900L 旗舰大七座 SUV 将于 12 月 12 日上市，预售价 32.98 万元起",
+      "summary": "IT之家 12 月 4 日消息，领克汽车宣布旗下领克 900L 将于 12 月 12 日正式上市，该车已经在 11 月 27 日开幕的广州车展上开启预售，共推出 4 款车型，预售价区间 32.98-38.98 万元，先享提车价 30.98-36.98 万元。据IT之家了解，新车长宽高分别为 5280/1999/1810mm，轴距 3170mm。相比领克 900 车长增加 40mm，车高与轴距各增加 10mm，车宽保持不变。其外观延续家族分体式灯组轮廓，前脸将大灯与中央饰板整合为一体式结构，车尾贯穿式 LED 尾灯中央嵌入可发光的“LYNK&CO”标识。车顶前部集成激光雷达，车身侧面采用半隐藏式",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/378.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/893.htm"
     },
     {
-      "id": "42b03df8-2d23-8162-bfe4-c14958f58024",
-      "title": "苹果一打二：CounterPoint 称 iPhone Duo 全球卖爆，首销 3 周销量逼近三星 Fold8 系列手机",
-      "summary": "IT之家 12 月 3 日消息，市场调查机构 CounterPoint Research 昨日（12 月 2 日）发布博文，对比三星 Galaxy Z Fold8 系列（含 Fold8 和 Fold8 Ultra）以及苹果 iPhone Duo 折叠手机上市 3 周的全球预估销量，发现三星首销数据更亮眼，但是领先优势已收窄。根据该机构统计的全球智能手机周度追踪数据，预估在首销前 3 周，三星 Galaxy Z Fold8 和 Galaxy Z Fold8 Ultra 全球合计销量，要比苹果 iPhone Duo 高出 2%，而且这种优势正在收窄，市场格局随时可能改变。阶段销量表现第一周iPho",
+      "id": "42c03df8-2d23-8150-a04f-d004cb83a931",
+      "title": "微信读书回应大量账号被封：部分账号通过私自安装第三方阅读插件、违规爬取内容并借此牟利",
+      "summary": "IT之家 12 月 4 日消息，近日有大量网友发帖，表示自己的微信读书账号突然被封禁，提示原因为“通过非官方软件登录或使用微信读书”，封号日期基本都是 3 天。对此，微信读书团队今日（12 月 4 日）发布声明称，近期监测到部分账号通过私自安装第三方阅读插件、违规爬取内容并借此牟利。为什么要进行紧急封号处理？微信读书团队解释称，部分插件开发者在明知违规的情况下，仍持续进行平台对抗，不断绕过安全措施、扩大传播。为遏制风险蔓延、保护用户信息的安全，微信读书团队不得已采取紧急封号处理。“我们深知这可能给部分用户带来不便，对此深表歉意，也恳请大家理解与配合。”微信读书团队表示，通过官方渠道使用微信读书",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/377.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/892.htm"
     },
     {
-      "id": "42b03df8-2d23-812f-b28d-c7afffc78442",
-      "title": "蔚来秦力洪：全新 ET5T 改动幅度很大，本月开启预定、明年 4 月交付",
-      "summary": "IT之家 12 月 3 日消息，12 月 2 日，蔚来联合创始人、总裁秦力洪在 2026 年第三季度财报媒体沟通会上披露，全新 ET5T 将于 12 月 19 日举办的 2026 NIO Day 发布并开启预定，2027 年 3 月开启试驾，4 月正式交付。秦力洪进一步介绍说，自己对全新 ET5T 的信心源于品类定位和产品实力。一方面，ET5T 是“智能电动旅行轿车”的开创者，蔚来在中国开辟了“新能源瓦罐（Wagon，旅行车）”的全新品类。另一方面，全新 ET5T 的改动幅度很大，可以与 ES8 从第二代升级到第三代类比。新车空间更大、算力更强，智能化、内饰表现全面提升。蔚来创始人、董事长兼 ",
+      "id": "42c03df8-2d23-8107-9535-d699b8efbbbb",
+      "title": "itch.io 平台宣布接手独立游戏新品节活动，明确禁止开发者发布大量低质 AI 作品",
+      "summary": "IT之家 12 月 4 日消息，Steam 本周宣布取消原定于 2027 年 2 月举办的新品节，打乱了不少独立游戏开发者的宣传计划。对此，另一个汇集大量独立游戏的发行平台 itch.io 于 12 月 2 日宣布接手，将于明年 2 月举办“新游戏、试玩版及更多内容节（New games, demos and more festival）”，为开发者提供展示作品的机会。公开信息显示，itch.io 是一个面向 PC 游戏及其他数字内容的独立游戏发行平台，创作者只需注册账号即可建立个人主页，展示自己的作品，并免费发布游戏、开发素材等内容，无需支付注册费或其他发布费用。此次活动面向各类游戏初版、试",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/376.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/891.htm"
     },
     {
-      "id": "42b03df8-2d23-81fe-bd4a-e9afcf650cff",
-      "title": "Sony's Tom Rothman, 72, says he’ll retire when he can no longer ‘make the plays’",
-      "summary": "Sony film chief Tom Rothman, 72, says it's ageist to ask how much longer he wants to do his job.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-03",
-      "link": "https://www.businessinsider.com/sony-pictures-tom-rothman-retirement-age-hollywood-film-chief-2026-12"
-    },
-    {
-      "id": "42b03df8-2d23-8135-986f-f2a1be2dc8e7",
-      "title": "腾讯《金铲铲之战》PC 版上线：双端数据互通，原生支持键鼠",
-      "summary": "IT之家 12 月 3 日消息，腾讯《金铲铲之战》PC 版今日正式上线，开启 Beta 不删档测试。玩家无需借助安卓模拟器，即可直接在电脑上体验游戏。与此同时，《金铲铲之战》全新 S19 赛季「棱彩音乐盛典」也于移动端和 PC 端同步上线。《金铲铲之战》PC 版延续移动版的核心玩法与内容，支持账号数据及游戏资产互通，并支持跨端匹配。PC 版针对电脑平台进行了专项优化，支持原生键盘、鼠标操作，同时提升了游戏画面清晰度、材质及光影效果。目前 PC 版仍处于不删档 Beta 测试阶段，部分系统和玩法暂未开放。其中，魔典、百科、铲铲会、排行榜、成就、赛季奖励、月卡、星铲会员、收藏家、战利品及幻境等系统",
+      "id": "42c03df8-2d23-8155-a156-e7d4c3eb9e18",
+      "title": "香港券商盈立证券遭安全事件，部分用户电话号码及邮件信息外泄",
+      "summary": "IT之家 12 月 4 日消息，香港券商盈立证券（uSMART）发布邮件，称公司于 12 月 3 日发生一宗个人资料安全事件，部分用户个人资料可能受到影响。盈立证券表示，经初步确认，此次事件并未涉及任何银行及财务资料或交易密码，亦未影响客户账户的存取权限。此次事件涉及的个人资料类别包括姓名、电话号码及电邮地址。根据目前评估，用户的账户及资金资产安全，未受影响。目前，该公司正与相关当局密切合作处理此事，同时正采取适当措施以进一步保障核心基础设施及系统的安全。盈立证券建议用户请勿点击任何未经核实真伪的电邮或短信中的链接，请勿在任何未经核实真伪的网站输入您的手机号码或验证码，亦请勿在未经核实对方身份",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/375.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/890.htm"
     },
     {
-      "id": "42b03df8-2d23-810e-bb20-e920230ba97c",
-      "title": "消息称 MiniMax、月之暗面开始招聘具身智能人才",
-      "summary": "IT之家 12 月 3 日消息，据《财经》杂志近日援引多位知情人士消息，大模型公司 MiniMax（稀宇科技）近期新开具身智能方向岗位。据悉，MiniMax 在招岗位为具身智能方向的大模型算法工程师，岗位职责为研发面向具身智能任务的多模态大模型、探索长程任务、参与多模态数据构建与模型训练，以及搭建可复现的具身能力评测。“MiniMax 招具身大脑相关的人比较隐秘，和公司高层直接对接的 HR (人力) 才会接到需求”，另一位知情人士称，岗位只释放给了特定猎头。IT之家查询互联网发现，该岗位已在 MiniMax 官网社招页面挂出，多家招聘软件中尚未查询到该岗位。此外，大模型独角兽公司月之暗面近期也",
+      "id": "42c03df8-2d23-812c-9d81-ca09634eb76f",
+      "title": "全球首艘 6 风帆助力滚装船交付：一次能装 6 架飞机，填补国内特种船空白",
+      "summary": "IT之家 12 月 4 日消息，据央视新闻报道，全球首艘 6 风帆助力滚装船今日（12 月 4 日）在上海交付，该船采用旋筒风帆与绿色甲醇双燃料发动机相结合的动力推进方案，专用于运输大型客机部件。今天交付的全球首艘 6 风帆助力滚装船，总长约 169 米、宽 23.32 米，船上安装有 6 个像烟囱一样的旋筒风帆。这些风帆用的是航空级别的轻便材料，经过空气动力学优化设计，能大幅提升船的省油能力和经济效益。此外，这艘船还采用了甲醇和柴油双燃料技术，可以实现无硫排放，氮氧化物排放较传统燃油降低 80% 以上，满足国际海事组织要求的最新排放标准。中船集团武昌造船生产管理部部长蔡志敏表示，这艘船是为空",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/374.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/889.htm"
     },
     {
-      "id": "42b03df8-2d23-81e0-a424-f7c24b5ca92d",
-      "title": "歌手泰勒 · 斯威夫特：我会尽一切可能保护自己的音乐不被 AI 利用",
-      "summary": "IT之家 12 月 3 日消息，美国歌手泰勒 · 斯威夫特在当地时间周三接受《好莱坞报道》采访时，谈到了她对 AI 生成音乐的担忧，称这项技术“很奇怪”。“我会尽一切可能来保护我的音乐不被 AI 或其他人重新利用，”泰勒 · 斯威夫特说。“在我的整个职业生涯中，我一直努力争取拥有保护自己音乐的权利。我们必须不断寻找方法来保护我们的音乐、我们的声音、我们的表达方式，以及那些从未说出的话语。”泰勒 · 斯威夫特补充说：“我们必须不断采取措施来阻止互联网传播那些可能误导人们的信息。无论是关于我婚礼的假照片，还是因为我的音乐而出现的奇怪歌曲，这些都很奇怪。我认为，人类的真实体验永远是最重要的，但我们仍",
+      "id": "42c03df8-2d23-8176-a7de-c3fe5f942ffe",
+      "title": "字节火山引擎：有群众因购买非官方 Seedance API 被诈骗 700 余万，平台已对五家违约转售公司采取措施",
+      "summary": "IT之家 12 月 4 日消息，字节跳动旗下火山引擎今日发布 Seedance API 转售事件声明，称近期收到上海警方的协查通知，有群众因购买非官方的 Seedance API 被诈骗 700 余万。火山引擎特此提醒终端客户：接入未经官方授权的模型 API，存在较大的数据隐私、商业秘密、资金诈骗和内容安全风险，目前已有多家终端客户因此遭到较大损失及纠纷。火山引擎官方表示：为了保障客户的合法权益和数据安全，我们谨提示您避免通过非官方渠道购买模型服务。市场上任何出现以“火山 Seedance 模型接口”“Seedance 低价中转接口”“代充代调 Seedance API”等名义提供服务的公司，",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/371.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/888.htm"
     },
     {
-      "id": "42b03df8-2d23-817e-ab48-df46c06bb6a8",
-      "title": "滴滴听障司乘无障碍服务上线，为听障司机免费配备“沟通屏”",
-      "summary": "IT之家 12 月 3 日消息，12 月 3 日是国际残疾人日，滴滴宣布面向听障司机和听障乘客的无障碍服务在全国正式上线。据滴滴官方介绍，听障司机或乘客可通过滴滴 App 的文字沟通提示、尾号核对、快捷消息等功能完成沟通。乘客拨打听障司机电话时，会收到“司机师傅有听力障碍，请优先使用文字消息沟通”的提示；行程中，乘客端全程显示无障碍沟通卡片，提供“沟通小贴士”和手语教学内容。在服务保障方面，滴滴在派单时会自动避开必须语音沟通支持的订单，包括认证盲人乘客、醉酒乘客的订单。对因听障造成沟通不便而产生的投诉，经核实符合规则的将豁免处罚。对于认证后的听障乘客，滴滴会告知司机优先通过文字联系，并在司机拨",
+      "id": "42c03df8-2d23-81af-b2c8-eeb42a3376e3",
+      "title": "美最大外卖平台 DoorDash 遭数据泄露，美加澳新用户地址、联系信息被窃",
+      "summary": "IT之家 12 月 4 日消息，据彭博社报道，美国最大外卖平台 DoorDash 披露，未经授权者利用 AI 工具，获取了美国、加拿大、澳大利亚和新西兰用户的实际地址及联系信息。DoorDash 网站上的事件说明页面显示，公司于 11 月发现此次数据泄露。攻击者身份尚未查明，未经授权的访问则已被切断。此外，DoorDash 目前已修复受影响的系统，并向执法部门报告。DoorDash 还聘请了独立网络安全公司，协助处理此次事件并进一步加固系统安全。此次事件涉及的信息绝大部分为联系信息，包含了姓名、电子邮件地址、电话号码，以及配送地址或送达地点。不过，完整的银行账户信息、支付卡信息或密码则没有受到",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/372.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/887.htm"
     },
     {
-      "id": "42b03df8-2d23-8187-bced-ed09d0d23824",
-      "title": "国产大众 CC 停产，“最美大众”累计生产超 54 万辆",
-      "summary": "IT之家 12 月 3 日消息，博主 @SugarDesign 今日发文称大众 CC 正式停产，该车此前被誉为“最美大众”。从其公布的图片来看，大众 CC 从 2010 年 3 月 28 日到 2026 年 12 月 2 日，累计生产 545662 辆。其实，早在 2024 年 2 月，大众汽车便宣布计划削减几款低产量车型，以专注于更受欢迎的产品，特别提到了大众 CC 海外车型“Arteon”，最后一辆 Arteon 轿车于 2023 年完成组装。据IT之家了解，大众 CC 由一汽-大众于 2010 年引入国内，2026 款搭载 2.0T 高 / 低功率发动机，指导价为 22.49 万-24.",
+      "id": "42c03df8-2d23-816a-b1f6-e83e115977b7",
+      "title": "史上首次全手机直播大型晚会，2026 鸿蒙星光盛典设立 22 个华为 Mate 90 系列拍摄机位",
+      "summary": "IT之家 12 月 4 日消息，2026《鸿蒙星光盛典》将于 12 月 5 日在深圳湾体育中心“春茧”体育场举办，共同见证鸿蒙应用体验进入成熟好用阶段。根据央视频今日晒出的预热视频，2026《鸿蒙星光盛典》是史上首次全手机直播大型晚会，11 路升降机位、3 路滑轨机位、6 路游机、1 路特殊机位、1 路 AR 虚拟机位，共 22 个专属手机机位全方位记录。央视频报道称，总台技术制作团队自研“黑科技”，搭载鸿蒙系统的手机 Mate 90 系列实现专业级拍摄。据IT之家此前报道，在 10 月 1 日举行的华为 Mate 90 系列及全场景新品发布会上，华为年度旗舰 —— Mate 90 系列手机正",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/355.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/886.htm"
     },
     {
-      "id": "42b03df8-2d23-811e-955b-cf341232b487",
-      "title": "Motional 在拉斯维加斯启动无安全员 Robotaxi 商业运营",
-      "summary": "IT之家 12 月 3 日消息，由现代汽车集团控股的 Robotaxi 企业 Motional 当地时间昨日宣布，其已在美国内华达州拉斯维加斯通过 Uber 平台启动自动驾驶出租车的无安全员商业运营。IT之家了解到，Motional 此前于 2022 年与 Uber 合作启动了在拉斯维加斯的受监督 Robotaxi 试点，至今已提供超 100 万英里的自动驾驶服务。其 Robotaxi 基于现代 IONIQ 5 量产车打造，集成了一系列智能服务。Uber 总裁兼首席运营官 Andrew Macdonald 表示：拉斯维加斯正成为自动驾驶汽车的激动人心的目的地，我们很高兴能与 Motional ",
+      "id": "42c03df8-2d23-813c-ba8f-c268d5ae09ef",
+      "title": "韩国 KGM（原双龙）发布新一代雷斯特：基于奇瑞瑞虎 9 打造",
+      "summary": "IT之家 12 月 4 日消息，当地时间 1 日，韩国车企 KG Mobility（KGM，前身为双龙汽车）发布了新一代旗舰 SUV 雷斯特 PHEV。新车告别上一代的梯形车架底盘，转而采用来自中国的承载式车身架构，换上全新设计，并首次引入电气化动力系统。新车是 KGM 旗下尺寸最大的 SUV，整体呈现跨界 SUV 风格，外观设计汲取了 Jeep、悍马和路虎揽胜等车型的元素。其前脸采用五孔格栅，头灯两侧延伸出两排 LED 灯带，搭配线条立体的引擎盖。转向灯布置在车身同色保险杠中央，进气口周围则采用亮黑色装饰。▲ 瑞虎 9车身侧面相对简洁，轮拱饰板与车身同色，环绕式车窗轮廓则与奇瑞瑞虎 9 颇为",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/356.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/858.htm"
     },
     {
-      "id": "42b03df8-2d23-81b1-bee7-d92053b24431",
-      "title": "《Roblox》游戏反作弊劫持 Windows 资源管理器发通知，微软工程师回应",
-      "summary": "IT之家 12 月 3 日消息，部分玩家近期发现，他们在电脑上游玩《Roblox》游戏时会遇到一条“Windows 资源管理器”发出的通知，内容是“第三方软件正在干扰 Roblox。如果您正在使用漏洞利用或逆向工程软件，请卸载。”IT之家注意到，微软资深工程师 Raymond Chen 前天表示，这条通知并不是由 Windows 或微软发出，而是《Roblox》内置的 Hyperion 反作弊系统劫持了 Windows 资源管理器，然后发出通知。至于通知的标题为何会显示为“Windows 资源管理器”？Raymond Chen 解释称，Windows 系统的通知通常会显示发出通知的程序名称。而",
+      "id": "42c03df8-2d23-8182-8b36-cfad5014580b",
+      "title": "IT之家全新 Windows 客户端开启公测，诚邀报名参加 ~！",
+      "summary": "原文地址：《全新 WinUI 3 版「IT之家」Windows 客户端外部测试开启！诚邀家友抢先体验！》。",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/339.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/857.htm"
     },
     {
-      "id": "42b03df8-2d23-81d3-92a3-d4b8d899c4a7",
-      "title": "研究显示：欧盟七成在售电动汽车难获“欧洲制造”补贴",
-      "summary": "IT之家 12 月 3 日消息，据英国《金融时报》报道，最新分析显示，按照欧盟旨在保护本土车企、对抗中国竞争对手的相关规定，目前在欧盟销售的电动汽车中，约七成无法拿到“欧洲制造”补贴。据IT之家了解，这项分析由欧洲汽车制造商协会（Acea）委托开展。该协会希望欧盟放缓推行“欧洲制造”规则，给本土车企留出更多调整时间。相关法规定于本月敲定，初衷是奖励在欧洲造车、且零部件本地采购的厂商，符合条件者可以获得欧盟补贴以及公共项目订单。但部分西方车企，包括一些欧洲本土企业，担心如果不延后合规期限，中国竞争对手反而更容易拿到补贴。“欧洲制造”政策源于法国扶持本土制造业的诉求。欧盟政客将其宣传为保护欧洲汽车",
+      "id": "42c03df8-2d23-8100-8eaf-dd017f4cb0c5",
+      "title": "苹果前设计总监：iOS 26 液态玻璃早已为折叠 iPhone Duo 铺路",
+      "summary": "IT之家 12 月 4 日消息，在最新一期 Power On 播客节目中，苹果前设计总监艾伦 · 戴（Alan Dye）表示，苹果的“液态玻璃”界面并非单纯为了美化现有设备，早在设计阶段便为可折叠设备、空间计算及尚未发布的未来硬件预留了空间。IT之家查询公开资料，艾伦 · 戴于 2006 年加入苹果公司，于 2015 年起担任人机界面设计副总裁，统管苹果各平台的界面与交互设计，影响了 iPhone、Apple Watch、Vision Pro 等产品的软件体验。他于 2025 年年底离开苹果，转任 Meta 首席设计官。在播客节目中，艾伦 · 戴非常认可苹果设计团队在“液态玻璃”上的工作，并表",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/329.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/855.htm"
     },
     {
-      "id": "42b03df8-2d23-81f3-aa8e-e4a18ed00f36",
-      "title": "2028 款宝马阿尔宾纳 Alpina XB7 原型车路测图曝光，有望搭载 V8 发动机",
-      "summary": "IT之家 12 月 3 日消息，汽车媒体 autoevolution 昨日（12 月 2 日）发布博文，分享了一组抓拍的路测图，展示了 2028 款宝马 Alpina XB7 原型车，这款新车预估将于 2027 年上市。外观方面，新一代 Alpina XB7 延续了宝马 X7 标志性的大尺寸双肾型进气格栅，整体轮廓与现款车型相比变化并不剧烈。分体式前大灯造型更加纤细，配合重新设计的下保险杠和大尺寸进气口，使前脸更具攻击性。新车最具辨识度的细节，是首次出现的琥珀色日间行车灯。该设计与宝马 M 系列车型的黄色日间行车灯并不相同，预计将成为 Alpina 车型的专属视觉标识。车侧配备大尺寸轮毂、大规",
+      "id": "42c03df8-2d23-81c6-a188-e3fa1d2b5932",
+      "title": "赵长江将任奇瑞股份市场与营销副主任兼 iCAR 执行副总，负责 iCAR 品牌运营管理",
+      "summary": "IT之家 12 月 4 日消息，今天上午，原智界汽车执行董事及执行副总裁 @赵长江Pro 公布了自己最新的职位变化：根据集团安排，自己将出任奇瑞股份有限公司的市场与营销副主任，兼 iCAR 汽车的执行副总，负责 iCAR 品牌的运营管理工作。赵长江回忆道，自己加入智界时，智界刚刚迈入 2.0 发展新阶段，尹董（IT之家注：奇瑞汽车董事长尹同跃）曾提出，品牌要实现智造突破、产品突破、规模突破，持续打造新旗舰、树立新标签、沉淀新价值。有幸伴品牌走过这一段向上之路。如今，智界三年累计交付突破 20 万台；智界 V9 连续多月稳居 40 万 + 高端 MPV 细分销量冠军，RX 拿下浙赛中国品牌性能量",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/315.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/854.htm"
     },
     {
-      "id": "42b03df8-2d23-8120-980c-c58a3a24fa72",
-      "title": "华为“鸿蒙生态集体大功连表彰大会”余承东讲话视频流出：山花烂漫，万紫千红",
-      "summary": "IT之家 12 月 3 日消息，华为昨日在东莞举办“鸿蒙生态集体大功连表彰大会”，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东发表了题为《山花烂漫，万紫千红》主题讲话。▲ 图源：华为官网 | 华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东发表演讲IT之家注意到，目前，余承东在“鸿蒙生态集体大功连表彰大会”讲话视频已流出（昨日率先公开的为文字版）。作为参考，余承东讲话原文如下：截止到 2026 年 12 月 2 日，鸿蒙生态物联网设备规模突破 14.8 亿，搭载 HarmonyOS 5/6/7 的手机、平板和电脑设备数量突破 1.03 亿，可获取的应用和元服务超",
+      "id": "42c03df8-2d23-812b-a0a6-d10d98085da1",
+      "title": "七彩虹公布 X7 358H 轻薄本源 Air 14 Ultra 更多细节：960g 机身支持 40W 性能释放",
+      "summary": "IT之家 12 月 4 日消息，七彩虹 (Colorful) 今日披露了其轻薄笔记本电脑源 Air 14 Ultra 更多细节。IT之家此前已在今年 9 月报道过这款机型。源 Air 14 Ultra 基于英特尔酷睿 Ultra X7 处理器 358H，机身轻至 960g、薄至 14.85mm，支持 40W 性能释放。此外，其预装腾讯 Marvis AI 管家，可在效率模式与本地模式间一键切换。IT之家获悉，七彩虹将于 12 月 12 日 14:00 在京东 MALL（武汉光谷店）举行源 Air 14 Ultra“AI 智能体电脑”新品品鉴会。",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/310.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/853.htm"
     },
     {
-      "id": "42b03df8-2d23-8181-89d2-e9d81f4f3df2",
-      "title": "消息称某厂子系旗舰搭载骁龙 8E6+ 全局超高刷，预计归属小米 REDMI K100 系列",
-      "summary": "IT之家 12 月 3 日消息，博主 @数码闲聊站 今日曝光某子系旗舰新机部分规格，预计明年上半年推出。结合该博主此前的爆料习惯，预计新机归属于小米 REDMI K100 系列。据其爆料，该机搭载第六代骁龙 8 至尊版处理器 + 独显芯片，顶配版提供 16GB+1TB 版本，支持全局超高刷，并带来“行业最新最强主动散热风扇”。IT之家注意到，该博主此前已曝光某子系 2nm 旗舰新机的部分屏幕规格，同样被认为是小米 REDMI 旗下。该机搭载“大满配新屏”，搭载 2K 分辨率 +185Hz 刷新率，支持 Pol-less 去偏光，采用 Lipo 物理四等边设计，配备 AR 抗反射膜，手动亮度超 ",
+      "id": "42c03df8-2d23-810f-937f-cc654df3e8ca",
+      "title": "realme 真我 17 Ultra 手机跑分曝光：高通第五代骁龙 8 芯片 +12GB 内存",
+      "summary": "IT之家 12 月 4 日消息，科技媒体 Notebookcheck 昨日（12 月 3 日）发布博文，报道称型号为 RMX5341 的 realme 真我手机现身 GeekBench 跑分库，7.1.0 版本单核成绩为 1,956 分，多核成绩为 8,272 分，该手机上市后预估名为 realme 真我 17 Ultra。配置方面，realme 真我 17 Ultra 将会采用高通第五代骁龙 8 芯片（Snapdragon 8 Gen 5），相比前一代的骁龙 7 Gen 4 芯片会有较大性能提升。此外配备 12GB 内存，运行安卓 17 系统。IT之家此前报道，这款手机或将提供银色、红色两种",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/271.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/852.htm"
     },
     {
-      "id": "42b03df8-2d23-81ad-bf31-e76f9cf0412e",
-      "title": "全球首富马斯克：未来 AI 可能比人聪明，但人类依然不可替代",
-      "summary": "IT之家 12 月 3 日消息，12 月 1 日作客《God Coded》播客节目，在和主持人利尔 · 莱博维茨（Liel Leibovitz）谈到超级智能（SI，也称 AI），全球首富埃隆 · 马斯克（Elon Musk）表示，目前尚无法确定数字超级智能是否足够稳健，因此人类仍具有不可替代的价值。IT之家附上相关视频如下：马斯克在采访中认为至少在地球环境中，人类已经展现出较强的适应和生存能力，可以在潜在超级智能失控时充当“最后保障”。马斯克长期主张推进火星殖民。他认为，让生命扩展至多颗行星，不仅能扩大意识的范围和规模，也能为地球生物圈提供备份，降低地球遭遇重大灾难时生命文明中断的风险。他还提",
+      "id": "42c03df8-2d23-8181-9bce-fce9b4b6d58d",
+      "title": "华硕推出 UGen Intel Arc Pro B65 Super 32GB 显卡，设计与同系列 B70 类似",
+      "summary": "IT之家 12 月 4 日消息，华硕 (ASUS) 现已推出 UGen Intel Arc Pro B65 Super 32GB 显卡，这是目前已知的首款锐炫专业版 B65 Super 产品。相较原版产品，B65 Super 的 GPU 最大频率从 2.4GHz 提升到 2.75GHz，官方 TBP 则从 200W 增至 260W；其余规格则保持不变。华硕的 UGen Intel Arc Pro B65 Super 32GB 物理设计与同系列 B70 类似：采用单涡轮风扇散热，长 267mm、宽 111mm、厚 2 槽，配备尾端 12V-2×6 供电。值得注意的是，该显卡的 TBP 达到 28",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/265.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/851.htm"
     },
     {
-      "id": "42b03df8-2d23-8158-a1fa-e192b36c1560",
-      "title": "亚马逊与 Anthropic、OpenAI 合作，客户可在自有数据中心部署先进模型",
-      "summary": "IT之家 12 月 3 日消息，Amazon（亚马逊）当地时间 2 日在年度 re:Invent 大会上宣布，通过 AWS AI Factory，客户可在自有数据中心部署来自 Anthropic、OpenAI 的先进模型，将推理过程保留在受控设施内。在 AWS AI Factory 模式下，客户提供数据中心和电力，亚马逊则负责构建专用、完全托管的 AI 基础设施和 AWS 服务。AWS Nitro 网络系统对 AI 芯片实行零操作员访问权限，防止任何人访问敏感客户数据。此次发布后，客户可以使用 Anthropic 和 OpenAI 模型来满足具有严格安全性、监管要求和数据主权要求的工作负载。",
+      "id": "42c03df8-2d23-8132-a6f5-cd5f2950e41a",
+      "title": "漫威《复仇者联盟 5》电影确认没有零点场，12 月 16 日 9 点中国大陆首映",
+      "summary": "IT之家 12 月 4 日消息，据猫眼专业版显示，漫威电影《复仇者联盟 5》发行通知已出，12 月 16 日 9 点起片，没有像《复仇者联盟 4》那样的零点场首映。发行通知还显示，《复仇者联盟 5》有 2D 和 3D 版本可选，以及杜比视界、中国巨幕、IMAX、CINITY 等版本。《复仇者联盟 5》电影票预售今日正式开启，影片将讲述多元宇宙的故事，会链接 X 战警、神奇四侠等超级英雄的世界。而毁灭博士在故事里将执行他的计划 —— 多元宇宙碰撞导致了他的家庭破碎，因此他决定创造一个全新秩序的宇宙。本片将由罗素兄弟回归执导，小罗伯特・唐尼、克里斯・埃文斯、克里斯・海姆斯沃斯、佩德罗・帕斯卡、凡妮",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/266.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/850.htm"
     },
     {
-      "id": "42b03df8-2d23-818c-9fde-d5fad435b9c1",
-      "title": "首席玩家推出 OVERFLOW OV8S 海景房机箱：三面曲线玻璃设计，599 元起",
-      "summary": "IT之家 12 月 3 日消息，首席玩家现已推出 OVERFLOW OV8S 电脑机箱。这款产品拥有三面曲线玻璃设计，全景无立柱，支持安装屏幕，售价 599 元起。据介绍，这款机箱的正面 / 侧面带有曲面玻璃，可带来无遮挡的全景开放视角，配备 9.16 英寸 1920*462 分辨率 IPS 屏幕，支持上传各种图片、视频。同时，这款机箱兼容 ATX、M-ATX、ITX 主板，显卡限长 400mm，配备一体式侧透 ARGB 风扇，三反三正。前面板搭载 USB 3.0 Type-A、USB Type-C、USB 2.0、3.5mm 等接口，自带显卡支架，可自由调节。此外，这款机箱支持安装背插主板，",
+      "id": "42c03df8-2d23-818d-9985-c32aff1a576f",
+      "title": "Momenta 拿下长沙市自动驾驶汽车测试号牌，可在当地开展路测",
+      "summary": "IT之家 12 月 4 日消息，Momenta 今天（4 日）上午通过公众号宣布，11 月 30 日，Momenta 获颁长沙市自动驾驶汽车测试号牌，可在当地开展自动驾驶道路测试。此次获牌进一步拓展了 Momenta Robotaxi 在国内的测试范围。IT之家从官方新闻稿获悉，长沙是全国首批智能网联汽车“车路云一体化”应用试点城市之一，测试路网覆盖商圈、景区、高校和居住区等多类场景。获牌后，Momenta 将在当地开展 Robotaxi 实车测试，持续提升自动驾驶系统在复杂城市道路中的安全性和适应性，并参与长沙智能网联汽车产业生态建设。在长沙获牌前，Momenta 已在中国、阿联酋和德国的六",
       "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/264.htm"
+      "publishTime": "2026-12-04",
+      "link": "https://www.ithome.com/1/036/849.htm"
     },
     {
-      "id": "42b03df8-2d23-817c-a64d-cd41045924c5",
-      "title": "何小鹏：小鹏人形机器人定价将超 30 万元，利润率可能在 50% 左右",
-      "summary": "IT之家 12 月 3 日消息，据财联社 12 月 3 日报道，小鹏集团董事长兼 CEO 何小鹏最新表示，小鹏的人形机器人定价将超过 30 万元人民币（4.5 万美元），其利润率可能在 50% 左右。何小鹏预测，未来 3 至 5 年，小鹏人形机器人业务的利润有望超过汽车业务。按目前生产计划，约 98% 的机器人将供外部商业合作伙伴使用；门店导购、博物馆导览等服务场景现阶段更具经济性，未来可逐步拓展至工业应用。IT之家注意到，小鹏集团董事长、CEO 何小鹏在 2026 广州车展期间的活动中曾谈到了小鹏机器人。他表示，机器人作为小鹏的生态产品，交付后首年预计实现良好盈利。技术上，机器人产品 IRO",
-      "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/263.htm"
+      "id": "42c03df8-2d23-814a-8bc9-c776d2408d25",
+      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+      "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...查看全文",
+      "source": "少数派",
+      "publishTime": "2026-12-04",
+      "link": "https://sspai.com/post/119956"
     },
     {
-      "id": "42b03df8-2d23-81b1-928c-c92d62e91ba6",
-      "title": "曝华为明年新机主打「阔」：直屏、折叠、影像 / 高端旗舰、中端拍照机都要「阔」",
-      "summary": "IT之家 12 月 3 日消息，博主 @数码闲聊站 今日发文称，某厂明年规划的新机还是主打「阔」。阔直板、微阔屏、小阔折、大阔折，影像旗舰、年度高端旗舰、中端拍照机，通通都要「阔」。从博主的暗示表情和评论区讨论来看，博主所指的厂商是华为。根据博主所爆料新机所属的定位及品类来看，预计华为明年 nova、Pura、Mate 系列都将推出阔屏机型。有网友认为：“小阔折已经没什么前途了。阔直板就是用来替代小阔折的。”博主回复称：“小阔折也是百万级销量，至少下代还会做。”据IT之家昨日报道，博主 @数码闲聊站 透露，华为 2027 年度旗舰评估「微阔屏」，新开屏尺寸更大，有 3D 人脸识别。目前，华为搭",
-      "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/262.htm"
-    },
-    {
-      "id": "42b03df8-2d23-814e-812f-efc479591cac",
-      "title": "消息称 LG 电子剥离电视业务交易谈判顺利，正与京东方协商股权比例",
-      "summary": "IT之家 12 月 3 日消息，韩媒 Money Today 当地时间今日报道称，LG 电子正就剥离其 MS（显示器解决方案）部门下属电视相关业务与京东方进行磋商。该谈判进展顺利，双方正协商在拆分后实体中的持股比例。▲ LG OLED evo AI W7京东方显示业务长期以来主打 toB。如果能与 LG 电子达成交易，该企业可获得进军 toC 市场的重要抓手，也方便其拓展全球市场销路。报道宣称，LG 电子计划效仿索尼与 TCL 成立合资企业 BRAVIA 的模式处理其电视业务。该企业选择分拆是为了将更多精力放到汽车电子、暖通空调、机器人等新兴战略增长点上。参考https://www.mt.co",
-      "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/261.htm"
-    },
-    {
-      "id": "42b03df8-2d23-813f-88d1-f209bd8b0a28",
-      "title": "Cloudflare 在中国大陆推出 Turnstile 人机验证服务，速度为原先 10 倍",
-      "summary": "IT之家 12 月 3 日消息，Cloudflare 于当地时间 12 月 2 日宣布，在中国大陆正式推出 Turnstile 人机验证服务。根据 Cloudflare 官方公告，该服务将验证请求和令牌校验转移至中国大陆境内的端点处理，避免跨境网络调用，官方称验证速度可提升至原来的 10 倍。Cloudflare 表示，对于在中国大陆提供服务的企业，这一调整有助于减少用户在注册、登录及其他受保护交互过程中的等待时间。套餐方面，中国大陆版 Turnstile 已包含在 Turnstile 企业版（Turnstile Enterprise）中，用户无需另外订阅 Cloudflare 中国网络服务。",
-      "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/260.htm"
-    },
-    {
-      "id": "42b03df8-2d23-810e-8a9d-c12c1e6d424e",
-      "title": "Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing",
-      "summary": "Nvidia CEO Jensen Huang plans to reiterate that he did not believe he or Nvidia knowingly enabled chip smuggling in his Thursday testimony in front of the Senate Banking Committee, according to a copy of his opening statement shared with reporters. “It is my belief that Nvidia has not sold ...",
+      "id": "42c03df8-2d23-81cb-894f-fd4709d272fe",
+      "title": "Sen. Warren Says Nvidia CEO ‘Demonstrably Lied’ to Congress, Seeks Criminal Referral",
+      "summary": "Senator Elizabeth Warren on Thursday told MSNOW that she would start the process of referring Nvidia CEO Jensen Huang’s testimony before the Senate Banking Committee to the Department of Justice for a perjury investigation. She said Huang “demonstrably lied to Congress,” without saying what the ...",
       "source": "The Information",
-      "publishTime": "2026-12-03",
-      "link": "https://www.theinformation.com/briefings/jensen-huang-deny-chip-smuggling-promise-investigate-megaspeed-senate-hearing"
+      "publishTime": "2026-12-04",
+      "link": "https://www.theinformation.com/briefings/sen-warren-says-nvidia-ceo-demonstrably-lied-congress-seeks-criminal-referral"
     },
     {
-      "id": "42b03df8-2d23-813c-a074-efb80b7e455f",
-      "title": "世界经济论坛：预计到 2032 年，AI 将带来 1900 万个新岗位并淘汰 1800 万个岗位",
-      "summary": "IT之家 12 月 3 日消息，据彭博社报道，世界经济论坛指出，未来五年，人工智能将创造数百万个就业机会。不过，许多因原有岗位消失而失业的劳动者，可能难以重新找到工作。当地时间 3 日，世界经济论坛发布的报告显示，雇主预计，到 2032 年，全球就业岗位将新增 2.17 亿个，同时减少 1.28 亿个，最终净增 8900 万个。其中，AI 预计将带来约 1900 万个新岗位，同时使 1800 万个岗位消失，成为推动就业结构变化的最大单一因素。报告也反映出劳动者转行面临的困难。到 2032 年，近三分之二的劳动者需要接受职业培训，但预计仍有 14% 的人无法获得培训，高于 2025 年的 11%",
-      "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/257.htm"
+      "id": "42c03df8-2d23-8166-962b-f19ef64f70f2",
+      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+      "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-04",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html"
     },
     {
-      "id": "42b03df8-2d23-81ee-8230-e0bc96f10275",
-      "title": "领英 AI 帖子泛滥：占比超四成，平台治理措施效果有限",
-      "summary": "IT之家 12 月 3 日消息，据彭博社报道，对詹姆斯 · 诺尔（James Noll）来说，装上 AI 内容检测工具刷领英（LinkedIn），就像戴上了一副“魔法眼镜”。这位住在英国曼彻斯特、49 岁的软件工程师，对大量被标记为 AI 生成的帖子感到头疼。不过他也说，这个检测工具帮他省下不少时间：“那些帖子我干脆点都不会点开。”AI 内容检测公司 GPTZero 的一项分析显示，今年 5 月到 10 月发布在领英上的帖子里，约有四成完全由 AI 生成，还有 5% 是人和 AI 合作完成。这项分析扫描了超过 1000 万条 GPTZero 浏览器扩展用户看到的帖子，结果显示，AI 帖子占比从",
-      "source": "IT之家",
-      "publishTime": "2026-12-03",
-      "link": "https://www.ithome.com/1/036/258.htm"
+      "id": "42c03df8-2d23-814d-911d-c10d22baefc4",
+      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-04",
+      "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
     },
     {
-      "id": "42b03df8-2d23-813b-82da-c4a5adb6a4af",
-      "title": "Top Tuft & Needle Promo Codes for December 2026",
-      "summary": "Save 30% on best-selling mattresses with our top Tuft & Needle coupon codes.",
-      "source": "Wired",
-      "publishTime": "2026-12-03",
-      "link": "https://www.wired.com/story/tuft-and-needle-promo-code/"
+      "id": "42c03df8-2d23-8192-87f6-cb68b7f8a668",
+      "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+      "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-04",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html"
     },
     {
-      "id": "42b03df8-2d23-81aa-86e4-cfb8ed292c5f",
-      "title": "Vitamix Promo Codes and Deals: $25 Off + Free Shipping",
-      "summary": "Score discounts on blenders, food processors, immersion blenders, and more with our selection of Vitamix coupons and deals.",
-      "source": "Wired",
-      "publishTime": "2026-12-03",
-      "link": "https://www.wired.com/story/vitamix-promo-code/"
-    },
-    {
-      "id": "42b03df8-2d23-8122-aa61-dbc71b955867",
-      "title": "Hostinger Promo Code: 85% Off for December 2026",
-      "summary": "Discover exclusive Hostinger promo codes, discounts, and deals on web hosting, cloud plans, and domain registration. Save big on your next Hostinger purchase today.",
-      "source": "Wired",
-      "publishTime": "2026-12-03",
-      "link": "https://www.wired.com/story/hostinger-coupon-code/"
-    },
-    {
-      "id": "42b03df8-2d23-81d7-a362-e67f8e3fb4cf",
-      "title": "Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026",
-      "summary": "Upgrade your setup with Sony’s newest releases. Save on industry-leading noise-canceling audio, and pro-level Alpha cameras.",
-      "source": "Wired",
-      "publishTime": "2026-12-03",
-      "link": "https://www.wired.com/story/sony-promo-code/"
-    },
-    {
-      "id": "42b03df8-2d23-81e9-837f-c7c373bf99a6",
-      "title": "SteelSeries Coupon Codes: 15% Off in December 2026",
-      "summary": "Unlock exclusive discounts on SteelSeries' award-winning gaming headsets, keyboards, and accessories.",
-      "source": "Wired",
-      "publishTime": "2026-12-03",
-      "link": "https://www.wired.com/story/steelseries-coupon-code/"
-    },
-    {
-      "id": "42b03df8-2d23-8198-9e82-dc15c8df7dff",
-      "title": "B&H Photo Promo Codes and Deals This December 2026",
-      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
-      "source": "Wired",
-      "publishTime": "2026-12-03",
-      "link": "https://www.wired.com/story/bh-photo-coupon/"
-    },
-    {
-      "id": "42b03df8-2d23-8150-8196-f2d025767e15",
-      "title": "Meta Quest Promo Codes and Coupons for December 2026",
-      "summary": "Experience cutting-edge VR and save up to 20% with coupons for the latest games, Meta Quest 3, Ray-Ban AI glasses, and more deals.",
-      "source": "Wired",
-      "publishTime": "2026-12-03",
-      "link": "https://www.wired.com/story/meta-quest-promo-code/"
-    },
-    {
-      "id": "42b03df8-2d23-8111-b21a-edfbd993f50c",
-      "title": "20% Off Sephora Promo Code | December 2026",
-      "summary": "Earn more points on skincare purchases when you use our Sephora coupon.",
-      "source": "Wired",
-      "publishTime": "2026-12-03",
-      "link": "https://www.wired.com/story/sephora-promo-code/"
-    },
-    {
-      "id": "42b03df8-2d23-814e-8f93-d4cabf944a8e",
-      "title": "Bose Promo Code: 40% Off for December 2026",
-      "summary": "Get at least 40% off headphones, speakers, soundbars, and other audio products from Bose.",
-      "source": "Wired",
-      "publishTime": "2026-12-03",
-      "link": "https://www.wired.com/story/bose-coupon-code/"
-    },
-    {
-      "id": "42b03df8-2d23-8142-942e-f2224936b7a6",
-      "title": "Boy Throb got its fourth member to the US on an O-1 visa. Now, they’re chasing a Grammy.",
-      "summary": "Boy Throb got its fourth member, Darshan Magdum, into the US on an O-1 visa. Now, they're fighting imposter syndrome on their way to a Grammy.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-03",
-      "link": "https://www.businessinsider.com/boy-throb-indian-member-us-o1-visa-chasing-grammy-2026-12"
-    },
-    {
-      "id": "42b03df8-2d23-8134-8ad2-c26922ae57ad",
-      "title": "OpenAI and SpaceX are … friends again?",
-      "summary": "OpenAI said it will let SpaceX continue to use its latest AI models, a few months after it said Elon Musk's companies couldn't be trusted.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-03",
-      "link": "https://www.businessinsider.com/openai-spacex-grok-build-cursor-model-access-altman-musk-feud-2026-12"
-    },
-    {
-      "id": "42b03df8-2d23-8147-856a-e0dc0d239013",
-      "title": "Jensen Huang says he didn't 'see clearly' Nvidia's place in geopolitics. Read his statement before his public testimony.",
-      "summary": "Nvidia CEO Jensen Huang is scheduled to appear before the US Senate Banking Committee On Thursday. Read his prepared remarks.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-03",
-      "link": "https://www.businessinsider.com/jensen-huang-banking-committee-public-testimony-prepared-remarks-2026-12"
-    },
-    {
-      "id": "42b03df8-2d23-81da-a545-c11ba82a7294",
-      "title": "Xbox is giving every Xbox user a chance to be a game dev",
-      "summary": "Xbox is letting developers build and test games on standard consoles.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-03",
-      "link": "https://www.businessinsider.com/xbox-developers-build-test-games-retail-consoles-2026-12"
-    },
-    {
-      "id": "42b03df8-2d23-817f-8283-fdd2d537c925",
-      "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-      "source": "BBC Tech",
-      "publishTime": "2026-12-03",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "42b03df8-2d23-8115-8dbd-fbec8ccac0ee",
-      "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-      "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+      "id": "42c03df8-2d23-81f2-8406-ed7acce72fcb",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
       "source": "TechCrunch",
-      "publishTime": "2026-12-03",
-      "link": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/"
+      "publishTime": "2026-12-04",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+    },
+    {
+      "id": "42c03df8-2d23-81a2-abab-eec331979771",
+      "title": "Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says",
+      "summary": "OpenAI and Anthropic made new discoveries in encryption systems currently in use, triggering the National Security Agency’s advisory to urge an immediate switch to updated encryption methods, the Financial Times reported Thursday citing the UK National Cyber Security Centre and multiple ...",
+      "source": "The Information",
+      "publishTime": "2026-12-04",
+      "link": "https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says"
+    },
+    {
+      "id": "42c03df8-2d23-819b-8cff-f2b247ffd115",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-04",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+      "id": "42c03df8-2d23-8159-a324-d0ec77594de6",
+      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+      "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文",
+      "source": "少数派",
+      "publishTime": "2026-12-04",
+      "link": "https://sspai.com/post/119998"
+    },
+    {
+      "id": "42c03df8-2d23-81d0-aefd-d3718a18c86a",
+      "title": "Why people see totally different social media comments",
+      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "source": "BBC Tech",
+      "publishTime": "2026-12-04",
+      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "42c03df8-2d23-8182-b790-e75f5cd4601c",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-04",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+    },
+    {
+      "id": "42c03df8-2d23-81ec-9efa-c82364284088",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the",
+      "source": "The Verge",
+      "publishTime": "2026-12-04",
+      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
+    },
+    {
+      "id": "42c03df8-2d23-810e-aba0-ef80a8ff0bb7",
+      "title": "Bipartisan Jensen Huang Pile-On Undermines Nvidia Conspiracy Theories",
+      "summary": "Greetings!No matter how rotten your Thursday was, take solace in the fact that it probably wasn’t as bad as Jensen Huang’s. There have been a lot of public spankings of tech CEOs in Congressional hearings in recent years, but none of those people had to deal with questions about whether it was stand",
+      "source": "The Information",
+      "publishTime": "2026-12-04",
+      "link": "https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories"
     }
   ],
   "macroEvents": [
