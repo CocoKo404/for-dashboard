@@ -1,6 +1,350 @@
 {
-  "updatedAt": "2026-12-18 05:25",
+  "updatedAt": "2026-12-18 08:52",
   "news": [
+    {
+      "id": "43a03df8-2d23-816e-81f4-c5c93b46e36e",
+      "title": "How Software Giants Are Squeezing Glean",
+      "summary": "Few companies in AI inspired more copycats than Glean. The nearly eight-year-old firm pioneered an app that used AI—and eventually large language models—to help employees find information within their company to fix software bugs, improve sales pitches and analyze financial performance and, later, t",
+      "source": "The Information",
+      "publishTime": "2026-12-18",
+      "link": "https://www.theinformation.com/articles/software-giants-squeezing-glean"
+    },
+    {
+      "id": "43a03df8-2d23-81d2-af85-d052954f026d",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push n",
+      "source": "The Verge",
+      "publishTime": "2026-12-18",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
+    },
+    {
+      "id": "43a03df8-2d23-8163-aa03-cffdedb9ee63",
+      "title": "More toilet paper, fewer delivery routes: NYC small businesses size up the new delivery law",
+      "summary": "Amazon has pushed back on new New York City legislation for delivery drivers, but some small businesses aren't too worried.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-18",
+      "link": "https://www.businessinsider.com/new-york-city-small-businesses-react-to-new-delivery-legislation-2026-12"
+    },
+    {
+      "id": "43a03df8-2d23-8167-b2b7-f013afe70d1f",
+      "title": "10 月已修复：专家披露苹果 iPhone 摄像头隐私漏洞，绿灯不亮照样录",
+      "summary": "IT之家 12 月 18 日消息，安全研究员穆斯塔法 · 卡拉普（Mustafa Calap）于 12 月 15 日公开研究，披露了苹果已于今年 10 月修复的安全漏洞细节。该漏洞追踪编号为 CVE-2026-86990，根源来自苹果 CoreMedia 框架（负责处理音视频）。卡拉普用一个没有任何特殊权限的沙盒测试应用做了演示，显示在未经用户许可的情况下，应用可以获取实时摄像头画面，并且不会点亮隐私指示灯。IT之家附上相关图片如下：苹果已在 10 月 26 日发布的 iOS 27.2 中修复该漏洞，并同时为 iOS / iPadOS 26.7.2、18.7.11、macOS Tahoe 26",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/804.htm"
+    },
+    {
+      "id": "43a03df8-2d23-818b-9d79-ffc41db8087d",
+      "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 18 日星期五，今天的重要科技资讯有：1. 苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期苹果更新 Apple 账户规则，中国大陆地区切换需绑定 +86 手机号，新增 90 天换区等待期，2027 年 1 月 21 日起生效，家人共享群组受影响。>> 查看详情2. 可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。IT之家实测，DeepSeek“语音助手”功能支持音色更换，提供贝",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/803.htm"
+    },
+    {
+      "id": "43a03df8-2d23-819c-9753-d19ea850b6f3",
+      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+      "summary": "CNBC’s Jim Cramer said Uber and Lyft face a bumpy road ahead as growing competition from robotaxis threatens their future earnings power.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-18",
+      "link": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html"
+    },
+    {
+      "id": "43a03df8-2d23-819b-a1f5-e83cb53a98d3",
+      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+      "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-18",
+      "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
+    },
+    {
+      "id": "43a03df8-2d23-816a-b0c8-dfbab7b072f1",
+      "title": "美国国务院疑遭网络攻击，下线部分系统并展开调查",
+      "summary": "IT之家 12 月 18 日消息，北京时间今天（18 日）凌晨，路透社披露的美国国务院内部备忘录内容显示，因疑似发生网络安全事件，美国国务院下线了部分系统。据备忘录披露，国务院网络安全事件响应小组正就此展开调查，受影响的系统在调查和修复期间将保持停用状态。对于是否遭到黑客入侵，美国国务院没有正面回应，而是提到了微软旗下广泛使用的 Internet 信息服务（IIS）软件上周曝出漏洞后的响应。“我们迅速采取有力措施，部署补丁并增设安全防护措施，保障了国务院的信息安全。”美国国务院发言人汤米 · 皮戈特也未证实此次事件，仅称正采取措施保障网络系统安全。据皮戈特介绍，世界各地都有人试图入侵政府和企业",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/802.htm"
+    },
+    {
+      "id": "43a03df8-2d23-8137-bf0d-d6de2a82b254",
+      "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+      "summary": "IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司，增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。IT之家注：LiteRT 是 Google AI Edge 推出的跨平台端侧推理运行时，能让 AI 模型不必依赖云端，直接在手机、电脑等设备上运行。LiteRT 与芯片厂商合作，新增了三个桌面加速后端。开发者通过同一套可移植 API 调用它们，不用做厂商专属改写，也不用手动构建引擎。后端硬件主要成绩TensorRT RTX英伟达 RTX 显卡在 RTX 5080 上，64k 上下文的预填充",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/801.htm"
+    },
+    {
+      "id": "43a03df8-2d23-817a-b542-d083d90505b3",
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-18",
+      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    },
+    {
+      "id": "43a03df8-2d23-8116-ac01-c46bdd0be1e3",
+      "title": "'This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup",
+      "summary": "Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-18",
+      "link": "https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12"
+    },
+    {
+      "id": "43a03df8-2d23-8172-91fc-ca801ebdb773",
+      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+      "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+      "source": "Wired",
+      "publishTime": "2026-12-18",
+      "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/"
+    },
+    {
+      "id": "43a03df8-2d23-8154-b5d5-f8f01b7f2999",
+      "title": "索尼 CEO 十时裕树：暂不急于推进 PS6 世代更替",
+      "summary": "IT之家 12 月 18 日消息，尽管近期有传闻称，索尼可能在未来一年左右推出 PlayStation 6，但从公司管理层的表态来看，索尼似乎并不急于推进这一进程。据外媒 Kotaku 报道，索尼 CEO 十时裕树在公司投资者关系网站近日公布的一次采访中表示，PS5 目前表现非常出色，即使过去经历了多次涨价，消费者仍在持续购买。截至目前，PS5 全球累计销量已达到 1 亿台，平台用户活跃度也相当高。十时裕树进一步表示，索尼需要在维持现有用户活跃度的同时，逐步推动主机销量增长，但目前并没有迫切需要积极推动世代更替或追求新一代硬件普及率的必要。外媒称，这一表态让人联想到 PS5 上市前，时任 Pl",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/800.htm"
+    },
+    {
+      "id": "43a03df8-2d23-8121-8a65-c9fc2c476aea",
+      "title": "代码显示三星正为合作伙伴 POSCO 开发定制 Galaxy Watch Ultra 2 手表，拥有限定户外运动表盘",
+      "summary": "IT之家 12 月 18 日消息，外媒 Android Authority 在拆解三星最新 Watch Manager 应用时发现，三星正在为 Galaxy Watch Ultra 2 开发一款 POSCO 特别版机型，相应机型对应一款专属“Ultra Performance POSCO Edition”表盘，主打户外运动场景。目前，相应版本机型及对应表盘暂未有任何图片曝光，不过 Watch Manager 应用程序中的代码字符串已经透露了部分设计信息。根据相关描述，这款“Ultra Performance POSCO Edition”表盘专为户外运动表现打造，提供 7 个复杂功能组件，并采用",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/799.htm"
+    },
+    {
+      "id": "43a03df8-2d23-8188-8a86-d10c36810772",
+      "title": "三星 Galaxy XCover 8 Pro Scan 三防手机渲染图首曝，自带激光扫码枪",
+      "summary": "IT之家 12 月 18 日消息，科技媒体 SammyGuru 昨日（12 月 17 日）发布博文，分享了一组渲染图，展示了三星 Galaxy XCover 8 Pro Scan 三防手机。定位方面，这款手机主要面向仓库、商店和配送场景。机身内置专用激光条码扫描器，同时支持 RFID 与 NFC，可用于库存管理、资产追踪和移动支付。摄像头扫描还能用于文档归档，重度扫描时可加装枪柄式手柄。在耐用性方面，该机采用加固边角和防滑设计，可承受约 8 英尺（约 2.4 米）高度跌落到钢板上。它同时具备 IP65 与 IP68 双重防护，工作温度范围为零下 20 摄氏度至 50 摄氏度。其他配置方面，该机",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/798.htm"
+    },
+    {
+      "id": "43a03df8-2d23-817a-9e60-f046f0cfbab9",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publ",
+      "source": "The Verge",
+      "publishTime": "2026-12-18",
+      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble"
+    },
+    {
+      "id": "43a03df8-2d23-819f-b288-ea9d14d524cd",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+      "source": "The Verge",
+      "publishTime": "2026-12-18",
+      "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034"
+    },
+    {
+      "id": "43a03df8-2d23-813c-8d04-f5fa45174679",
+      "title": "苹果 iPad mini（A20 Pro）获 iFixit 5 分可维修性评分",
+      "summary": "IT之家 12 月 18 日消息，维修机构 iFixit 现已发布了苹果 iPad mini（A20 Pro）的完整拆解报告，尽管 iPad 系列过去在 iFixit 的可维修性评分中表现不佳，但这款新品通过改进内部结构和零部件布局，在一定程度上改进了可维修性，最终获得了 5 分（满分 10 分）的评分，被 iFixit 评价为“相当不错”。在拆解过程中，iFixit 的 Sam Goldheart 首先对屏幕周围进行加热，以软化固定胶，再将屏幕取下。随后，她拆除数颗十字螺丝和固定支架，断开屏幕排线。Sam Goldheart 指出，iPad mini 使用的屏幕胶更接近 iMac 上采用的泡",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/797.htm"
+    },
+    {
+      "id": "43a03df8-2d23-81b8-b0da-ec7b5261e9b6",
+      "title": "标致史上最强车型：E-T16“超级小钢炮”走向量产，805 马力、零百加速 2.5 秒",
+      "summary": "IT之家 12 月 18 日消息，汽车媒体 Autocar 昨日（12 月 17 日）发布博文，报道称标致（Peugeot）已启动 E-T16 的初步开发工作，并着手论证量产的商业可行性。在今年 10 月召开的巴黎车展上，标致公开展示了 E-T16 概念车，开创了“超级热门掀背车 / 超级小钢炮”（hyper-hatch）细分市场，官方称是其汽车历史上最强大的车型。IT之家注：hyper-hatch 由两部分组成：Hot hatch（热门掀背车）：指小型两厢掀背车的高性能版本，比如标致 208 GTi。Hyper-hatch（超级掀背车）：在 hot hatch 之上再加一级，指性能远超普通热",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/796.htm"
+    },
+    {
+      "id": "43a03df8-2d23-81fa-953d-d8598cb86828",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-18",
+      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+    },
+    {
+      "id": "43a03df8-2d23-8107-a1ec-f26cd8ae9a90",
+      "title": "I used to want one lifelong friend group. Now I have different friends for different parts of my life.",
+      "summary": "Losing touch with my school friends made me wonder if I was a bad friend. Now I can see that I was just evolving.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-18",
+      "link": "https://www.businessinsider.com/stopped-feeling-guilty-about-friendships-ive-outgrown-drifting-apart-2026-12"
+    },
+    {
+      "id": "43a03df8-2d23-817e-8327-cf670ed4c0f6",
+      "title": "微软 XBOX 上线“假日福利”，XGP 会员可免费游玩 6 款 B 社游戏部分 DLC",
+      "summary": "IT之家 12 月 18 日消息，微软宣布为旗下 6 款 B 社游戏新增 XBOX Game Pass“假日福利”专属权益，涵盖《星空》《毁灭战士：永恒》《掠食》等作品，玩家只要订阅了 XBOX Game Pass 服务，就能免费游玩部分 DLC。需要注意的是，这些免费 DLC 要求的 XGP 会员级别不一致，部分 DLC 只需 Essential 会员即可游玩，部分 DLC 需要 Game Pass Ultimate 会员才可游玩，IT之家整理具体列表如下：游戏DLC 内容支持的 Game Pass 方案《星空》Shattered SpaceUltimate、Premium、PC《毁灭战士：",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/795.htm"
+    },
+    {
+      "id": "43a03df8-2d23-81c5-9056-e1629c9b0eb8",
+      "title": "What smart people are saying about Howard Lutnick’s Senate grilling over Nvidia chip smuggling",
+      "summary": "Commerce Secretary Howard Lutnick defended his department's handling of US chip export controls during his grilling by Senate lawmakers on Thursday.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-18",
+      "link": "https://www.businessinsider.com/howard-lutnick-senate-hearing-reactions-nvidia-china-smart-people-say-2026-12"
+    },
+    {
+      "id": "43a03df8-2d23-8137-8393-f30b1d21c0de",
+      "title": "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片",
+      "summary": "IT之家 12 月 18 日消息，科技媒体 sammyguru 昨日（12 月 17 日）发布博文，分享了一组渲染图，展示了摩托罗拉 Moto G Power 2027，该手机上市后可能会和三星的 Galaxy A28 竞争。外观方面，新机延续了摩托罗拉标志性的织物质感后盖，曝光机型为深蓝配色。后置摄像头模组改为更方正的边框，内含四个圆环，其中一个内嵌闪光灯，周围标识显示主摄为 5000 万像素 Lytia 传感器。影像方面，除了主摄外，鉴于该手机的定位，该媒体预估后置其他镜头只能满足基本使用。前置摄像头方面，该机采用居中挖孔前置摄像头。IT之家附上相关视频如下：配置方面，新机搭载联发科天玑 ",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/794.htm"
+    },
+    {
+      "id": "43a03df8-2d23-81ac-a96a-ea7ee434b0b8",
+      "title": "iPhone 6s Plus / XS Max 两款手机被苹果列入“停产”产品",
+      "summary": "IT之家 12 月 18 日消息，根据最新更新的支持文档，苹果公司于昨日（12 月 17 日）正式将 iPhone 6s Plus 和 iPhone XS Max 两款机型正式列入其停产（Obsolete）产品列表。根据苹果官网介绍，停产产品是指苹果停止发售之日起已超过 7 年的产品。苹果会停止为停产产品提供一切硬件服务，服务提供商也无法为停产产品订购部件。公开信息显示，iPhone 6s Plus 于 2015 年与 iPhone 6s 一同发布。随着 iPhone XS 系列上市，该机型在美国市场停止销售，但在部分国家地区，苹果一直将其作为低价机型销售至 2019 年。而 iPhone X",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/793.htm"
+    },
+    {
+      "id": "43a03df8-2d23-8170-8915-deb5a3c88046",
+      "title": "New York City Council Passes Law Regulating Amazon Deliveries",
+      "summary": "The New York City Council voted to pass the Delivery Protection Act, imposing stiff new regulations on companies like Amazon that subcontract with delivery firms for delivery of goods to New York City shoppers. Amazon CEO Andy Jassy has previously warned that passage of the bill would ...",
+      "source": "The Information",
+      "publishTime": "2026-12-18",
+      "link": "https://www.theinformation.com/briefings/new-york-city-council-passes-law-regulating-amazon-deliveries"
+    },
+    {
+      "id": "43a03df8-2d23-819b-b812-c59a7c008791",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-18",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+    },
+    {
+      "id": "43a03df8-2d23-8123-b045-c42ff50532ff",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward an",
+      "source": "The Verge",
+      "publishTime": "2026-12-18",
+      "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"
+    },
+    {
+      "id": "43a03df8-2d23-819b-8332-d4c9012997e2",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of t",
+      "source": "The Verge",
+      "publishTime": "2026-12-18",
+      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+    },
+    {
+      "id": "43a03df8-2d23-81c7-96a0-c77cf3f13b84",
+      "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+      "summary": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-18",
+      "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html"
+    },
+    {
+      "id": "43a03df8-2d23-815b-8235-e696b3ee4692",
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "source": "Wired",
+      "publishTime": "2026-12-18",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/"
+    },
+    {
+      "id": "43a03df8-2d23-81cb-b6a0-d04fcfece130",
+      "title": "The Zuckerbergs welcome their first baby boy with another Roman-inspired name",
+      "summary": "Mark Zuckerberg shared several photos on Instagram of his wife, Priscilla Chan, and their new baby, Leo, whose name has ties to ancient Rome.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-18",
+      "link": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-fourth-baby-leo-born-name-2026-12"
+    },
+    {
+      "id": "43a03df8-2d23-81fe-8e6a-dfc2be94528f",
+      "title": "NYC defies Amazon, passing new regulations the company fought to scrap",
+      "summary": "Amazon tried to stop a New York City bill to regulate third-party delivery workers. Now it's awaiting Mayor Zohran Mamdan's signature.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-18",
+      "link": "https://www.businessinsider.com/amazon-new-york-delivery-workers-bill-mamdani-2026-12"
+    },
+    {
+      "id": "43a03df8-2d23-81f9-895f-dd171d0170ae",
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-18",
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+    },
+    {
+      "id": "43a03df8-2d23-812b-b30c-e85c514a12a5",
+      "title": "美光科技 2027 财年第一财季 GAAP 净利润 472.11 亿美元，同比暴涨 800.97%",
+      "summary": "IT之家 12 月 18 日消息，美光科技今日发布 2027 财年（2026 年 9 月 4 日～2027 年 9 月 2 日）第一财季（2026 年 9 月 4 日～2026 年 12 月 3 日）报告：营业总收入：636.13 亿美元（IT之家注：现汇率约合 4269.63 亿元人民币），同比增长 366.27%，环比增长 17.3%毛利润：551.65 亿美元（现汇率约合 3702.61 亿元人民币），同比增长 621.49%，环比增长 17.26%毛利率：86.7%，同比增长 30.7 个百分点，环比下降 0.1 个百分点GAAP 净利润：472.11 亿美元（现汇率约合 3168.7",
+      "source": "IT之家",
+      "publishTime": "2026-12-18",
+      "link": "https://www.ithome.com/1/043/791.htm"
+    },
+    {
+      "id": "43a03df8-2d23-8145-86b3-e174dff7e5e8",
+      "title": "United's fancy new Airbus 'Coastliner' will debut in 2027. Here's how it compares to its A321XLR sister jet.",
+      "summary": "United's new \"Coastliner\" A321neo and A321XLR both have giant Polaris sections with sliding doors, as well as walk-up snack bars in economy.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-18",
+      "link": "https://www.businessinsider.com/united-new-premium-coastliner-and-a321xlr-jets-compare-2026-12"
+    },
+    {
+      "id": "43a03df8-2d23-81a2-8dd6-c5162c6eece4",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-18",
+      "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+    },
+    {
+      "id": "43a03df8-2d23-8153-b834-f0fe6f1579b0",
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention g",
+      "source": "The Verge",
+      "publishTime": "2026-12-18",
+      "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers"
+    },
+    {
+      "id": "43a03df8-2d23-8190-b3cf-cafe03480450",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-18",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    },
+    {
+      "id": "43a03df8-2d23-812d-82b8-fc0d44e0c03d",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-18",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+    },
+    {
+      "id": "43a03df8-2d23-8158-bb2a-f21d7ee925e6",
+      "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+      "summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
+      "source": "Wired",
+      "publishTime": "2026-12-18",
+      "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/"
+    },
+    {
+      "id": "43a03df8-2d23-814a-bb8a-d4f43479350c",
+      "title": "How Anthropic is Eating IT Services and Niche AI Apps",
+      "summary": "It’s no secret that corporate spending on AI is rapidly eating into spending on traditional software, as we have covered extensively. New data from Zip, whose software helps companies buy other software, goods and services, show how AI is also hurting spending on IT services firms that help companie",
+      "source": "The Information",
+      "publishTime": "2026-12-18",
+      "link": "https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps"
+    },
+    {
+      "id": "43a03df8-2d23-81f9-aaa9-c8821094b91c",
+      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 of",
+      "source": "The Verge",
+      "publishTime": "2026-12-18",
+      "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale"
+    },
     {
       "id": "43903df8-2d23-8168-8a4b-e0dfaf37f190",
       "title": "Anduril expects to be valued above $105 billion in upcoming funding round",
@@ -56,350 +400,6 @@
       "source": "Business Insider",
       "publishTime": "2026-12-18",
       "link": "https://www.businessinsider.com/elon-musk-x-money-open-new-york-2026-12"
-    },
-    {
-      "id": "43903df8-2d23-8141-acb4-c9894fb4e7c0",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
-      "source": "BBC Tech",
-      "publishTime": "2026-12-18",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "43903df8-2d23-81ad-9e4f-da39b7390cc5",
-      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",
-      "source": "The Verge",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale"
-    },
-    {
-      "id": "43903df8-2d23-8160-ab7d-fba8621b9c44",
-      "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
-      "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
-      "source": "Wired",
-      "publishTime": "2026-12-18",
-      "link": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"
-    },
-    {
-      "id": "43903df8-2d23-81aa-995e-cfd21937224c",
-      "title": "Google Finance lands on iPhone with a dedicated iOS app",
-      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-18",
-      "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/"
-    },
-    {
-      "id": "43903df8-2d23-8175-ad32-c92bd4686a04",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips ",
-      "source": "The Verge",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
-    },
-    {
-      "id": "43903df8-2d23-81ff-b741-d3073f12a487",
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-      "source": "Wired",
-      "publishTime": "2026-12-18",
-      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
-    },
-    {
-      "id": "43903df8-2d23-816e-bf8a-eff8cf420239",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-18",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-    },
-    {
-      "id": "43903df8-2d23-8157-b820-e3c09bedfd14",
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "source": "Wired",
-      "publishTime": "2026-12-18",
-      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
-    },
-    {
-      "id": "43903df8-2d23-8162-92bb-c3baf7c129cd",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-      "source": "The Verge",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
-    },
-    {
-      "id": "43903df8-2d23-8193-8461-c91f9fe74fd1",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-18",
-      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
-    },
-    {
-      "id": "43903df8-2d23-81f8-b465-e455affd6c3c",
-      "title": "Senate Banking Committee Calls Nvidia Board Members to Testify",
-      "summary": "Senate Banking Committee chair Tim Scott announced at the beginning of an oversight hearing with Commerce Secretary Howard Lutnick on Thursday that the committee had sent a letter to the Nvidia board asking four of its members to testify in January. Six additional members were asked to appear ...",
-      "source": "The Information",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theinformation.com/briefings/senate-banking-committee-calls-nvidia-board-members-testify"
-    },
-    {
-      "id": "43903df8-2d23-81c7-bad7-c68fb4c231b5",
-      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-      "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
-      "source": "CNBC Tech",
-      "publishTime": "2026-12-18",
-      "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
-    },
-    {
-      "id": "43903df8-2d23-81ec-9b83-c9ce6c091565",
-      "title": "Marble walls, ceiling murals, and a 3,200-square-foot ballroom: Inside historic mansions where 'The Gilded Age' is filmed",
-      "summary": "HBO's \"The Gilded Age\" films in real historic mansions from the time period. Many of them are museums that you can visit.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/gilded-age-show-mansions-tour-history-visit-2025-6"
-    },
-    {
-      "id": "43903df8-2d23-8162-85d9-d6db9d95bfec",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-18",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
-    },
-    {
-      "id": "43903df8-2d23-812e-846b-d1574ad5abfd",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-18",
-      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
-    },
-    {
-      "id": "43903df8-2d23-81a0-bbab-f19565d65c8d",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-18",
-      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
-    },
-    {
-      "id": "43903df8-2d23-8186-ac06-d4b78cb3d1ab",
-      "title": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁",
-      "summary": "IT之家 12 月 18 日消息，清华大学昨晚对外发布讣告，中国工程院院士、我国著名的光学工程专家、教育家，我国光学仪器、光学信息处理和二元光学领域的主要奠基人之一，清华大学精密仪器系教授金国藩同志，因病医治无效，于 2026 年 12 月 17 日 19 时 10 分在北京逝世，享年 97 岁。讣告提到，金国藩院士于 1929 年 1 月 7 日出生于辽宁沈阳，籍贯浙江绍兴。1946 年至 1950 年就读于北京大学工学院机械系，获学士学位，毕业后留校任教。1952 年进入清华大学工作，历任机械制造系助教、讲师、副教授，1983 年晋升教授，1994 年当选中国工程院院士。1965 年起，历",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/043/787.htm"
-    },
-    {
-      "id": "43903df8-2d23-811b-bf4a-e05dca33c91f",
-      "title": "The real reason IMAX movies are so expensive",
-      "summary": "In the US, an IMAX movie costs about 60% more than a standard movie. We went inside IMAX's headquarters to what's behind the premium format.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/the-real-reason-imax-movies-are-so-expensive-2026-12"
-    },
-    {
-      "id": "43903df8-2d23-8138-bcbc-cb725e179d16",
-      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-18",
-      "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
-    },
-    {
-      "id": "43903df8-2d23-81f9-9ea5-e97a14621e22",
-      "title": "Amazon’s CEO says backers of socialist policies can't name a place where the approach worked",
-      "summary": "Amazon CEO Andy Jassy said that people pushing for more socialist policies can't seem to name an example of where the approach has worked.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/amazon-ceo-backers-of-socialist-policies-cant-show-theyve-worked-2026-12"
-    },
-    {
-      "id": "43903df8-2d23-8184-b384-f1e1d604c3b4",
-      "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply",
-      "summary": "Microsoft ended September with about 38 million paid seats for Microsoft 365 Copilot, a number the company didn’t disclose because it showed sharply slowing growth in its flagship AI product for businesses, according to two people with direct knowledge of the figure. Microsoft had disclosed the paid",
-      "source": "The Information",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply"
-    },
-    {
-      "id": "43903df8-2d23-81c0-bf5e-d1ddc366cd76",
-      "title": "Ben Affleck says AI isn't conscious: 'It's floating-point calculations'",
-      "summary": "Ben Affleck called the idea that AI is sentient an \"illusion,\" not unlike acting.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/ben-affleck-ai-models-consciousness-anthropic-interpositive-netflix-hollywood-2026-12"
-    },
-    {
-      "id": "43903df8-2d23-812d-8633-f6f59beb9a15",
-      "title": "A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China, Lutnick says",
-      "summary": "Commerce secretary Howard Lutnick said the US is working on a new rule for chip makers that he expects over the next month.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12"
-    },
-    {
-      "id": "43903df8-2d23-81ff-b992-d50c353a753e",
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-      "source": "Wired",
-      "publishTime": "2026-12-18",
-      "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-    },
-    {
-      "id": "43903df8-2d23-8198-88fe-cee5ef8efb75",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-18",
-      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
-    },
-    {
-      "id": "43903df8-2d23-81ae-915a-f56060be5f34",
-      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-      "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-18",
-      "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/"
-    },
-    {
-      "id": "43903df8-2d23-81b4-99f4-c11cb89234fe",
-      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-18",
-      "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/"
-    },
-    {
-      "id": "43903df8-2d23-8138-ba7e-e177e5c00857",
-      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-      "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best Buy, or Google, while t",
-      "source": "The Verge",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"
-    },
-    {
-      "id": "43903df8-2d23-816b-affd-c32842bddb1a",
-      "title": "The US population barely grew in 2026 as immigration hit a historic low",
-      "summary": "New Census Bureau data showed the US population barely expanded in 2026, and net international migration was negative for the first time in decades.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/us-population-small-growth-historic-immigration-low-negative-2026-12"
-    },
-    {
-      "id": "43903df8-2d23-81a5-a31a-f29b44fcce0f",
-      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-      "source": "CNBC Tech",
-      "publishTime": "2026-12-18",
-      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
-    },
-    {
-      "id": "43903df8-2d23-8149-b4e9-ed0a574f8ce9",
-      "title": "PHP 8.6.1 等五大版本同步更新：修复多个高危漏洞",
-      "summary": "IT之家 12 月 18 日消息，PHP 团队于 12 月 17 日发布多项安全更新，包括 PHP 8.2.37、8.3.38、8.4.29、8.5.14 和 8.6.1，涉及目前受支持的多个 PHP 分支。本次更新主要修复安全漏洞，官方建议所有相关版本用户尽快升级。根据 PHP 官方公告，此次更新属于安全版本发布，共修复 15 个 CVE 安全漏洞，其中包含多个被评定为严重（Critical）等级的问题。其中，严重级别漏洞涉及多个关键组件：Apache 模块：修复内部重定向期间发生的释放后使用（Use-After-Free）漏洞，以及被包含脚本异常终止后可能引发的内存破坏问题。MySQLnd",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/043/786.htm"
-    },
-    {
-      "id": "43903df8-2d23-8106-9943-c8e891032385",
-      "title": "I've worked in wealth management for 20 years. Here are the 6 'money love languages' I teach all my clients.",
-      "summary": "Sathya Chey Patterson explains how to align your spending with what you value, from material things to security and stability.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/money-love-languages-from-wealth-manager-2026-12"
-    },
-    {
-      "id": "43903df8-2d23-81fa-9067-fe68834244fb",
-      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-      "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-18",
-      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/"
-    },
-    {
-      "id": "43903df8-2d23-8166-a8dc-d55237fb34f7",
-      "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
-      "summary": "IT之家 12 月 17 日消息，据《日经亚洲》今日报道，鸿海集团旗下 AI 服务器制造商工业富联子公司鸿佰科技解雇了数名涉嫌参与英伟达 B200 芯片盗窃事件的员工，涉案芯片数量达到近百颗。鸿海表示，鸿佰科技在发现货运数据存在异常、并观察到包括生产线员工在内的多名员工行为可疑后，启动内部调查并报警处理。鸿海发言人表示，公司发现异常后主动向警方报案，并全力配合调查，同时加强内部管理及安全管控机制。由于案件已经进入司法程序，公司暂不便透露更多细节，但强调目前整体营运正常，未受事件影响。中国台湾《中央社》报道称，鸿佰科技新竹湖口厂疑有近百片英伟达芯片失窃，涉案人员可能至少有 10 名主管及员工。初",
-      "source": "IT之家",
-      "publishTime": "2026-12-17",
-      "link": "https://www.ithome.com/1/043/784.htm"
-    },
-    {
-      "id": "43903df8-2d23-81e3-a1c5-c4787048c082",
-      "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线",
-      "summary": "IT之家 12 月 17 日消息，DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。IT之家实测，DeepSeek“语音助手”功能支持音色更换，提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）和暗潮（低沉浑厚）四种音色，并提供“智能搜索”功能开关。值得一提的是，DeepSeek“语音助手”功能还接入了苹果 iOS 端的灵动岛 / 实时活动功能，可在锁屏等界面挂断和关闭麦克风。安卓阵营这边，DeepSeek 也接入了荣耀灵动胶囊、小米超级岛等。",
-      "source": "IT之家",
-      "publishTime": "2026-12-17",
-      "link": "https://www.ithome.com/1/043/783.htm"
-    },
-    {
-      "id": "43903df8-2d23-818c-b270-e40cd1eca5da",
-      "title": "The Halide camera app is now faster at capturing photos",
-      "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yest",
-      "source": "The Verge",
-      "publishTime": "2026-12-17",
-      "link": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora"
-    },
-    {
-      "id": "43903df8-2d23-8137-9e73-da1843a9b17a",
-      "title": "My husband has played in the NFL for 17 seasons. Our daughters go to public school, and he often does drop-off.",
-      "summary": "Amanda Worthy Weeks, wife of 49ers player Jon Weeks, shares what everyday life looks like for their family of four.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-17",
-      "link": "https://www.businessinsider.com/san-francisco-49ers-jon-weeks-wife-nfl-family-life-2026-12"
-    },
-    {
-      "id": "43903df8-2d23-819b-9a6e-d303db3aa7a2",
-      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-      "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won'",
-      "source": "The Verge",
-      "publishTime": "2026-12-17",
-      "link": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing"
-    },
-    {
-      "id": "43903df8-2d23-8148-9aed-f17ab957b7ed",
-      "title": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线",
-      "summary": "IT之家 12 月 17 日消息，小米澎湃 OS 4.0.100.1 Beta 测试版已推送，新增录屏上岛、信号堆叠、应用多音量改版、三方密码管理器、相册切换浏览顺序等，更新机型包括 Xiaomi 18 Fold、Xiaomi 18 Pro Max、REDMI K100 Pro Max 等。▲ IT之家实拍：小米 18 Fold 折叠屏手机体验IT之家注意到，在更新该版本后，小米 18 Fold 中折叠手机的「传奇一瞬」和「调色盘」功能上线。新增“传奇一瞬”模式，直出相机级质感与景深虚化，还可以在相册后期处理获得更极致的表现，让每张照片拥有独特的氛围与质感。新增调色盘，支持更多参数项调节（影调",
-      "source": "IT之家",
-      "publishTime": "2026-12-17",
-      "link": "https://www.ithome.com/1/043/782.htm"
-    },
-    {
-      "id": "43903df8-2d23-81fb-8e4c-f0bd260ba423",
-      "title": "V社 Steam Deck 掌机迎更新：允许断网后手动切换离线模式",
-      "summary": "IT之家 12 月 17 日消息，Valve 近日为 Steam 客户端推送更新。对 Steam Deck 掌机用户来说，本次更新将允许断网后手动切换至离线模式。据了解，这项限制最早可以追溯至 2022 年 8 月。当时，V社在 Steam Deck 出货不到半年加入了这个限制。官方当时给出的解释是，在断网状态下尝试切换离线模式可能导致掌机陷入“异常状态”，因此决定禁用相应按钮。此外，本次更新还改善了游戏库的离线浏览体验，支持在本地缓存成就图标、好友及家庭成员和群组头像，断网后仍可查看此前浏览过的大部分游戏动态。IT之家注意到，V社建议用户断网前最好先更新一下游戏，或者至少启动一次。部分依赖第",
-      "source": "IT之家",
-      "publishTime": "2026-12-17",
-      "link": "https://www.ithome.com/1/043/781.htm"
-    },
-    {
-      "id": "43903df8-2d23-81d2-b9d0-c91c1ff335b3",
-      "title": "Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元",
-      "summary": "IT之家 12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《沙石镇时光》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。《沙石镇时光》由 Pathea Games 开发，是《波西亚时光》的正统续作，Steam 国区原价 98 元，支持简体中文。玩家在游戏中扮演新工坊主，在荒漠小镇中收集资源、建造机器、种植养殖，并与超过 40 位居民互动，主线剧情超过 100 小时。本作此前已登陆 PC、Switch、PlayStation 5 及移动端，移动端在 App Store 定价 29 元，含内购。Epic",
-      "source": "IT之家",
-      "publishTime": "2026-12-17",
-      "link": "https://www.ithome.com/1/043/780.htm"
-    },
-    {
-      "id": "43903df8-2d23-8107-babf-d2b44af86485",
-      "title": "摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体，能模仿顶级银行家工作方式",
-      "summary": "IT之家 12 月 17 日消息，据外媒 CNBC 今天报道，摩根大通正在推出全新 AI 平台。该机构近 1.1 万名财富管理顾问，每人都能分到 25 个专业智能体。摩根大通私人银行 AI 与创新负责人穆 · 哈利法表示，这些智能体将与财管顾问合作完成大部分工作，包含贷款或授信额度审批、投资组合分析、信托管理和税务策略制定等。哈利法说道：“在用户看来，这只是一个工具，但其背后实际上有超过 25 个智能体，每个智能体都具备不同的能力。”这些智能体将帮助摩根大通员工处理最消耗时间的任务，让他们将更多时间放在服务客户、拓展业务上。并且 AI 智能体还能参考顶尖银行家的工作方式，为员工提供建议。从长远",
-      "source": "IT之家",
-      "publishTime": "2026-12-17",
-      "link": "https://www.ithome.com/1/043/779.htm"
-    },
-    {
-      "id": "43903df8-2d23-81be-8ec3-e76f4dbd4fab",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-17",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
     }
   ],
   "macroEvents": [
