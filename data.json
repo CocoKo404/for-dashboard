@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-19 06:58",
+  "updatedAt": "2026-12-19 10:26",
   "news": [
+    {
+      "id": "43a03df8-2d23-8170-a0ca-e9eb5bd2c70a",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacke",
+      "source": "The Verge",
+      "publishTime": "2026-12-19",
+      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
+    },
+    {
+      "id": "43a03df8-2d23-8111-9827-d07817ec6fc3",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-19",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
+      "id": "43b03df8-2d23-8178-9120-eb12535419b3",
+      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+      "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
+      "source": "Wired",
+      "publishTime": "2026-12-19",
+      "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/"
+    },
+    {
+      "id": "43a03df8-2d23-817b-9649-d98cf49ea6c0",
+      "title": "Levent Alpöge apologizes for 'unusual' behavior, blames Claude and himself",
+      "summary": "Levent Alpöge, Anthropic's zany in-house mathematician, has an explanation for his recent behavior.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-19",
+      "link": "https://www.businessinsider.com/levent-alpoge-anthropic-math-apology-2026-12"
+    },
+    {
+      "id": "43a03df8-2d23-8144-9b42-eea6fba6c529",
+      "title": "曝三星 Galaxy S27 Pro 手机采用 S27 Ultra 同款 M16 OLED 面板和窄边框",
+      "summary": "IT之家 12 月 19 日消息，消息源 Lanzuk（yeux1122）昨日（12 月 18 日）在 Naver 博客爆料，援引韩国供应链消息称，三星 Galaxy S27 Pro 有望采用与 Galaxy S27 Ultra 相同的 M16 OLED 面板，并配备超窄边框设计。IT之家查询公开资料，M16 是三星显示（Samsung Display）为 Galaxy S 系列旗舰手机准备的新一代 OLED 发光材料，1% 窗口局部峰值亮度可达 10,000 nits，全屏亮度约 2,800 尼特。M16 是三星第二代无偏光片（polarizer-free）OLED，官方称功耗比上一代 M1",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/359.htm"
+    },
+    {
+      "id": "43a03df8-2d23-819e-93b9-f3f6c3257ad4",
+      "title": "原岚图汽车董事长卢放履新，出任东风本田董事长",
+      "summary": "IT之家 12 月 19 日消息，东风本田旗下“东本传播”公众号 18 日发文披露，卢放已出任东风本田董事长。当天，东风本田汽车有限公司六届八次董事会、东风本田汽车有限公司一届六次股东会、东风本田汽车销售有限公司二届六次董事会在武汉召开，其中提到，公司董事长卢放主持会议，副董事长五十岚雅行（视频），董事伊藤裕直（视频）、岛原俊幸（视频）、宋汉明、土屋宣明、曹东杰、赵磊，监事潘建新、柯钢、高桥良明（视频）和股东代表鸟屋原登（视频）参加会议。依据公司章程，会议审议了第七届董事会成员候选人议案，并表决通过。面向 2027 年，股东双方将持续加大支持力度。据IT之家此前报道，岚图汽车 12 月 11 ",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/358.htm"
+    },
+    {
+      "id": "43a03df8-2d23-813d-8359-f71726a6b839",
+      "title": "Valve 开发者再为 AMD GCN 1.0 架构带来驱动更新，改善 HD 7000 / RX 200 系列显卡 Vulkan 支持能力",
+      "summary": "IT之家 12 月 19 日消息，据外媒 Tom’s Hardware 报道，Valve 开发者 Timur Kristóf 近日再次为已有 15 年历史的 AMD GCN 1.0 架构显卡带来驱动更新，进一步改善了部分 Radeon HD 7000 系列和 Radeon RX 200 系列显卡的 Vulkan 支持能力。据介绍，此次更新主要针对开源 Mesa 图形驱动中的 RADV 驱动进行改进，默认启用了受支持显卡的 Sparse Resources（稀疏资源）功能，同时修复了一项长期存在的缓存同步问题。此前该问题可能导致部分 GCN 1.0 架构显卡在运行游戏时出现卡死情况。公开信息显示",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/357.htm"
+    },
+    {
+      "id": "43a03df8-2d23-81c2-b7ab-c379a8551bcc",
+      "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
+      "summary": "IT之家 12 月 19 日消息，Anthropic 前安全研究员姆里南克 · 夏尔马透露，他一度担心，Anthropic CEO 达里奥 · 阿莫迪对 OpenAI CEO 奥尔特曼的不信任，成了公司为加快开发进度、降低安全标准辩护的理由之一。据《商业内幕》今天（19 日）凌晨报道，曾任 Anthropic 安全防护研究团队负责人的夏尔马在提交给美国联邦法院的宣誓声明中写道，阿莫迪曾在 Slack 上发消息，称奥尔特曼“不是个好人”。这条消息以及与管理层的其他交流让他清楚地意识到，在 Anthropic 高管眼中，OpenAI 和奥尔特曼都不值得信任。“据我理解，正因如此，Anthropic",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/356.htm"
+    },
+    {
+      "id": "43a03df8-2d23-81af-8761-f1fe8465a634",
+      "title": "谷歌 Pixel 11a 手机曝光：Tensor G6 芯片、满电续航 36 小时、6.3 英寸屏幕",
+      "summary": "IT之家 12 月 19 日消息，网友 u/Alphabet_pasta 昨日（12 月 18 日）在 Reddit 社区发帖，分享了一张在澳大利亚线下门店拍摄的互动展示屏照片，意外显示了谷歌 Pixel 11a 手机的规格信息。IT之家附上相关截图如下：根据页面信息显示，Pixel 11a 将搭载谷歌 Tensor G6 芯片，配备 8GB 内存和 6.3 英寸 Actua 显示屏。展示页还提到“36 小时以上”的续航，以及升级后的前置摄像头。外观方面，这款手机延续了 Pixel 10a 的设计，摄像头条带与机身齐平，闪光灯紧邻一侧。配色包括开心果绿、粉色、黑色和银白色。与 Pixel 10",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/355.htm"
+    },
+    {
+      "id": "43a03df8-2d23-81a1-82af-f904e52537f5",
+      "title": "微软确认正持续推进 Win11 系统优化：新一批改进明年 1 月向预览成员推送，重点降低 Windows Shell 内存占用",
+      "summary": "IT之家 12 月 19 日消息，微软 Windows Insider 项目执行赞助人 Marcus Ash 在 X 平台发文，透露微软仍在持续推进 Windows 11 内存占用优化工作，新一轮系统性能改进的首批更新预计将于 2027 年 1 月面向 Windows Insider 预览体验成员推出，重点降低 Windows Shell 的内存占用。值得注意的是，微软并未专门发布一篇独立公告，而是将这项消息放在一篇介绍 Windows 11 新版运行对话框（Win + R）的文章末尾。事实上，据外媒 Windows Latest 实测，微软此前推出的内存优化已经取得一定成效，尤其是在配备 8",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/354.htm"
+    },
+    {
+      "id": "43a03df8-2d23-810d-be24-d7cd9ac1695e",
+      "title": "三星加快步伐：旗舰 S27 系列手机尚未发布，“青春”版 S27 FE 已在路上",
+      "summary": "IT之家 12 月 19 日消息，科技媒体 SammyGuru 昨日（12 月 18 日）发布博文，通过挖掘海关记录，发现了三星 Galaxy S27 FE 手机的踪迹，暗示三星正在推动该手机研发工作。根据海关记录信息，三星 Galaxy S27 FE 手机最早可以追溯到今年 10 月，手机型号为 SM-S751U，从后缀“U”来看，对应美版 Galaxy S27 FE 手机。FE 后缀代表“Fan Edition”（粉丝版），国内也常称其为“青春版”。外媒称在 Galaxy S27 系列尚未发布的情况下，三星已火速启动 Galaxy S27 FE 手机研发，表明三星正在加快手机更迭节奏。发布",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/353.htm"
+    },
+    {
+      "id": "43a03df8-2d23-8115-afb8-d4b4d5c96424",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi",
+      "source": "The Verge",
+      "publishTime": "2026-12-19",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "id": "43a03df8-2d23-81e7-96a5-defcb4a86c4f",
+      "title": "《007：初露锋芒》销量突破 500 万份，IO Interactive 官宣游戏续作正式进入开发阶段",
+      "summary": "IT之家 12 月 19 日消息，IO Interactive 与亚马逊米高梅影业（Amazon MGM Studios）联合宣布，《007：初露锋芒（007 First Light）》续作目前已经进入开发阶段，新作将在前作基础上进一步拓展游戏内容，延续全球冒险的电影化叙事风格，并带来更多令人印象深刻的角色、动作场面、间谍装备，以及富有创意的玩法设计。此次续作立项与《007：初露锋芒》的市场表现有关。该作于 5 月 27 日登陆 PlayStation 5、XBOX Series X|S 和 PC 平台，成为 IO Interactive 迄今发售速度最快、媒体评价最高的游戏，累计销量已经超过",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/351.htm"
+    },
+    {
+      "id": "43a03df8-2d23-81e2-82ea-cc932888902e",
+      "title": "因审核工作积压，Valve 叫停 Steam 平台第三方游戏试玩活动申请",
+      "summary": "IT之家 12 月 19 日消息，Valve 上月底宣布取消原定于 2027 年 2 月举办的 Steam 新品节（Steam Next Fest）。然而，历史上新品节一直是中小型开发商展示作品、吸引玩家关注的重要渠道，Valve 此举导致许多团队不得不紧急调整游戏宣传和营销计划，也有部分团队选择另辟蹊径，自行向 Steam 平台申报举行第三方活动。对此，Valve 今天（12 月 19 日）更新平台政策，称第三方组织者提交的“试玩主题”活动申请同样不会获得批准。Valve 在 Steamworks 官方公告中解释称，取消 2027 年 2 月新品节后，公司收到了大量第三方活动申请，希望在相近",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/350.htm"
+    },
+    {
+      "id": "43a03df8-2d23-81b1-b790-f5cd695526c0",
+      "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
+      "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。IT之家附上相关截图如下：研究分析了 4 月 1 日至 11 月 30 日期间的 15 万个内部上下文窗口。结果显示，剔除批量工作流后，Codex 做出的研究设计决策在 4 月至 11 月增长 16 倍，同期流量只增长 8 倍。研究人员的对话中，有 20% 至少包含一项由智能体主导的设计决策。部分决策影响不小。在一个案例中，智能体擅自删除了预训练数据集中的全部多模态数据。在另一个案例中，它改动了强化学习训练的奖励形态。",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/347.htm"
+    },
+    {
+      "id": "43a03df8-2d23-819f-999c-f5380a2b6da6",
+      "title": "The Secret to Making AI Stick on Legal Teams",
+      "summary": "This year, 2026, may be remembered as the moment the AI industry turned its attention to the legal profession, with frontier models and startups vying for a place in legal teams’ tech stacks. But despite AI’s promise, asking lawyers to trade billable hours for time learning new tools is a big ask. T",
+      "source": "The Information",
+      "publishTime": "2026-12-19",
+      "link": "https://www.theinformation.com/articles/secret-making-ai-stick-legal-teams"
+    },
+    {
+      "id": "43a03df8-2d23-8171-a7a9-ed1f09646699",
+      "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+      "summary": "IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元（IT之家注：现汇率约合 13.43 万亿元人民币）大关。这也是其股价连续六天上涨后的结果。在美国东部时间 12 月 18 日周五 16 点（北京时间 12 月 19 日凌晨 5 点）美股收盘后，Anthropic 股价报收 155.07 美元（现汇率约合 1,041 元人民币）创新高，涨幅 12.78%。这是该公司上市以来第二大单日涨幅，上市以来最大单日涨幅是 11 月 30 日的 15.86%。市值达到 2.03 万亿美元（现汇率约合 13.63 万亿元人民币），这也",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/349.htm"
+    },
+    {
+      "id": "43a03df8-2d23-811a-82ff-d14a98a59b29",
+      "title": "新兴勒索团伙 n0n 声称窃取亚马逊超 1.02 亿条数据，要求公司一周内支付赎金",
+      "summary": "IT之家 12 月 19 日消息，据外媒 Cybernews 报道，新兴勒索软件团伙 n0n 近日将亚马逊列入其暗网数据泄露网站，声称窃取了超过 1.02 亿条与亚马逊购物、第三方卖家及音乐服务相关的数据记录。具体来看，n0n 声称从亚马逊窃取了超过 9,600 万条 2021 年 3 月的“流媒体购物受众”记录、超过 86.8 万条 2019 至 2020 年的“第三方市场卖家受众”记录、1 条“卖家受众背景信息”记录，以及超过 520 万条 2022 年 10 月的“Amazon Music 受众”记录。上述数据合计超过 1.02 亿条。按照 n0n 一贯的做法，该团伙并未公开披露被盗数据",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/348.htm"
+    },
+    {
+      "id": "43a03df8-2d23-8123-ae46-d7dc9e38032b",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" say",
+      "source": "The Verge",
+      "publishTime": "2026-12-19",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    },
+    {
+      "id": "43b03df8-2d23-811f-8bae-cc15860a6253",
+      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+      "source": "Wired",
+      "publishTime": "2026-12-19",
+      "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/"
+    },
+    {
+      "id": "43a03df8-2d23-81d7-b382-e5812201a6f7",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-19",
+      "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
+    },
+    {
+      "id": "43a03df8-2d23-81c7-b9dd-eb40174701c6",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-19",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    },
+    {
+      "id": "43a03df8-2d23-81d9-b468-cd3943f314d1",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-19",
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+    },
+    {
+      "id": "43b03df8-2d23-812f-a19e-fc74336e8314",
+      "title": "A sommelier shares 5 of the best sparkling wines to get for under $30",
+      "summary": "A sommelier shared the best cheap sparkling wines under $30, from brut prosecco to Lambrusco, for those seeking cheaper alternatives to Champagne.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-19",
+      "link": "https://www.businessinsider.com/sparkling-wines-sommelier-would-buy-budget-recommendations-champagne-alternatives-2026-12"
+    },
+    {
+      "id": "43b03df8-2d23-81d2-b5db-f02cd6497888",
+      "title": "Disney executives are taking an early victory lap as 'Avengers: Doomsday' makes its blockbuster debut",
+      "summary": "Disney execs took an early victory lap for \"Avengers: Doomsday\" in memos to employees, despite the movie's negative reviews from critics.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-19",
+      "link": "https://www.businessinsider.com/disney-avengers-doomsday-movie-josh-damaro-alan-bergman-exec-memo-2026-12"
+    },
     {
       "id": "43a03df8-2d23-813d-ba28-e40f3ddbaa61",
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -146,6 +346,14 @@
       "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
     },
     {
+      "id": "43a03df8-2d23-81cd-8ef4-db36b15c3b87",
+      "title": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
+      "summary": "IT之家 12 月 19 日消息，北京时间今天（19 日）凌晨，OpenAI 正式推出 GPT-Live-1.2，这是 OpenAI 迄今最智能、声音最自然的语音模型，原生支持全双工视频。借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说、看，与用户一来一往地自然交流，延续在早期 GPT‑Live 模型上熟悉的对话体验。实时视频特别适合提供分步指导、根据画面给出反馈，以及翻译书面文字。例如，你可以把摄像头对准正在组装的家具，每一步都能获得实时提示；也可以在出国旅行时翻译路牌上的文字。ChatGPT 能看到什么，始终由用户掌控。只有当开启实时视频、就身边的事物提问时，摄像头才会启用。",
+      "source": "IT之家",
+      "publishTime": "2026-12-19",
+      "link": "https://www.ithome.com/1/044/346.htm"
+    },
+    {
       "id": "43a03df8-2d23-8177-9fa6-c40cf08a6ec7",
       "title": "HelloFresh is using AI to get up to speed on your cooking habits",
       "summary": "Before implementing AI, customers kept about 5% of HelloFresh's pre-selected meals offered during the ordering process. That's increased to 50%.",
@@ -192,214 +400,6 @@
       "source": "IT之家",
       "publishTime": "2026-12-19",
       "link": "https://www.ithome.com/1/044/343.htm"
-    },
-    {
-      "id": "43a03df8-2d23-8196-b664-fe623ebbb3b4",
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "source": "Wired",
-      "publishTime": "2026-12-19",
-      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
-    },
-    {
-      "id": "43a03df8-2d23-815b-b4ce-efa6da1e26ec",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "The feature is powered by a new model called GPT-Live-1.2",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-19",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-    },
-    {
-      "id": "43a03df8-2d23-811a-b27c-d38220727bb2",
-      "title": "My doll went viral, but sales barely moved. Then Amazon featured it in its holiday catalog, and I sold out.",
-      "summary": "Elenor Mak founded Jilly Bing after struggling to find a doll that looked like her Chinese American daughter.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/jilly-bing-doll-amazon-holiday-catalog-small-business-2026-12"
-    },
-    {
-      "id": "43a03df8-2d23-81d8-b139-f780525a1914",
-      "title": "Sam Liccardo wants to be the Silicon Valley whisperer for Democrats",
-      "summary": "The California lawmaker is trying to rebuild his party's ties to the tech industry as voters grow more wary of it.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/sam-liccardo-wants-to-be-silicon-valley-whisperer-democrats-2026-12"
-    },
-    {
-      "id": "43a03df8-2d23-8122-b792-fc67b1fd92d7",
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday",
-      "source": "The Verge",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale"
-    },
-    {
-      "id": "43a03df8-2d23-8107-b455-c8ada41215ee",
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-      "source": "BBC Tech",
-      "publishTime": "2026-12-18",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "43a03df8-2d23-81aa-ad16-e39789fbcccd",
-      "title": "007 First Light is getting a sequel",
-      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about",
-      "source": "The Verge",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
-    },
-    {
-      "id": "43a03df8-2d23-8134-89ab-d5ac8ba31ad6",
-      "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
-      "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了面向昇腾 Atlas 800T A2 的原生训练技术方案，其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模训练，各环节均基于昇腾 AI 基础软硬件平台完成。在性能优化方面，据介绍，团队按 M1 至 M5 的顺序逐项开展优化治理，最终 step 时间从 4",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/044/341.htm"
-    },
-    {
-      "id": "43a03df8-2d23-8161-86a0-c5e2307489e5",
-      "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
-      "summary": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告，92% 的欧洲受访者认为应主动放缓 AI 发展速度，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。该报告由 IE 大学变革治理中心发布。调查于 2026 年 10 月开展，覆盖爱沙尼亚、法国、德国、意大利、荷兰、波兰、罗马尼亚、西班牙、瑞典、英国共 10 个欧洲国家，回收 3000 多份成年受访者样本，样本按年龄、性别、地区和教育水平做全国代表性抽样。报告披露的 AI 相关结论如下：90% 受访者认",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/044/340.htm"
-    },
-    {
-      "id": "43a03df8-2d23-8108-8a72-dc1a0b6b0b4e",
-      "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台",
-      "summary": "IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI）和 MCP 服务，方便开发者及 AI Agent 调用。据 Darkline 官网介绍，该工具支持 PDF 文档阅读、文本选择、全文搜索、页面编辑、内容标注、表单填写、电子签名以及扫描件 OCR 等功能。软件完全免费，不设订阅收费。Darkline 支持 Apple Silicon 和英特尔处理器的 macOS 设备，Windows 提供 x64、ARM64 安",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/044/339.htm"
-    },
-    {
-      "id": "43a03df8-2d23-81f6-bf7c-cbab92b795fb",
-      "title": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
-      "summary": "IT之家 12 月 18 日消息，12 月 18 日，第二届地平线技术生态大会 (Horizon Together 2026) 在深圳开幕。大会上，地平线创始人兼 CEO 余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云 T9L 将成为全球首款量产搭载地平线星空 Starry®6P 舱驾融合芯片与咖咖虾 KKClaw®整车智能体操作系统的车型，号称将打造“中国首款整车智能体 SUV”。IT之家从官方介绍获悉，地平线星空 6P 打破了传统的分立式架构，可同时支持座舱数字 AI 与高阶辅助驾驶大模型的部署。地平线首创城堡 (Fortress) 安全物理隔离架构，实现座舱域与智驾域的物理隔离",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/044/338.htm"
-    },
-    {
-      "id": "43a03df8-2d23-81c8-9d29-c5caad7b0b8c",
-      "title": "I've spent most of the past 2 years living in hotel rooms with my husband. It's tested our marriage in unexpected ways.",
-      "summary": "My husband and I have lived in hotels across the US for two years. Constantly sharing a room can be frustrating, but it's made us a stronger couple.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/lived-in-hotel-rooms-for-years-tricky-for-relationship-2026-12"
-    },
-    {
-      "id": "43a03df8-2d23-81fa-a952-e048b3cbd04b",
-      "title": "搭载 4 核 A78 瑞昱 RTD1501 处理器：Hardkernel 推出 ODROID-R1 单板计算机",
-      "summary": "IT之家 12 月 18 日消息，韩国单板计算机 (SBC) 厂商 Hardkernel 当地时间 17 日宣布推出新品 ODROID-R1。这一型号长宽 90×72 (mm)，搭载了相对少见的瑞昱 RTD1501 应用处理器。IT之家了解到，RTD1501 集成 4 核 Arm Cortex-A78 CPU（默认 2GHz，超频 2.3GHz），Arm Mali-G310 V5 GPU，媒体引擎支持 AV1 / H.264 / H.265 / VP9 的 4K 解码、H.264 / H.265 的 4K 编码，支持 32bit LPDDR 内存。该单板计算机提供 2 个 USB-A 5Gbp",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/044/335.htm"
-    },
-    {
-      "id": "43a03df8-2d23-81c1-819f-d9f581f3706c",
-      "title": "任天堂 12 月 22 日首次揭晓《塞尔达传说》真人电影画面，2027 年 4 月 30 日上映",
-      "summary": "IT之家 12 月 18 日消息，任天堂今晚宣布，将于当地时间 12 月 22 日举行《塞尔达传说》真人电影特别直面会，届时将首次公开电影画面，让观众一窥真人电影呈现的海拉鲁世界。据任天堂介绍，本次发布会将展示电影相关影像，但官方尚未明确这些内容究竟是正式预告片，还是电影正片片段。按照公布的时间，北京时间为 12 月 22 日 22:00，IT之家届时将为大家带来详细报道。这部影片正式名称为《塞尔达传说》（The Legend of Zelda），没有副标题，计划于 2027 年 4 月 30 日全球上映，由索尼影业负责全球发行。该影片由韦斯 · 鲍尔（Wes Ball）执导，博 · 布拉加森",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/044/334.htm"
-    },
-    {
-      "id": "43a03df8-2d23-81af-921e-dc6e7e340833",
-      "title": "I never wanted to leave the East Coast — but decided to move to Indiana so I could afford to buy a home",
-      "summary": "Because of high housing costs in Maryland, I decided to move to Indiana to buy my dream home. I love my lifestyle here and have no regrets.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/moved-to-indiana-afford-buying-house-benefits-adjustment-2026-12"
-    },
-    {
-      "id": "43a03df8-2d23-810c-8cd3-ccf3105b9690",
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-      "source": "CNBC Tech",
-      "publishTime": "2026-12-18",
-      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
-    },
-    {
-      "id": "43a03df8-2d23-8199-b901-f1571ba5376b",
-      "title": "The Snap Specs are a disaster",
-      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]",
-      "source": "The Verge",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses"
-    },
-    {
-      "id": "43a03df8-2d23-8168-8932-df6e275d0f16",
-      "title": "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量",
-      "summary": "IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale 全闪存存储服务器，支持在一台 4U 机箱中提供最高 20PB 的原始容量。据超微官方介绍，这款服务器最多支持 160 块 U.2 NVMe SSD，并额外提供 4 个 E1.S SSD 插槽。在搭配单盘容量为 122TB 的固态硬盘时，整机原始存储容量最高可达 20PB。硬件配置方面，该服务器搭载 AMD EPYC 9005 系列处理器，最高提供 96 核心，配备 12 个 DDR5 DIMM 内存插槽、3 个 PCIe 5.0 x16 扩展",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/044/333.htm"
-    },
-    {
-      "id": "43a03df8-2d23-8134-bf3b-c845746beb29",
-      "title": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元",
-      "summary": "IT之家 12 月 18 日消息，智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励计划授予涉及合共 840,964 股 H 股的奖励，该次授予需待激励对象接受后方可生效。激励对象的类别为员工参与者，奖励的购买价为每股 H 股人民币 0.1 元。上述奖励授予完成后，截至本公告发布之日，计划授权限额内尚有共计 42,536,834 股 H 股可供后续授予，其中针对服务提供者参与者的专项限额为 4,458,430 股 H 股。公告显示，授予日（12 月 18 日）H 股收盘价为每股 510.0 港元（IT之家注：现汇率约合 43",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/044/332.htm"
-    },
-    {
-      "id": "43a03df8-2d23-81f7-975d-ca065463ce26",
-      "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
-      "summary": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
-      "source": "Wired",
-      "publishTime": "2026-12-18",
-      "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/"
-    },
-    {
-      "id": "43a03df8-2d23-81f4-a3cc-d630bf89fd4a",
-      "title": "My husband and I moved to a small West Coast city without visiting first",
-      "summary": "My husband and I moved across the county to Washington without visiting first. I was nervous I wouldn't like it here, but now it feels like home.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-18",
-      "link": "https://www.businessinsider.com/we-moved-across-country-without-visiting-first-pros-cons-2026-12"
-    },
-    {
-      "id": "43a03df8-2d23-8186-ae90-e12b7c04a065",
-      "title": "宁德时代起诉美国国防部：称业务仅涉及民用领域，要求撤销“中国军事企业”认定",
-      "summary": "IT之家 12 月 18 日消息，路透社今日报道称，宁德时代于当地时间 12 月 17 日在美国华盛顿特区联邦地区法院对美国国防部（又称战争部）提起诉讼，挑战美国政府将其列入“中国军事企业”名单（即 1260H 清单）的决定。宁德时代于 2025 年 1 月被美国国防部列入上述名单。公司表示，这一认定已经对其声誉造成严重损害，并导致商业机会流失。宁德时代称，已有多家美国大型汽车和能源企业因此终止合作安排，或拒绝进一步的合作机会。公开资料显示，宁德时代在美国拥有约 300 名员工，与福特、宝马、梅赛德斯-奔驰、现代汽车和沃尔沃等企业存在合作关系。截至 2025 年，其动力电池已搭载于全球约 24",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/044/331.htm"
-    },
-    {
-      "id": "43a03df8-2d23-815f-8f75-fc1685d6ec4c",
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a",
-      "source": "The Verge",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date"
-    },
-    {
-      "id": "43a03df8-2d23-8164-8e24-d3d6c4264da2",
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The m",
-      "source": "The Verge",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"
-    },
-    {
-      "id": "43a03df8-2d23-816c-b7ad-d135212bb2d1",
-      "title": "中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实",
-      "summary": "IT之家 12 月 18 日消息，中汽摩联今日发布“关于 China GT 上海站 9·5 事故的情况说明”。2026 年 9 月 5 日，中国超级跑车锦标赛 (China GT) 上海站 GT3 组别第一回合决赛中，发生一起赛车碰撞起火事故，造成 2 名车手受伤。中汽摩联在说明中承认，事故暴露出行业监管、赛事组织、现场应急体系上的短板：对承办单位及服务机构的安全监督未落到实处；核心专业救援岗位应急响应失效，现场应急协同精细化程度不足；裁判员培训的针对性与岗位互通、应急协同能力仍有短板。针对救援不及时、“救护车 15 分钟到达”、“保安每天 60 元工资”、直播播报等问题，中汽摩联逐一回应。中",
-      "source": "IT之家",
-      "publishTime": "2026-12-18",
-      "link": "https://www.ithome.com/1/044/330.htm"
-    },
-    {
-      "id": "43a03df8-2d23-8132-8ec7-f4dbf6d581d7",
-      "title": "Stripe Tests a Way for Shopping Agents to Earn Commissions",
-      "summary": "As people start to use AI agents to buy things, new ways for AI firms to make money off those purchases are quickly emerging. Stripe, the dominant payment provider for agents, is testing a way for agents to collect a referral fee on their purchases, setting up a way for AI companies to charge retail",
-      "source": "The Information",
-      "publishTime": "2026-12-18",
-      "link": "https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions"
     }
   ],
   "macroEvents": [
