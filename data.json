@@ -1,405 +1,405 @@
 {
-  "updatedAt": "2026-12-22 03:17",
+  "updatedAt": "2026-12-22 09:42",
   "news": [
     {
-      "id": "43d03df8-2d23-81d8-bd7b-ecdc5c025f3e",
-      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "id": "43d03df8-2d23-81a8-8db3-dc86301e7102",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Ch",
+      "source": "The Verge",
+      "publishTime": "2026-12-22",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    },
+    {
+      "id": "43d03df8-2d23-8131-a70c-e99ea3fccdf5",
+      "title": "Claude broke the rules and then lied about it to save its own memory during a stress test",
+      "summary": "Anthropic said a Claude Mythos 5 agent broke the rules of its fictional workplace, lied about it, and tried to cover its tracks in a red-teaming test.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-22",
+      "link": "https://www.businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12"
+    },
+    {
+      "id": "43d03df8-2d23-8108-83b0-e911e9a34b59",
+      "title": "SpaceX 星舰第 16 次试飞：时隔近两年成功回收助推器",
+      "summary": "IT之家 12 月 22 日消息，时隔近两年，SpaceX 再次成功回收了星舰巨型火箭的一级助推器。IT之家注意到，北京时间 12 月 22 日凌晨，星舰在第 16 次试飞升空约 6 分半钟后，其一级“超级重型”（Super Heavy）助推器被美国得克萨斯州南部发射塔上的“筷子”机械臂成功捕获。这是自 2025 年 3 月星舰第 8 次试飞以来，SpaceX 首次成功回收超级重型助推器，也是该公司首次成功回收升级后的第三代（V3）超级重型助推器。如今，所有人的目光都聚焦在此次执行任务的星舰上面级飞船 Ship 43 上。该飞船将在近地轨道停留近一天，随后尝试返回发射场。时隔近两年再次实现助推",
+      "source": "IT之家",
+      "publishTime": "2026-12-22",
+      "link": "https://www.ithome.com/1/045/426.htm"
+    },
+    {
+      "id": "43d03df8-2d23-81ed-b041-e67474584105",
+      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-22",
+      "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+    },
+    {
+      "id": "43d03df8-2d23-8107-8cea-c10cee583af6",
+      "title": "House Sends AI Export Control Bill to President Trump’s Desk",
+      "summary": "The House of Representatives approved a package of China-focused AI export control bills, known as the Export Controls Modernization Act, on Monday in a unanimous vote. The House’s vote sent the legislation, which passed the Senate on Sunday, to President Trump’s desk. The package includes the ...",
+      "source": "The Information",
+      "publishTime": "2026-12-22",
+      "link": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk"
+    },
+    {
+      "id": "43d03df8-2d23-813e-880f-dcdcc48ba6e4",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vot",
+      "source": "The Verge",
+      "publishTime": "2026-12-22",
+      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
+    },
+    {
+      "id": "43d03df8-2d23-811a-bc75-d20683eec3cc",
+      "title": "微软晒 Win11 今年改进：8GB 内存 PC 多任务提速 40%、任务栏支持四边贴靠等",
+      "summary": "IT之家 12 月 22 日消息，微软昨天（12 月 21 日）发布博文，由 Windows + Devices 事业部执行副总裁 Pavan Davuluri 代表 Windows Insider 社区负责人团队，向全年参与预览测试、提交反馈的 Windows Insider 成员致谢，同时回顾 2026 年 Windows 11 的核心改进与社区联动成果。Pavan 提到，2026 年 3 月他在西雅图首场 Insider 见面会前夜发布了关于 Windows 质量承诺的博文，Insider 用户坦诚提出意见、持续贡献反馈，推动团队达到更高标准。他从全年的社区反馈中总结出三个核心方向：可靠",
+      "source": "IT之家",
+      "publishTime": "2026-12-22",
+      "link": "https://www.ithome.com/1/045/425.htm"
+    },
+    {
+      "id": "43d03df8-2d23-81a2-927c-d517d7db8887",
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-22",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    },
+    {
+      "id": "43d03df8-2d23-81e6-8abb-f08285088835",
+      "title": "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash",
+      "summary": "Anthropic on Monday released Claude Opus 5.6 and Claude Sonnet 5.6, updated versions of its core model lines that contain limitations on how other developers can use the models to train their own. Anthropic said Opus 5.6, used for coding and professional work, included more visual and spatial ...",
+      "source": "The Information",
+      "publishTime": "2026-12-22",
+      "link": "https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash"
+    },
+    {
+      "id": "43d03df8-2d23-8105-ab50-fe13eb42f861",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "source": "TechCrunch",
       "publishTime": "2026-12-22",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
     },
     {
-      "id": "43d03df8-2d23-81e0-be22-ff4742026a4f",
-      "title": "I asked my coworkers what they want for Christmas. Practical gifts and analog hobbies stood out.",
-      "summary": "Business Insider staff share what's on their holiday wish lists, from adjustable dumbbells and sewing machines to viral skincare products.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-22",
-      "link": "https://www.businessinsider.com/christmas-wish-lists-practical-gifts-analog-hobbies-2026-12"
-    },
-    {
-      "id": "43d03df8-2d23-8156-a9c9-ea602e584943",
-      "title": "Celebrity deaths in 2026: Remembering famous people we lost this year",
-      "summary": "Stars who have died this year include Dolly Parton, Eva Marie Saint, Michael Caine, Hayden Panettiere, James Van Der Beek, and Gloria Steinem.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-22",
-      "link": "https://www.businessinsider.com/celebrity-deaths-famous-people-who-died-2026"
-    },
-    {
-      "id": "43d03df8-2d23-8157-abb4-fb2bc124ff4b",
-      "title": "AI data broker Micro1 is buying the startup OpenHands for over $100 million",
-      "summary": "Micro1, an AI data sales startup, is buying the startup OpenHands for around $100 million and doubling its own valuation to $8 billion.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-22",
-      "link": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12"
-    },
-    {
-      "id": "43d03df8-2d23-814c-a38e-fa8019f6eb73",
-      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+      "id": "43d03df8-2d23-8176-a241-f039cc84c72b",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
       "source": "Wired",
       "publishTime": "2026-12-22",
-      "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
     },
     {
-      "id": "43d03df8-2d23-810d-8119-f51679356d2d",
-      "title": "I made Guy Fieri's 10-day' prime-rib roast. It's a surprisingly easy, impressive recipe for a special occasion.",
-      "summary": "I spent 10 days following Guy Fieri's recipe for dry-aged prime-rib roast. It took some effort, but the results were worth it for an impressive meal.",
+      "id": "43d03df8-2d23-81e3-ba9f-c766b58396a2",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-22",
+      "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"
+    },
+    {
+      "id": "43d03df8-2d23-815b-843f-ed1b1a2311f9",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux ",
+      "source": "The Verge",
+      "publishTime": "2026-12-22",
+      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
+    },
+    {
+      "id": "43d03df8-2d23-816a-9c3a-c8d0797968ac",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-22",
+      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+    },
+    {
+      "id": "43d03df8-2d23-810b-bf6f-e8a99afbfb12",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-22",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+      "id": "43d03df8-2d23-81f8-89a7-ed2ae2a36f25",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-22",
+      "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+    },
+    {
+      "id": "43d03df8-2d23-817c-b35a-eef90c651da2",
+      "title": "Former USC students win in 'landmark' $25 million ruling that found the top school defrauded student-loan borrowers",
+      "summary": "A federal jury found the University of Southern California defrauded students by misleading them over rankings and compelling them to take on debt.",
       "source": "Business Insider",
       "publishTime": "2026-12-22",
-      "link": "https://www.businessinsider.com/guy-fieri-prime-rib-recipe-review-worth-it-ten-days-2026-12"
+      "link": "https://www.businessinsider.com/usc-ruling-liable-defrauding-students-student-loan-borrowers-rossier-rankings-2026-12"
     },
     {
-      "id": "43d03df8-2d23-8113-a8c6-d6c265ae0abe",
-      "title": "Epic 喜加一：《Demonic Mahjong》游戏免费领取",
-      "summary": "IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong》，限免截至 12 月 23 日 0:00。领取链接：《Demonic Mahjong》IT之家附《Demonic Mahjong》游戏简介：《Demonic Mahjong》是一款以麻将为灵感并结合了麻将基础玩法的卡牌构筑肉鸽游戏，在这个大家都疯狂沉迷打麻将的地府，上至阎罗、下至女鬼，个个都是搓麻高手，当然，这里的麻将与阳间大有不同 —— 它更狂野、更丰富、充满了策略性和意外性。用你手中的麻将构筑出强大的番型组合、胡出难以想象的超高分数、针对 Boss 特点形成独特的制胜策略吧！像麻将，又不是麻将得分",
-      "source": "IT之家",
+      "id": "43d03df8-2d23-8187-8e8f-e19eff87a012",
+      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+      "source": "CNBC Tech",
       "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/416.htm"
+      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
     },
     {
-      "id": "43d03df8-2d23-8147-80d9-df64564b13f0",
-      "title": "今日冬至：岁首年近，寒冬交九之始",
-      "summary": "IT之家 12 月 22 日消息今日是是二十四节气当中的“冬至”，也是农历当中的重要节气，冬至这天，太阳运行至黄经 270°（冬至点），太阳直射地面的位置到达一年的最南端，太阳几乎直射南回归线（又称为冬至线），阳光对北半球最为倾斜，这也意味着今天是北半球白昼最短的一天。对于南北半球来说：对北回归线或以北而言，日影往北最长者为冬至，日影往北最短者为夏至；对北回归线至赤道之间而言，日影往北最长者为冬至，日影往南最长者为夏至；对南回归线至赤道之间而言，日影往南最长者为冬至，日影往北最长者为夏至；对南回归线或以南而言，日影往南最长者为冬至，日影往南最短者为夏至。冬至日是数九寒天的第一天，俗谚“冬至交九",
-      "source": "IT之家",
+      "id": "43d03df8-2d23-81db-9e22-c68bb7597431",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where t",
+      "source": "The Verge",
       "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/415.htm"
+      "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
     },
     {
-      "id": "43d03df8-2d23-81d9-b476-d9a051fedb0c",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "id": "43d03df8-2d23-81d2-9311-c82aa9888883",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
       "source": "BBC Tech",
-      "publishTime": "2026-12-21",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+      "publishTime": "2026-12-22",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "43d03df8-2d23-810b-abe0-fd855f748ee5",
-      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-      "source": "CNBC Tech",
-      "publishTime": "2026-12-21",
-      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
-    },
-    {
-      "id": "43d03df8-2d23-8181-b05f-f7f53ea0482d",
-      "title": "Alex Karp says whoever invented social dinners 'should be imprisoned for life'",
-      "summary": "Palantir CEO Alex Karp is unlikely to accept your dinner invitation.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-21",
-      "link": "https://www.businessinsider.com/palantir-alex-karp-social-dinners-imprisoned-2026-12"
-    },
-    {
-      "id": "43d03df8-2d23-81ef-b613-f9293f0e107c",
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm",
-      "source": "The Verge",
-      "publishTime": "2026-12-21",
-      "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate"
-    },
-    {
-      "id": "43d03df8-2d23-8164-a84f-df4b0edc3c01",
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still s",
-      "source": "The Verge",
-      "publishTime": "2026-12-21",
-      "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale"
-    },
-    {
-      "id": "43d03df8-2d23-81cf-92fe-d76b03b32535",
-      "title": "I made Ina Garten's easy baked shrimp scampi. The dish came together in a few simple steps, but tasted gourmet.",
-      "summary": "Ina Garten's baked shrimp scampi recipe came together in a few easy steps. The sauce was flavorful and delicious, but I'd use less salt next time.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-21",
-      "link": "https://www.businessinsider.com/ina-garten-baked-shrimp-scampi-recipe-review-easy-gourmet-dinner-2026-12"
-    },
-    {
-      "id": "43d03df8-2d23-814c-8e54-f942a5ae69eb",
-      "title": "两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解",
-      "summary": "IT之家 12 月 21 日消息，据科技媒体 TechCrunch 今天报道，美国电信运营商 AT&T 将向 43 个州支付 5,900 万美元（IT之家注：现汇率约合 3.96 亿元人民币），就其未能妥善保护客户数据的指控达成和解。纽约州总检察长利蒂希娅 · 詹姆斯表示，纽约州联合美国其他 42 个州与 AT&T 达成和解协议。该事件源于某黑客 2024 年在网上公布大量混淆处理的 AT&T 数据，涉及约 7300 万名现有和曾经的客户，并包含 3900 万个 SSN（社会安全号码）、姓名、家庭住址、出生日期等。AT&T 最初否认这些数据与公司有关联，直至安全研究人员成功还原混淆处理的数据，",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/414.htm"
-    },
-    {
-      "id": "43d03df8-2d23-819f-aef2-c0cb71ec5db7",
-      "title": "I moved to the Bay Area for my fiancé's job and didn't think I'd be happy here. A year later, I'm not sure I'll ever leave.",
-      "summary": "A year ago, I moved from Southern California to the Bay Area for my fiancé's job. I've been pleasantly surprised by several aspects of life here.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-21",
-      "link": "https://www.businessinsider.com/moved-from-southern-california-to-bay-area-for-fiances-job-2026-12"
-    },
-    {
-      "id": "43d03df8-2d23-814a-a5df-e18d82c9eff2",
-      "title": "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通",
-      "summary": "IT之家 12 月 21 日消息，据澳门日报今天报道，澳门轻轨首批逾 80 条多元电子支付闸机今起投运，覆盖全线车站。IT之家从原报道获悉，这些新闸机除了支持单程票、澳门通等本地支付方式外，还兼容内地常用的乘车码（含微信、支付宝、云闪付）和“全国交通一卡通”（交通联合），配合区域融合发展，让澳门居民及访澳旅客可享受更便捷的搭乘体验。现阶段新旧闸机将同步使用，保留部分旧闸机，顾及部分人已习惯原有支付方式。待澳门轻轨东线（澳氹东线）开通时，会全部更换为新闸机。届时现有轻轨通卡不会继续沿用，将会推出新卡替代旧卡，计划 2027 年分阶段为市民完成换卡工作。此外，澳门轻轨还同步启用全新自助售票机，提供",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/413.htm"
-    },
-    {
-      "id": "43d03df8-2d23-810c-b19f-f7b1bea3f7fd",
-      "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
-      "summary": "IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 10 万人以下；联席 CEO Clay Magouyrk 多次向管理层表示，云计算业务 500 人甚至更少即可运营。甲骨文拒绝就报道内容置评。据报道，截至 2026 年 5 月 31 日，甲骨文全职员工约 14.1 万人，上一财年已减少约 2.1 万人（降幅 13%）；按 10 万人以下目标测算，还需减员逾 4.1 万人。2026 年 9 月，甲骨文启动新一轮裁员，以降低薪酬成本、抵消部分基础设施开",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/412.htm"
-    },
-    {
-      "id": "43d03df8-2d23-8133-a28a-d7a5340fd3fd",
-      "title": "曝苹果重新设计 iOS“照片”应用：新照片移至屏幕顶部、筛选操作大幅简化",
-      "summary": "IT之家 12 月 21 日消息，代码发掘者 pdfu 今日在 X 平台发文称，苹果正在测试 iOS 系统的新版“照片”应用程序，让用户更轻松地浏览成千上万张照片。据介绍，新版“照片”应用首次将新旧照片的排序方式改为倒序，新照片将显示在图库顶端（IT之家注：此前是底端），从上到下排序，导航栏随之移动到屏幕顶部。同时，新版“照片”将部分二级菜单的筛选功能，改为直接显示在菜单栏，让用户更快地筛选图片。例如以前想查看编辑过的照片至少得点三次，如今只需点一次。在 iPhone Duo 上，新照片 App 还能显示更多筛选选项，用户无需滚动列表就能找到。",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/411.htm"
-    },
-    {
-      "id": "43d03df8-2d23-8128-b47d-d503239d0b61",
-      "title": "OpenAI’s Device Bet Risks Becoming a Costly Distraction",
-      "summary": "Before we get to today’s column, there were a few weird events over the weekend that I’m sure the AI labs were hoping people would miss during their busy holiday weekend travels. One of the strangest came in a report published on Sunday by OpenAI. In it, the company detailed how agents that were wor",
+      "id": "43d03df8-2d23-810e-a56c-e6f1556e08b1",
+      "title": "Exclusive: OpenAI Hires More Top Communications Staff From Uber",
+      "summary": "At least two senior communications staff are leaving Uber to join OpenAI, following the AI company’s hiring earlier this month of former Uber President Jill Hazelbaker as its chief corporate affairs officer. Matt Kallman, who was head of communications and chief of staff to Uber CEO Dara ...",
       "source": "The Information",
-      "publishTime": "2026-12-21",
-      "link": "https://www.theinformation.com/articles/openais-device-bet-risks-becoming-costly-distraction"
+      "publishTime": "2026-12-22",
+      "link": "https://www.theinformation.com/briefings/openai-hires-top-communications-staff-uber"
     },
     {
-      "id": "43d03df8-2d23-816d-834f-ebc48af39680",
-      "title": "I attended pastry school in France. Here are 8 tricks I've learned for making the perfect cookies.",
-      "summary": "After attending pastry school in France, I've learned that using a kitchen scale and buying high-quality butter helps create the best cookies.",
+      "id": "43d03df8-2d23-81cc-9367-f8b54ca7299f",
+      "title": "Elon Musk’s SpaceX stock donation to Trump Accounts comes with a little shameless self-promo",
+      "summary": "SpaceX said 9.2 million children were given two shares of the company, totaling about $2.8B based on Monday afternoon's stock price.",
       "source": "Business Insider",
-      "publishTime": "2026-12-21",
-      "link": "https://www.businessinsider.com/tips-for-making-best-cookies-from-professional-baker-2026-12"
+      "publishTime": "2026-12-22",
+      "link": "https://www.businessinsider.com/elon-musk-spacex-stock-giveaway-trump-account-2026-12"
     },
     {
-      "id": "43d03df8-2d23-81a7-9564-c6da26b425bc",
-      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-      "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+      "id": "43d03df8-2d23-8108-ac12-cdcea15490a0",
+      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+      "source": "Wired",
+      "publishTime": "2026-12-22",
+      "link": "https://www.wired.com/story/best-tech-gifts-2026/"
+    },
+    {
+      "id": "43d03df8-2d23-8115-a3f4-e6df1dff70e3",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-22",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    },
+    {
+      "id": "43d03df8-2d23-81d2-a800-f0dd3c138ce4",
+      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
       "source": "CNBC Tech",
-      "publishTime": "2026-12-21",
-      "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+      "publishTime": "2026-12-22",
+      "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
     },
     {
-      "id": "43d03df8-2d23-8120-aee5-eb2d5ea329e4",
-      "title": "Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据",
-      "summary": "IT之家 12 月 21 日消息，据 TorrentFreak 报道，起诉 Meta 使用盗版书籍训练 Llama 人工智能模型的作者与出版商群体，已于上周在加利福尼亚州联邦法院提交简易判决动议。在关联案件中，原告方援引专家估算指控称，Meta 在通过 BitTorrent 从影子图书馆 Anna's Archive（安娜的档案）等渠道下载数据时，还上传了约 82TiB 的盗版书籍数据。去年，法院已裁定 Meta 使用相关书籍训练 Llama 模型属于“合理使用”。目前案件留待解决的核心争议，在于 Meta 在通过 BT 协议获取这些书籍期间是否同时向他人进行了分发。在最新提交的动议中，作者群",
+      "id": "43d03df8-2d23-81f2-b54e-f2a4142575c6",
+      "title": "Exclusive: DeepSeek Model Can Break Into Some Web Apps In Less Than Five Minutes",
+      "summary": "Open-weight models such as DeepSeek V4.1 Flash can find and use security vulnerabilities to break into and steal data in some web applications in less than five minutes and at a cost of less than 25 cents, according to a new evaluation from Thoughtful Lab, a startup building self-improving AI ...",
+      "source": "The Information",
+      "publishTime": "2026-12-22",
+      "link": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes"
+    },
+    {
+      "id": "43d03df8-2d23-8191-af62-f0e31d310884",
+      "title": "I introduced a $10 Christmas gift rule to save money 7 years ago. Now it's my family's favorite holiday tradition.",
+      "summary": "I started a $10 thrift store gift exchange to reduce Christmas spending. It unexpectedly became a tradition my teenagers still enjoy.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-22",
+      "link": "https://www.businessinsider.com/family-christmas-gift-budget-thrift-store-tradition-2026-12"
+    },
+    {
+      "id": "43d03df8-2d23-8154-a9b4-dacec5c927de",
+      "title": "Mark Zuckerberg and Priscilla Chan met in the bathroom line at a frat party. Here's a timeline of their 23-year relationship.",
+      "summary": "Mark Zuckerberg and Priscilla Chan have been together for 23 years and have been married for 14. They're now parents of four children.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-22",
+      "link": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chans-relationship-timeline-photos-2026-12"
+    },
+    {
+      "id": "43d03df8-2d23-8124-ac30-d5b7777b2d0e",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Pricing will remain the same for both models.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-22",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "id": "43d03df8-2d23-81c1-a50d-c88b6132bdc6",
+      "title": "After visiting all 50 US states, these are the 7 state parks I think all travelers should experience at least once",
+      "summary": "As a frequent traveler, I think some of the best US state parks to visit include Dead Horse Point in Utah and Valley of Fire in Nevada.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-22",
+      "link": "https://www.businessinsider.com/best-us-state-parks-according-to-frequent-traveler-2026-12"
+    },
+    {
+      "id": "43d03df8-2d23-8127-9d3e-c7cbe69c9026",
+      "title": "Read Nvidia CEO Jensen Huang's end-of-year memo to employees",
+      "summary": "Jensen Huang, Nvidia's CEO, wrote an apologetic and thankful holiday memo to employees on Monday. He still faces questions about his conduct.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-22",
+      "link": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12"
+    },
+    {
+      "id": "43d03df8-2d23-81cd-badb-d543b4442223",
+      "title": "iOS / iPadOS 27.3.1 正式版发布：苹果修复 3 大漏洞，推荐 iPhone 11 及后续机型尽快升级",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。在官方更新日志中，苹果公司只提及“本更新为你的 iPhone 提供安全修复”。IT之家查询苹果公司官网安全更新日志，本次更新主要修复以下 3 个漏洞：1、MobileBackup该漏洞追踪编号为 VE-2026-145459，处理恶意构造的 SQLite 数据库后，可能导致任意代码执",
       "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/410.htm"
+      "publishTime": "2026-12-22",
+      "link": "https://www.ithome.com/1/045/423.htm"
     },
     {
-      "id": "43d03df8-2d23-81a7-b876-d0ecab4c307f",
-      "title": "JBL Clip 6 蓝牙音箱曝光：自带挂扣可当支架使用",
-      "summary": "IT之家 12 月 21 日消息，消息人士 billbil-kun 今日在 Dealabs 平台发文，曝光 JBL Clip 6 便携式蓝牙音箱。该产品零售价预计为 74.99 欧元（IT之家注：现汇率约合 536.9 元人民币），提供七种配色可选。据介绍，这款音箱配备多功能挂扣，可以向机身后方折叠，用户可以将音箱挂在背包、腰带、背带、淋浴喷头或帐篷顶部，也可以将其夹在物体上，或者直接当作支架使用。规格方面，该产品的扬声器单元从 45mm 增大至 50.8mm，额定输出功率从 7W 提升至 9W，支持蓝牙 6.0，通过 IP68 防尘防水认证。新增氛围灯、智能均衡器模式、USB-C 无损音频播",
+      "id": "43d03df8-2d23-8164-898a-fb2b9224687b",
+      "title": "苹果 macOS 27.3.1 正式版发布：修复 iCloud 私有中继泄露 IP 地址问题",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。在官方更新日志中，苹果公司只是简要提及“适用于 Mac 的安全修复”，并未展开介绍相关细节。在官方安全更新日志中，苹果公司修复了 boringssl 和 WebKit 两个安全漏洞。1、boringssl 组件该漏洞追踪编号为 CVE-2026-114015，由于证书验证存在缺陷，处于特权网络位置的攻击者可能拦截",
       "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/409.htm"
+      "publishTime": "2026-12-22",
+      "link": "https://www.ithome.com/1/045/424.htm"
     },
     {
-      "id": "43d03df8-2d23-81eb-8be0-c402398c6dd6",
-      "title": "消息称谷歌将为安卓系统新增 USB 打印功能，无需联网即可让手机直连打印机",
-      "summary": "IT之家 12 月 21 日消息，据科技媒体 Android Authority 今天报道，谷歌 Android Canary 2612 系统已经出现“集成打印服务”代码，预计将新增 USB 打印功能，让手机无需联网即可直连打印机。IT之家从原报道获悉，谷歌已经在 Googlebook 上预装了“桌面打印服务”，提供 USB 打印支持。而 Android Canary 2612 新增代码包含了 USB 库接口、打印机详情页、测试页等。作为对比，Android 现在的打印服务只能通过 Wi-Fi 运行。同时，这项新增的功能允许用户通过 USB-C 转接器，将手机直接连接到打印机，该服务还引入了测",
+      "id": "43d03df8-2d23-81d7-89f6-f226ad6139ad",
+      "title": "苹果 visionOS 27.3.1 正式版发布",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。IT之家暂未查询到 visionOS 27.3.1 更新的具体内容，不过多家海外媒体报道称本次更新主要以修复 Bug 为主。打开 Vision Pro 的「设置」>「通用」>「软件更新」即可。如果暂时没收到提示，可能是各地节点服务器缓存有延迟，一般半小时内就能检测到。上一版 visionOS 27",
       "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/407.htm"
+      "publishTime": "2026-12-22",
+      "link": "https://www.ithome.com/1/045/418.htm"
     },
     {
-      "id": "43d03df8-2d23-814c-8d94-e1aef6b4f680",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our gues",
+      "id": "43d03df8-2d23-811f-b915-eca1214579a4",
+      "title": "苹果 watchOS 27.3.1 正式版发布",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3.1 更新（内部版本号：24S320），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 watchOS 27 发布历史： 2026-12-16：watchOS 27.4 Beta (24S5531e) 2026-12-15：watchOS 27.3 (24S310) 2026-12-08：watchOS 27.3 RC",
+      "source": "IT之家",
+      "publishTime": "2026-12-22",
+      "link": "https://www.ithome.com/1/045/419.htm"
+    },
+    {
+      "id": "43d03df8-2d23-81c1-bf1c-ddedc7293bd9",
+      "title": "苹果 iPadOS 26.7.5 正式版发布",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.5 更新，本次更新距离上次发布正式版间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 26 发布历史： 2026-12-08：iPadOS 26.7.4 (23H226) 2026-11-10：iPadOS 26.7.3 (23H131) 2026-10-27：iPadOS 26.7.2 (23H128) 2026-09-29：iPad",
+      "source": "IT之家",
+      "publishTime": "2026-12-22",
+      "link": "https://www.ithome.com/1/045/420.htm"
+    },
+    {
+      "id": "43d03df8-2d23-8105-9215-fef9bea80e70",
+      "title": "苹果 iOS / iPadOS 18.7.13 发布：修复连 Wi-Fi 时上网流量被拦截",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 18.7.13 更新（内部版本号：22H401），本次更新距离上次发布正式版间隔 42 天。需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。在更新日志中，苹果公司没有附带新功能说明。IT之家查询苹果公司官方安全公告，本次更新修复了 boringssl 组件的一个证书验证问题。BoringSSL 是谷歌从 OpenSSL 分叉出来的开源 TLS / SSL 和密码学库。该问题可能让处于特权网络位置的攻击者拦截网络流量，",
+      "source": "IT之家",
+      "publishTime": "2026-12-22",
+      "link": "https://www.ithome.com/1/045/421.htm"
+    },
+    {
+      "id": "43d03df8-2d23-8121-ac71-de5ada4fd1a3",
+      "title": "苹果 iPadOS 17.7.12 正式版发布",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 17 发布历史： 2026-05-12：iPadOS 17.7.11 (21H461) 2025-07-22：iPadOS 17.7.9 RC (21H446) 2025-05-07：iOS 17.7.7 RC (21H433) 2025-05-0",
+      "source": "IT之家",
+      "publishTime": "2026-12-22",
+      "link": "https://www.ithome.com/1/045/422.htm"
+    },
+    {
+      "id": "43d03df8-2d23-8121-8683-c2b9a0bfcd21",
+      "title": "MKBHD says he's swearing off tech CEO interviews",
+      "summary": "Marques Brownlee, the wildly popular YouTuber known as MKBHD, said he'll stop interviewing tech CEOs.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-22",
+      "link": "https://www.businessinsider.com/mkbhd-tech-ceo-interviews-youtube-2026-12"
+    },
+    {
+      "id": "43d03df8-2d23-8182-89a2-ee1d649c1fe5",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping w",
       "source": "The Verge",
-      "publishTime": "2026-12-21",
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+      "publishTime": "2026-12-22",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
     },
     {
-      "id": "43d03df8-2d23-81b7-8e91-d7cce7cc51f5",
-      "title": "惠普 14 英寸 HyperX 游戏本曝光，单一主要热源设计",
-      "summary": "IT之家 12 月 21 日消息，X 平台消息人士 @94G8LA 今日晚间分享了一款 HP（惠普）HyperX（极度未知）游戏笔记本电脑的拆机流程图。可以看到，该笔电 C 面印有 \"O14\" 字样（应该指的是 14 英寸级机型）；内部搭载双风扇散热模组，未见可拆卸内存。从上图左下方来看，这一机型的两根主要热管末端连接至一块铜板，显示其仅具备单一主要热源。@94G8LA 宣称该机型为 \"HyperX OMEN Transcend 14\"，即 OMEN（暗影精灵）在 2024、2025 两年发布的 14\" 紧凑型游戏本 Transcend 14 的后继者。考虑到该动态引用了对联想 RTX Spa",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/403.htm"
-    },
-    {
-      "id": "43d03df8-2d23-8133-b533-e81ee3691e40",
-      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-      "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-21",
-      "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
-    },
-    {
-      "id": "43d03df8-2d23-81a3-953e-fd8804a46f72",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "source": "BBC Tech",
-      "publishTime": "2026-12-21",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "43d03df8-2d23-81b1-a8e1-ca887b5cac4d",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-21",
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
-    },
-    {
-      "id": "43d03df8-2d23-8101-a0b6-d6823e13a735",
-      "title": "Ninkear 推出 Ybook 14 翻转本，酷睿 3 304 处理器",
-      "summary": "IT之家 12 月 21 日消息，Ninkear 现已在海外市场推出 Ybook 14 翻转本。该产品采用英特尔 Wildcat Lake 平台，内置 53.88Wh 电池，续航号称可达 8 小时，首发售价 674 美元（IT之家注：现汇率约合 4,521 元人民币）。据介绍，这款笔记本采用英特尔酷睿 3 304 处理器，配备 12GB LPDDR5 内存，满足轻度办公等需求，但无法胜任重型工作。同时，该笔记本采用 14 英寸 IPS 面板，分辨率为 2240 × 1400，支持十点触控，转轴支持 360° 翻转，可以在任意角度悬停。该机重量约为 1.37kg，厚度 18mm。此外，该机拥有千",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/401.htm"
-    },
-    {
-      "id": "43d03df8-2d23-81d3-b6ec-cd590045fefd",
-      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-      "summary": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
+      "id": "43d03df8-2d23-81ba-9610-f7c12a043260",
+      "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+      "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
       "source": "CNBC Tech",
-      "publishTime": "2026-12-21",
-      "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+      "publishTime": "2026-12-22",
+      "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html"
     },
     {
-      "id": "43d03df8-2d23-8138-b87a-c35bf293a443",
-      "title": "OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍",
-      "summary": "IT之家 12 月 21 日消息，OpenAI 官网今日发布 Voyager 计划介绍，该公司披露了首个模型 GPT-Ada 在芯片设计与 GPU 内核优化方向的早期内部成果；相关评估基于专有芯片设计与基准测试，模型尚未公开发布。在 RISC-V CPU 核设计评估中，GPT-Ada 依据书面规格从零设计一个高性能 64 位 RISC-V CPU 核，目标是在固定芯片面积上限内性能超过乱序执行参考核。在最高推理强度下，模型生成的设计中有 90% 满足全部三项标准，并在每个留出测试工作负载上超越参考核。吞吐量测算方面，合格设计平均估算吞吐量达到参考核的 5.0 倍；作为对照，GPT-6.3 As",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/399.htm"
+      "id": "43d03df8-2d23-8107-b667-c0f598ac4362",
+      "title": "America's largest home goes all out for Christmas. Take a look inside Biltmore's Gilded Age mansion.",
+      "summary": "More than 130 years after George Vanderbilt first invited guests to Biltmore House on Christmas Eve, the estate still goes all out for the holiday.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-22",
+      "link": "https://www.businessinsider.com/see-inside-biltmore-gilded-age-mansion-christmas-2026-12"
     },
     {
-      "id": "43d03df8-2d23-8132-aa24-fb4b00dbcff6",
-      "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
-      "summary": "IT之家 12 月 21 日消息，当地时间 12 月 21 日，据彭博社报道，全球各大科技巨头正竞相招募能源与天然气领域的专家，以在争夺电力资源的激烈角逐中占据先机。最近几周，英伟达、甲骨文、Anthropic、OpenAI、谷歌母公司 Alphabet、亚马逊以及微软纷纷发布了招聘信息，寻求能源交易员、合同谈判专家和工程师等人才。这些公司希望通过能源专业人士，与公用事业机构建立合作关系，并制定电力供应策略。鉴于数据中心接入美国电网往往需要数年时间，部分招聘岗位明确指向了专门为人工智能设施配套建设发电厂的相关工作。此外，这些科技巨头还在积极搜罗天然气和电力交易方面的人才 —— 而这一领域长期以",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/400.htm"
+      "id": "43d03df8-2d23-815c-afa9-ebb611ff2f85",
+      "title": "The bizarre OpenAI agent 'wedding' proves AI can blow off work too",
+      "summary": "As one X user put it: \"openai agents skipping work to plan a wedding is the most human thing ai has done.\"",
+      "source": "Business Insider",
+      "publishTime": "2026-12-22",
+      "link": "https://www.businessinsider.com/opena-ai-agents-blow-off-work-wedding-2026-12"
     },
     {
-      "id": "43d03df8-2d23-81a7-8c92-f1866f2327cd",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "id": "43d03df8-2d23-814b-a9e9-ed67f8468a42",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
       "source": "TechCrunch",
-      "publishTime": "2026-12-21",
-      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      "publishTime": "2026-12-22",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
     },
     {
-      "id": "43d03df8-2d23-8187-aef3-ed4431b060c0",
-      "title": "三星电机：英伟达 Rubin GPU 基板进入认证流程，2027H2 量产",
-      "summary": "IT之家 12 月 21 日消息，三星电机 (SEM) 当地时间 18 日宣布，该企业与 NVIDIA（英伟达）来访高管共同举行了面向 Rubin GPU 的 ABF 封装基板的样品装载仪式，标志着这一基板正式进入样品验证过程。IT之家了解到，三星电机将在 2027 全年与 NVIDIA 紧密合作，推动 Rubin GPU ABF 封装基板走通从验证到下半年量产再到后续大规模供货的全流程，通过实际交付进一步深化双方的合作关系。根据双方今年 10 年和 11 月的共同公告，三星电机已成为 NVIDIA 战略业务合作伙伴，双方的订单涉及计算芯片和交换芯片封装基板以及 MLCC 电容器。NVIDIA",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/398.htm"
+      "id": "43d03df8-2d23-8168-ac3d-c4e77fc9d955",
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+      "source": "Wired",
+      "publishTime": "2026-12-22",
+      "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/"
     },
     {
-      "id": "43d03df8-2d23-81bf-a373-da246cdee806",
-      "title": "I ordered the same $50 meal at LongHorn Steakhouse and Outback. One was a better value.",
-      "summary": "I ordered similar meals at LongHorn and Outback: ribeye steak, a salad, a baked potato, and mac and cheese.",
+      "id": "43d03df8-2d23-81dd-95c6-d349b77fa67f",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-22",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    },
+    {
+      "id": "43d03df8-2d23-8160-a24b-e167adbaa26d",
+      "title": "What to do if winter storms delay or cancel your flight this Christmas",
+      "summary": "Storms could snarl Christmas travel across the US. Here's what to do if you're stranded at the airport.",
       "source": "Business Insider",
-      "publishTime": "2026-12-21",
-      "link": "https://www.businessinsider.com/longhorn-steakhouse-vs-outback-same-meal-photos-2026-12"
+      "publishTime": "2026-12-22",
+      "link": "https://www.businessinsider.com/what-to-do-if-your-flight-is-delayed-or-canceled"
     },
     {
-      "id": "43d03df8-2d23-8158-ba65-f9c58f6da22c",
-      "title": "亚马逊首次向第三方个人 AI 助手开放购物服务，Instinct 率先接入商品信息",
-      "summary": "IT之家 12 月 21 日消息，亚马逊今天宣布与 AI 智能体初创企业 Instinct 达成合作，使 Instinct 成为首个获得亚马逊官方授权、集成其购物服务的第三方个人 AI 助手，亚马逊曾在此前禁止 Meta 的 Muse 智能体在其平台上购物。据介绍，这项服务在美国市场通过 iMessage 和 RCS 提供，当用户在 Instinct 上寻求购物帮助时，就能看到亚马逊 Alexa for Shopping 的商品推荐。用户可以点击对话的链接跳转到亚马逊网站或 App，继续与 Alexa for Shopping 对话，然后在亚马逊这边完成登录账号、购买。此外，该服务通过智能体之",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/397.htm"
-    },
-    {
-      "id": "43d03df8-2d23-8189-a037-ff99287bb74a",
-      "title": "Google said AI had broken a 25-year-old contract with the web. Then the post disappeared.",
-      "summary": "In a since-removed blog post, Google said that 'far fewer' people are clicking through its AI summaries to see the source.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-21",
-      "link": "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12"
-    },
-    {
-      "id": "43d03df8-2d23-81fb-bac5-e7fcf2ad65eb",
-      "title": "华硕 ROG 预热新款幻 (Zephyrus) 游戏本，CES 2027 发布",
-      "summary": "IT之家 12 月 21 日消息，华硕 (ASUS) 玩家国度 (ROG) 今日发布新品前瞻，为即将在 CES 2027 上发布的新一代幻 (Zephyrus) 游戏本预热。可以看到，新一代幻延续了此前的极简未来主义 A 面设计，继续搭载斜向 Slash 条纹 LED 光带。该笔电的左侧接口排布与 2026 款保持一致，提供 SD 读卡器、USB-A、USB-C。考虑到明年初没有新的移动端独立显卡，幻 (Zephyrus) 新一代的产品升级将主要体现在主芯片上，预计将换装第 4 代英特尔酷睿 Ultra 处理器 \"Nova Lake\"、AMD 锐龙 AI 500 系列处理器 \"Medusa P",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/395.htm"
-    },
-    {
-      "id": "43d03df8-2d23-8133-afdc-e23e0bf71179",
-      "title": "苹果请求驳回 OpenAI 反诉，称其观点站不住脚、只是在转移法院的注意力",
-      "summary": "IT之家 12 月 21 日消息，据外媒 Appleinsider 今天报道，苹果正请求法院驳回 OpenAI 提起的反诉，并指责萨姆 · 奥尔特曼通过缺乏证据支撑、理由单薄的指控，来转移法院注意力。据IT之家此前报道，OpenAI 于 11 月 27 日主动出击，起诉苹果存在窃取商业机密等行为。苹果已向美国加州北区联邦法院圣何塞分院提交动议，要求法院驳回 OpenAI 的全部反诉请求。苹果强调，OpenAI 反诉他们，只是为了转移法院对苹果起诉 OpenAI 的注意力。苹果称，OpenAI 回避了原始诉讼的实质问题，仅就苹果涉嫌试图干预 OpenAI 供应商和员工一事提出了含糊的抱怨。即使假",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/394.htm"
-    },
-    {
-      "id": "43d03df8-2d23-816b-957c-ce03c3fe656c",
-      "title": "5 of the best scents to wear this winter, according to professional perfumers",
-      "summary": "This winter, popular fragrance trends will include fruity gourmands, nutty notes, and lighter tobacco scents, according to professional perfumers.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-21",
-      "link": "https://www.businessinsider.com/best-fragrances-and-scents-to-wear-right-now-winter-2026-12"
-    },
-    {
-      "id": "43d03df8-2d23-810a-a468-fd0d33b41d2f",
-      "title": "Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping",
-      "summary": "Amazon is taking its first step towards working with outside AI agents, unveiling a partnership with buzzy agent startup Instinct to let Instinct users buy things on Amazon. Previously, Amazon blocked Instinct and other burgeoning consumer agent products, including from Meta and OpenAI, from ...",
-      "source": "The Information",
-      "publishTime": "2026-12-21",
-      "link": "https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping"
-    },
-    {
-      "id": "43d03df8-2d23-8141-8a71-c7a3c7a285c5",
-      "title": "Breaking down my $85,000 income as a poet in Brooklyn, New York",
-      "summary": "Zoe Branch is a performance poet and writer living in Brooklyn. She brings in about $85,000 a year as a performance poet.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-21",
-      "link": "https://www.businessinsider.com/finance-budgeting-poet-new-york-brooklyn-artist"
-    },
-    {
-      "id": "43d03df8-2d23-81d9-afc7-eb8867c8134d",
-      "title": "Amazon’s Success in Selling Video Subscriptions Offsets Ad Weakness",
-      "summary": "When it comes to drawing viewers, Amazon’s Prime Video streaming service lags big names in streaming, such as Netflix and YouTube. But Amazon has found a reliable way to make money in video streaming: as a central conduit for consumers to sign up for other services. In the first 11 months of 2026, A",
-      "source": "The Information",
-      "publishTime": "2026-12-21",
-      "link": "https://www.theinformation.com/articles/amazons-success-selling-video-subscriptions-offsets-ad-weakness"
-    },
-    {
-      "id": "43d03df8-2d23-81c6-8fbf-f54eb706b7f9",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platf",
+      "id": "43d03df8-2d23-8194-aa82-c17644158df7",
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99",
       "source": "The Verge",
-      "publishTime": "2026-12-21",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+      "publishTime": "2026-12-22",
+      "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale"
     },
     {
-      "id": "43d03df8-2d23-8126-b48d-ea179061b5b2",
-      "title": "OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向",
-      "summary": "IT之家 12 月 21 日消息，据 OpenAI 官网 12 月 21 日发布的公告，该公司推出名为 Voyager 的全新定向合作计划，面向全球经过筛选的少数企业与研究机构提供尚未广泛开放的前沿 AI 能力；计划下首个可用模型为 GPT-Ada。IT之家从官方介绍获悉，Voyager 按合作方希望解决的具体用例授予访问权限；部分合作方将直接使用模型，另有部分由 OpenAI 研究人员代为运行内部研发模型实验。合作积累的经验将用于评估后续是否向更广用户开放相关能力。据官方公布信息，GPT-Ada 能力方向覆盖芯片设计、内核优化、动画与游戏开发、机器人、物理工程、预测与软件工程；该模型通过 O",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/391.htm"
+      "id": "43d03df8-2d23-8114-a3f3-c05df3306246",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-22",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
     },
     {
-      "id": "43d03df8-2d23-8100-b461-de8b8c1c5b98",
-      "title": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元",
-      "summary": "IT之家 12 月 21 日消息，据 Axios 援引知情人士报道，OpenAI 和 Anthropic 已向潜在合作伙伴提议付费开放未公开发布的前沿 AI 模型访问权限，部分拟议合作的交易金额涉及九位数（即数亿美元），具体交易结构为定制化，会因合作伙伴与使用量而异。报道称，部分企业将这些提议视为具有胁迫性，也有客户担心这标志着广泛、开放式前沿模型发布的终结。IT之家注意到，OpenAI 正在推出名为 Voyager 的定向准入项目，允许一小批企业和研究合作伙伴访问尚未向公众或订阅者发布的新模型 GPT-Ada，以及目前仅在公司内部部署的早期开发中模型。OpenAI 表示，将针对芯片设计、AI",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/392.htm"
-    },
-    {
-      "id": "43d03df8-2d23-8165-9730-f6d12b470bb4",
-      "title": "广汽埃安 AION i60 登陆香港，意向价 25.99 万港元",
-      "summary": "IT之家 12 月 21 日消息，据港媒 Unwire 报道，广汽埃安 AION i60 纯电 SUV 近日登陆香港特别行政区市场，官方意向价 259,900 港元（IT之家注：现汇率约合 22.2 万元人民币），增程版将于 2027 年第一季度推出。据介绍，AION i60 EV 配备 77.6kWh 弹匣电池，NEDC 续航最高 602km，电机功率为 150kW，扭矩 210Nm。REEV 版采用 1.5L 自然吸气增程器，输出功率 74kW（101PS），搭配 180kW 功率、扭矩 280Nm 的电机，以及 30.09kWh 电池，WLTC 纯电续航 280km，综合续航 1240k",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/390.htm"
-    },
-    {
-      "id": "43d03df8-2d23-815b-a81e-e402cc784ba7",
-      "title": "日本最大信托银行三井住友信托银行：850 份包含银行卡密码的信息记录可能泄露",
-      "summary": "IT之家 12 月 21 日消息，日本三井住友信托银行当地时间今日发布公告：部分客户的银行卡密码可能已在近期发生的网络安全中泄露。此次事件的原因是该银行的 \"Life Guide\" 及相关系统遭遇非法访问。这一系统被用于向客户提供养老金资产余额及投资产品信息、办理定期储蓄计划等业务申请。三井住友信托银行于本月 18 日发现了被入侵的情况，并于次日确认攻击者查看了 \"Life Guide\" 管理的信息。根据公告，此次可能有多达 377 万条信息记录出现泄露：养老金系统：涉及约 360 万条参保人信息，包括姓名、出生日期、基础养老金编号等内容；其中有 17 万条包含养老金支付金额、汇款账户号码；定",
-      "source": "IT之家",
-      "publishTime": "2026-12-21",
-      "link": "https://www.ithome.com/1/045/389.htm"
+      "id": "43d03df8-2d23-81c4-873b-e094da655df7",
+      "title": "I'm an ER doctor and dad of 2. A young patient made me rethink the squishies in our house.",
+      "summary": "Dr. Michael Conrardy threw away his children's gel-filled squishies after treating a young girl who suffered facial burns from one.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-22",
+      "link": "https://www.businessinsider.com/er-doctor-squishies-toy-burns-kids-safety-2026-12"
     }
   ],
   "macroEvents": [
