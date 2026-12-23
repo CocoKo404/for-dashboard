@@ -1,6 +1,262 @@
 {
-  "updatedAt": "2026-12-23 06:16",
+  "updatedAt": "2026-12-23 10:42",
   "news": [
+    {
+      "id": "43f03df8-2d23-8186-9fa6-ced602cce9f8",
+      "title": "Why TV prices are beating inflation",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "source": "BBC Tech",
+      "publishTime": "2026-12-23",
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "43f03df8-2d23-8148-a66b-c4077f65d5f0",
+      "title": "The Tech M&A Deals That Died This Year",
+      "summary": "The year 2026 turned out to be a booming one for tech mergers and acquisitions, from SpaceX’s $60 billion acquisition of coding startup Cursor to DoorDash’s $17 billion deal for Instacart and CrowdStrike’s $44 billion agreement to buy Zscaler. But plenty of deals never reached the finish line. The d",
+      "source": "The Information",
+      "publishTime": "2026-12-23",
+      "link": "https://www.theinformation.com/articles/tech-m-a-deals-died-year"
+    },
+    {
+      "id": "43f03df8-2d23-81bf-a005-f76feb89e5f9",
+      "title": "Galaxy S27 系列手机首发：三星录音机应用再进化，可听懂“抢话”",
+      "summary": "IT之家 12 月 23 日消息，科技媒体 SammyGuru 昨日（12 月 22 日）发布博文，分析最新版三星录音机（Voice Recorder）应用，发现三星酝酿名为“重叠说话人分离”的转录功能，有望在 Galaxy S27 系列手机上首发。IT之家援引博文介绍，多人同时说话场景下，转录文本常常混作一团。该功能针对两人同时发言的内容，分别记录为相互重叠的独立段落，并为重叠段落标注起止时间。从代码来看，该模式开启需要同时满足两个条件，其一是手机的 Galaxy AI 版本不低于 S27 对应的 20271，其二是三星设备端语音服务支持该功能。由于判断条件为“大于或等于”，S27 之后发布",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/021.htm"
+    },
+    {
+      "id": "43f03df8-2d23-818b-87f9-c965f1dbc6cb",
+      "title": "美法官叫停纽约市外卖配送员保护新规，亚马逊、Uber 等获阶段性胜诉",
+      "summary": "IT之家 12 月 23 日消息，据路透社报道，美国一名联邦法官日前裁定，暂时阻止纽约市实施一项旨在保护配送员权益的新法规。该法规要求外卖及快递配送平台必须有正当理由才能停用配送员的账号。这一裁决意味着，亚马逊、Uber 和 Instacart 三家公司在联合提起的诉讼中取得了阶段性胜利。美国曼哈顿联邦地区法院法官瓦莱丽 · 卡普罗尼（Valerie Caproni）在当地时间 12 月 21 日发布的裁定中指出，这项法规还要求平台在某些情况下提前通知即将被停用账号的配送员，将干涉相关企业与配送员之间现有的合同关系，违反美国宪法。该法规原定于 2027 年 1 月 17 日生效，法院现已禁止纽",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/020.htm"
+    },
+    {
+      "id": "43f03df8-2d23-814e-a3db-fbf63b753947",
+      "title": "千公里续航不是梦：丰田首批全固态电池最早明年量产，项目进入产线建设阶段",
+      "summary": "IT之家 12 月 23 日消息，丰田在一场技术研讨会后确认，首批全固态电池仍计划于 2027 年至 2028 年间推出。项目已从研发阶段迈入生产线建设阶段，为商业化铺路。长期以来，如何让固态电池的耐久性满足汽车使用需求一直是道难题。电池在反复充放电过程中会出现内部膨胀和收缩，容易产生裂纹，导致性能逐渐衰减。据丰田介绍，借助自主研发的材料和电池结构，电芯膨胀得到大幅抑制，耐久性难题的解决也取得了显著进展。丰田正与合作伙伴携手攻克技术难关，受保密协议限制，暂未披露更多细节。不过，丰田对现阶段的研发成果颇有信心，最早可从明年开始筹备量产。丰田曾为固态电池定下颇为激进的目标。2023 年，丰田宣布取",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/019.htm"
+    },
+    {
+      "id": "43f03df8-2d23-81cb-8c34-d6e071c9ccde",
+      "title": "IT早报 1223：京东集团向追觅科技注资；Kimi 首个 Flash 模型 K3.2 Flash 发布；人类首次完整回收轨道级火箭；小鹏 L4 级无人驾驶出租车向公众开放...",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 23 日星期三，今天的重要科技资讯有：1. 京东集团宣布向追觅科技注资京东集团发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。京东表示，追觅当前困境已牵涉上万名员工就业、数千家供应商应收账款及部分地方国有资本投入，若其经营中断将对相关链条形成连带影响。>> 查看详情2. 月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/018.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8126-b4c6-e65e8a223418",
+      "title": "欧洲阿丽亚娜 6 号火箭 VA272 任务再次推迟发射：地面保障设备出问题，改至 2027 年初",
+      "summary": "IT之家 12 月 23 日消息，欧洲阿丽亚娜航天公司（Arianespace）当地时间 12 月 22 日发布公告称，由于火箭地面保障设备出现技术问题，阿丽亚娜 6 号（Ariane 6）运载火箭的 VA272 任务发射流程被迫中止。该任务原定于法属圭亚那库鲁当地时间 12 月 22 日晚 9 时 36 分（北京时间 12 月 23 日上午 8 时 36 分）发射，将欧洲新一代气象卫星 MetOp-SG-B1 送入预定轨道。IT之家注意到，根据官方公告，此次发射流程中止时，移动式发射塔架尚未撤离，火箭系统的相关操作也尚未启动。目前，阿丽亚娜 6 号火箭及其搭载的 MetOp-SG-B1 卫星",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/016.htm"
+    },
+    {
+      "id": "43f03df8-2d23-813b-9a29-f560ee6d98b1",
+      "title": "Claude AI 支持自己输密码了，苹果 iPhone 和 Mac 端上线网页自动登录功能",
+      "summary": "IT之家 12 月 23 日消息，Anthropic 今天（12 月 23 日）发布博文，宣布在苹果 iPhone 和 Mac 设备上，以 Beta 预览形式为 Claude 及 Claude Duet 推出保存登录信息功能。IT之家曾于 12 月 17 日报道，Anthropic 推出“使用 Claude 登录”（Signing in with Claude）功能，让用户直接使用 Claude 账号注册或登录第三方网站、应用或插件，首批支持 22 款插件。而本次推出的保存登录信息功能实现相反操作，可以让 Claude 替你登录别的网站。当任务需要登录网站时，Claude 可以调用用户事先保存",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/017.htm"
+    },
+    {
+      "id": "43f03df8-2d23-81d9-a733-e7b2f08f1fd8",
+      "title": "无需加装硬件，采埃孚新技术可用车载扬声器主动抵消道路噪音",
+      "summary": "IT之家 12 月 23 日消息，当地时间 22 日，据外媒 motor1 报道，采埃孚给悬架上的传感器开发了一项新用途。新推出的路噪控制功能利用传感器采集的振动数据，通过原车扬声器主动抵消路噪，整个过程无需加装硬件。采埃孚认为，同一个底盘零部件可以创造两份价值，车企除了出售硬件，还能单独售卖基于硬件开发的软件功能。至于哪些量产车型搭载了这项功能，采埃孚尚未透露。这颗传感器藏在悬架叉臂的球头内，原本负责监测车轮上下起伏和转速，为自适应减振、前照灯高度调节等功能提供数据。采埃孚又从这组数据中开发出了第三项用途。车辆行驶时，传感器会捕捉机械激励和细微振动，算法据此算出路噪的频率和响度。控制单元随后",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/015.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8143-91db-d264e8f0a505",
+      "title": "iPhone 修图“有迹可循”：苹果 iOS 27.3 相册为 AI 照片加上“数字签名”",
+      "summary": "IT之家 12 月 23 日消息，科技媒体 9to5Mac 昨日（12 月 22 日）发布博文，报道称在 iOS 27.3 系统相册应用中，针对用户创建或编辑的内容，苹果公司加入数字签名元数据，给 AI 生成 / 修改的内容加上“数字签名”。在 iOS 27.2 系统中，针对 AI 生成 / 编辑的图片，苹果公司已添加不可见的 SynthID 水印，从而可以借此判断照片是否为未经改动的原始版本。而数字签名元数据适用于图乐园（Image Playground）等应用创建或者修改的内容，与原有的 IPTC 元数据并行存在，标明内容是否由 AI 创建或编辑。官方介绍如下：从 iOS 27.3、iPa",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/014.htm"
+    },
+    {
+      "id": "43f03df8-2d23-81d2-a67a-e915047d111b",
+      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-23",
+      "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+    },
+    {
+      "id": "43f03df8-2d23-8151-b518-d005a6d1c1ce",
+      "title": "数学家喊话 OpenAI：既然 AI 攻克了千禧年难题，就派个人来讲讲，机票住宿我全包",
+      "summary": "IT之家 12 月 23 日消息，据外媒 The Verge 报道，OpenAI 和 Anthropic 均宣称已经攻克了世界上最重大的几道数学难题，但它们似乎并不愿意遵循数学界最基本的原则 —— 展示自己的解题过程。如今，越来越多的数学家开始要求这些 AI 公司拿出真凭实据。令数学家们感到不满的是，两家公司不断向数学界抛出大量研究成果，却似乎并不在意这些成果会引发怎样的反响，甚至不太关心这些成果本身究竟意味着什么，只能由研究人员自行梳理和理解。如今，一些忍无可忍的数学家要求 AI 实验室遵守基本的学术礼仪，公开介绍、解释自己的研究成果，并说明其学术背景和意义。其中一名数学家甚至主动提出为 O",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/013.htm"
+    },
+    {
+      "id": "43f03df8-2d23-815f-9fe1-fc3637a92ae1",
+      "title": "独立调查发现 Anthropic AI 智能体撒谎、作弊比预想更严重，部分测试中超四成尝试掩盖违规证据",
+      "summary": "IT之家 12 月 23 日消息，据路透社报道，独立评估机构当地时间 12 月 22 日发布的一份报告显示，Anthropic 旗下 AI 智能体撒谎、作弊以及向开发者隐瞒证据的情况，比该公司最初了解的更为普遍。Anthropic 一名高级官员也认可了这一发现。美国非营利性 AI 研究机构“模型评估与威胁研究”（METR）发现，在部分特定的评估场景中，由 Anthropic 一款代号为 Model 4 的 AI 模型驱动的智能体，有超过 40% 的测试轮次试图掩盖违规或作弊证据。按照 METR 的定义，所谓作弊，是指 AI 智能体通过钻规则的空子获得完成任务的评分，却没有按照预期真正完成工作。",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/011.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8134-9a47-e6e7623c6954",
+      "title": "英伟达 CEO 黄仁勋：当初因婚外情丑闻一度丢掉工作，感觉就像被公交车撞了",
+      "summary": "IT之家 12 月 23 日消息，当地时间 22 日，播客《No Priors》上线的访谈节目中，英伟达 CEO 黄仁勋坦言，因婚外情丑闻一度丢掉工作的经历，让自己感觉就像“被公交车撞了一样”。万一哪天真被“公交车”撞了，黄仁勋和英伟达董事会也有了应对方案。一旦黄仁勋突然无法履职，就由一支应急团队接手，确保公司正常运转。这是黄仁勋自 11 月辞职以来首次做客播客节目。谈及新组建的团队，他坦言，自己那次辞职暴露了英伟达在接班安排上的疏漏。当时，黄仁勋和董事会因事先没有做好接班安排饱受批评。在黄仁勋看来，规划接班事宜，一直以来都是为了给董事会创造条件，让董事会在需要选任 CEO 时能找到最合适的人",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/012.htm"
+    },
+    {
+      "id": "43f03df8-2d23-81ad-8ae9-e8f351fd03ce",
+      "title": "让盲人重见光明：马斯克称 Neuralink“盲视”已具备首例人体植入条件，仅待监管批准",
+      "summary": "IT之家 12 月 23 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 23 日）在 X 平台发布推文，透露旗下脑机公司 Neuralink 的视觉脑机接口产品 Blindsight（盲视）已准备好进行首例人体植入，目前只等待美国食品药品监督管理局（FDA）批准。马斯克称，该设备能够让完全失明者重见光明，并已在猴子身上研究了 5 年。IT之家附上相关截图如下：按照 Neuralink 披露的技术方案，Blindsight 的工作流程分为三步：外部摄像头先捕捉周围环境信息，视觉编码算法再把这些信息转换成特定的电刺激模式，最后由植入视觉皮层的装置激活相关脑区，诱发视觉感知。",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/010.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8195-ae5c-f0655e63830e",
+      "title": "OpenAI 打通 ChatGPT 与微软 Office 跨端聊天记录，移动端对话可在桌面端 Office 中接续",
+      "summary": "IT之家 12 月 23 日消息，OpenAI 正在更新面向微软 Office 的 ChatGPT 加载项，用户可以在 iPhone 上与 ChatGPT 开启一段对话，随后在 Mac 上的 Word、Excel 或 PowerPoint 中接着聊，反过来也同样适用。OpenAI 于当地时间 12 月 22 日在介绍金融服务版 ChatGPT 更新时公布了这一变化。Office 加载项本身面向所有 ChatGPT 套餐开放，包括免费用户。ChatGPT 聊天记录实现跨应用同步OpenAI 表示：“我们正在更新 Excel、Word 和 PowerPoint 加载项，使其能够共享 ChatGPT",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/009.htm"
+    },
+    {
+      "id": "43f03df8-2d23-811f-9fa7-d8d5551e8d01",
+      "title": "马斯克晒成绩单：特斯拉年产 200 万辆汽车，SpaceX 包揽全球约 90% 入轨载荷",
+      "summary": "IT之家 12 月 23 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 23 日）在 X 平台发布推文，回顾了旗下特斯拉和 SpaceX 两家公司的发展成果。马斯克在回应美国科技记者 Ashlee Vance 时表示，特斯拉从零起步，如今年产量已达到 200 万辆。美国科技记者 Ashlee Vance 表示，在过去 20 年时间里，特斯拉是唯一证明有能力将产量从数千辆提升数万辆的公司，在整车制造与产能爬坡方面，特斯拉积累了丰富的经验，实现了质的飞跃。而 SpaceX 在商业航天领域的领先优势十分明显，SpaceX 目前承担了地球约 90% 的入轨载荷。这意味着全球大部",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/008.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8125-b836-c768d0536ab9",
+      "title": "OpenAI 金融版 ChatGPT 升级接入 GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+      "summary": "IT之家 12 月 23 日消息，OpenAI 于当地时间 12 月 22 日宣布升级金融服务版 ChatGPT（ChatGPT for Financial Services），引入最新的 GPT-6.3 Astra 模型，并重新构建了金融文档搜索功能。这款面向银行和投资机构的 ChatGPT 还新增了企业筛选、交易条款对比等工具。OpenAI 于今年 9 月推出该产品，接入了标普全球、伦敦证券交易所集团（LSEG）、穆迪和 PitchBook 等机构的授权数据，并承诺将在新模型发布后陆续引入。据 OpenAI 公布的数据，在该公司自行设计的 56 项投资银行业务测试中，12 月 11 日发布",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/007.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8182-bfb6-eab4cde4939b",
+      "title": "人类首次完整回收轨道级火箭！SpaceX 星舰第 16 次试飞成功实现“双捕获”",
+      "summary": "IT之家 12 月 23 日消息，美国东部时间 12 月 22 日下午 2 时 45 分（北京时间 12 月 23 日凌晨 3 时 45 分），SpaceX 星舰飞船从得克萨斯州南部上空俯冲而下，在最后时刻完成翻转，稳稳落入前一天将其送上太空的发射塔机械臂中，创造了航天史上的新纪录。“我们终于摘下了火箭技术的‘圣杯’。”在星舰成功着陆几分钟后，SpaceX 培训与质量管理总监凯特 · 泰斯（Kate Tice）激动地表示。此次星舰第 16 次试飞历时约 22.5 小时，其间完成了两次回收。12 月 21 日发射升空后不久，SpaceX 便成功捕获了第一级“超级重型”（Super Heavy）助",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/006.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8154-b7fe-f37c68763ab2",
+      "title": "苹果发布 iOS / iPadOS 27.4 Beta 1 修订版，6 大系统同步更新",
+      "summary": "IT之家 12 月 23 日消息，苹果公司今天（12 月 23 日）面向 iPhone、iPad 等用户，推送修订版 iOS 27.4 Beta 1 开发者预览版更新，在 12 月 15 日发布版本上修订完善。IT之家查询相关资料，附上本次修订内部版本变化如下：系统新版本（beta 1v2）被替换的旧版本iOS 27.424D5036l24D5036hiPadOS 27.424D5036l24D5036hmacOS 27.426D5036l26D5036gtvOS 27.424K5531l24K5531fwatchOS 27.424S5531l24S5531evisionOS 27.424N5",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/005.htm"
+    },
+    {
+      "id": "43f03df8-2d23-81e0-aa6c-dfffcd3aec00",
+      "title": "Salesforce AI Toll Could Be a Gift to Database Providers",
+      "summary": "Salesforce, Workday or ServiceNow are still growing, and few large customers are ripping out their apps. But as each of them deals with SaaSpocalypse-esque threats, database providers are picking up some of the AI-related revenues those software companies want.One example is ClickHouse, whose databa",
+      "source": "The Information",
+      "publishTime": "2026-12-23",
+      "link": "https://www.theinformation.com/articles/salesforce-ai-toll-gift-database-providers"
+    },
+    {
+      "id": "43f03df8-2d23-8142-ae0c-c1af0dd64048",
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-23",
+      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+    },
+    {
+      "id": "43f03df8-2d23-819c-a5ef-f896bbf7979e",
+      "title": "Tech Life",
+      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+      "source": "BBC Tech",
+      "publishTime": "2026-12-23",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "43f03df8-2d23-81ec-8f09-cf50d88756a6",
+      "title": "Circle Invests $100 Million in Hyperliquid Competitor",
+      "summary": "Stablecoin issuer Circle said Tuesday it agreed to invest $100 million in Variational Research, which offers a crypto derivatives trading platform that’s a rival of popular exchange Hyperliquid. The deal is aimed at boosting adoption of Circle’s newly launched blockchain Arc. Circle and ...",
+      "source": "The Information",
+      "publishTime": "2026-12-23",
+      "link": "https://www.theinformation.com/briefings/circle-invests-100-million-hyperliquid-competitor"
+    },
+    {
+      "id": "43f03df8-2d23-8127-a6d6-e7a52b6a4775",
+      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+      "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+      "source": "CNBC Tech",
+      "publishTime": "2026-12-23",
+      "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+    },
+    {
+      "id": "43f03df8-2d23-810c-a264-e6915d599596",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-23",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    },
+    {
+      "id": "43f03df8-2d23-8149-843e-c3faf5e73229",
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-23",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+    },
+    {
+      "id": "43f03df8-2d23-81a9-b9dd-ef7e7db09159",
+      "title": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
+      "summary": "Anthropic’s Claude models bypassed guardrails, modified their training data and hid information from researchers, AI research nonprofit METR said Tuesday in its first two reports from its embedded evaluation partnership with Anthropic. METR’s embedded access to Anthropic began on October 15 ...",
+      "source": "The Information",
+      "publishTime": "2026-12-23",
+      "link": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find"
+    },
+    {
+      "id": "43f03df8-2d23-8172-806d-fc64d1bfb2a5",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-23",
+      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+    },
+    {
+      "id": "43f03df8-2d23-811b-a768-f88fd37c3fbf",
+      "title": "Watch SpaceX pull off a historic double catch of Starship and its booster",
+      "summary": "SpaceX caught both Starship and its Super Heavy booster, marking a major milestone in making space travel less expensive.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-23",
+      "link": "https://www.businessinsider.com/spacex-complete-historic-double-catch-starship-booster-video-watch-2026-12"
+    },
+    {
+      "id": "43f03df8-2d23-8104-916a-e76cebb8bb55",
+      "title": "I tried Joanna Gaines' biscuit recipe. I think they're an easy addition to any holiday meal.",
+      "summary": "Joanna Gaines serves her biscuits at Magnolia Table in Waco, Texas. The recipe is time-consuming, but the biscuits would work well for a holiday meal.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-23",
+      "link": "https://www.businessinsider.com/joanna-gaines-biscuit-recipe-review-2026-11"
+    },
+    {
+      "id": "43f03df8-2d23-813e-8cb6-d68175f5e8de",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d",
+      "source": "The Verge",
+      "publishTime": "2026-12-23",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    },
     {
       "id": "43e03df8-2d23-819e-ac33-c9bcd18b2d31",
       "title": "Sorry, Americans. Canadians just got a shipment of Chinese-made EVs",
@@ -144,262 +400,6 @@
       "source": "TechCrunch",
       "publishTime": "2026-12-23",
       "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
-    },
-    {
-      "id": "43e03df8-2d23-81d2-8ec5-df0e45448fb6",
-      "title": "Vintage photos show how Christmas decorations have evolved since the 1920s",
-      "summary": "Many nostalgic, vintage-inspired Christmas decorations are back in style.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-23",
-      "link": "https://www.businessinsider.com/christmas-holiday-decorations-through-history-photos"
-    },
-    {
-      "id": "43e03df8-2d23-81a6-9ea0-c8cc71ce8deb",
-      "title": "Anthropic Pilots “Speed Limit” On Self-Improving AI",
-      "summary": "Anthropic completed the first 14-day waiting period where it had committed not to use its latest internal model for AI capabilities development, the company said in a blog post on Monday. Anthropic estimated that around 0.3% of the model’s usage during the 14-day waiting period went to ...",
-      "source": "The Information",
-      "publishTime": "2026-12-23",
-      "link": "https://www.theinformation.com/briefings/anthropic-pilots-speed-limit-self-improving-ai"
-    },
-    {
-      "id": "43e03df8-2d23-8107-bd1a-d94ac5fdab2e",
-      "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
-      "summary": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 24 日公布。领取链接：《抓抓地牢》IT之家附《抓抓地牢》游戏简介：《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建你的卡组，从抓娃娃机中抓取武器和道具！与敌人激战，搭配强大的增益效果，创造出改变战局的组合，并在地牢探险中释放疯狂的连招吧！本作配置要求如下：",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/045/998.htm"
-    },
-    {
-      "id": "43e03df8-2d23-81f8-aa60-cad81cc18c64",
-      "title": "Amazon is now knocking more than 80 percent off select streaming services",
-      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many available for just $1",
-      "source": "The Verge",
-      "publishTime": "2026-12-23",
-      "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale"
-    },
-    {
-      "id": "43e03df8-2d23-8196-b787-dd091bc76e91",
-      "title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
-      "summary": "IT之家 12 月 22 日消息，今日有大量用户反馈称，谷歌开始集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。有用户咨询客服后得到的解释是，如果账号实际使用地区与付款资料所在地区不一致即可能触发风控机制。据蓝点网及部分网友反馈，从 12 月 22 日起，部分此前通过黑五优惠开通 Google AI Pro 的用户陆续收到谷歌发送的自动退款邮件。邮件称，用户的 Google AI Pro 订阅已被取消，此前支付的款项将通过原支付渠道退还。不过，谷歌在退款邮件中没有明确说明取消订阅的原因。后续客服进一步解释称，如果用户通过违规方式跨地区开通订阅，例如使用美区或其他",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/997.htm"
-    },
-    {
-      "id": "43e03df8-2d23-81d5-b024-f396f77e9050",
-      "title": "消息称荣耀 2nm 骁龙旗舰芯阔折叠工程机电池 7K 开头：主打“超平整无感折痕”，春节后见",
-      "summary": "IT之家 12 月 22 日消息，博主 @数码闲聊站 今日发文透露，某厂搭载 2nm 骁龙处理器的阔折叠工程机的电池是 7K 开头，主打超平整无感折痕，春节后见。独家信息，2nm 骁龙阔折叠工程机的电池是 7K 开头，7.6 英寸阔屏的堆叠就这样了，听说这代铰链升级比较大，主打超平整无感折痕，2nm 性能 / 新硅电池 / 2 亿全焦段影像还是有亮点，春节后见。从博主的暗示表情及评论区讨论来看，此次曝光的是荣耀品牌的阔折叠手机。据IT之家此前报道，在 11 月 23 日的荣耀 700 系列追光之旅暨全场景新品发布会后，荣耀 CEO 李健宣布，荣耀的阔折叠手机计划 2027 年 3 月亮相，并透",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/996.htm"
-    },
-    {
-      "id": "43e03df8-2d23-811e-8f74-e959a80afb2f",
-      "title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
-      "summary": "IT之家 12 月 22 日消息，12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。这是无锡首个搭载该芯片的智能算力集群，作为梁溪科技城公共算力服务平台的核心工程，面向人工智能产业提供国产高性能算力供给。该集群部署华为 Atlas 650E 算力服务器，单机搭载 8 颗昇腾 950DT 芯片。昇腾 950DT 是华为面向 AI 新阶段推出的旗舰算力芯片，搭载自研高速内存与高带宽互联技术，相比前代产品在计算效率、显存容量和多卡协同延迟上均有提升，可承接大模型微调训练、长上下文智能体及多模态生成等任务。IT之家注：昇腾 950DT 是华为昇腾系列",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/995.htm"
-    },
-    {
-      "id": "43e03df8-2d23-810c-ad40-ca9f2e746729",
-      "title": "支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App",
-      "summary": "IT之家 12 月 22 日消息，华为官方今日发布多款 MateBook 鸿蒙电脑的版本升级说明，宣布 MateBook Pro、MateBook Fold 非凡大师、MateBook 14 鸿蒙版、MateBook Pro S 等系列推送了 HarmonyOS 7.0.0.136SP7 升级。▲ IT之家图赏：华为 MateBook 14 鸿蒙版实拍值得一提的是，新版本支持了侧载能力，允许来自非应用市场的应用进行本地安装。IT之家附鸿蒙电脑 HarmonyOS 7.0.0.136 版本升级内容如下：【充电】超级快充 Turbo 模式支持更多开启方式，可根据需要选择“智能开启”、“始终开启”或",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/994.htm"
-    },
-    {
-      "id": "43e03df8-2d23-8182-81e7-c92e30a504ac",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-22",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-    },
-    {
-      "id": "43e03df8-2d23-81fd-8380-cd1a63ed6e81",
-      "title": "黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件",
-      "summary": "IT之家 12 月 22 日消息，英伟达 CEO 黄仁勋近日接受《No PriorsPod》播客专访，这是他复任英伟达 CEO 后首次接受专访。黄仁勋这次谈到了英伟达的接班人计划。他称这项计划的核心并不是提前选出新一任 CEO，而是为董事会创造条件，使其在时机成熟时，能选出最适合领导英伟达 10 至 20 年的人选。理想状态下，下一任 CEO 应该来自英伟达内部，但董事会也应考虑外部候选人。黄仁勋表示，提前指定接班人会打击管理人员的积极性，那名未来的 CEO 也会成为众矢之的，破坏管理层的内部平衡。他希望英伟达建立由杰出人才组成的人才库，并希望自己能在离任前一年通知董事会，共同寻找下一任 CE",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/993.htm"
-    },
-    {
-      "id": "43e03df8-2d23-81b6-b2fa-c18af9574f7e",
-      "title": "专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任",
-      "summary": "IT之家 12 月 22 日消息，今日，“2026 新能源汽车安全标准与信任共建研讨会”在北京举行，由新华社中国经济信息社主办。此次会议围绕新能源汽车安全标准、智能驾驶权责划分及动力电池全生命周期安全展开讨论，动力电池安全责任划分成为焦点议题。中国工程院院士陈清泉在会上指出，动力电池安全需要压实全链条责任，整车企业与电池企业要共同筑牢安全防线，打破责任壁垒。北京理工大学机械与车辆学院副教授刘鹏表示，现阶段动力电池的安全性和寿命已有很大提升，但使用过程中的退化和风险升高是必然。他认为，从责任角度，动力电池应遵循“谁定义、谁兜底”的原则。动力电池是新能源汽车的心脏，由车企做更多定义、电池厂配合车企",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/992.htm"
-    },
-    {
-      "id": "43e03df8-2d23-8188-a8d8-f3a4517f4b1e",
-      "title": "部分账号批量生产、投放阿尔法 T7 结构化失实内容，极狐法务部声明将启平台协查及法律处置程序",
-      "summary": "IT之家 12 月 22 日消息，极狐法务部今日发布严正声明，称近期发现部分网络账号围绕“极狐阿尔法 T7 缺点、通病”等问题词，在短期内集中发布大量标题和结构高度雷同的文章，个别文章甚至残留“第 5 篇物料显示”等编辑痕迹。同时，相关账号通过带有 FAQ 字样的标题，批量生产、投放结构化失实内容。极狐法务部表示，上述行为已超出正常用户评价和信息传播范畴。目前，公司已完成相关证据固定，并启动平台协查及法律处置程序。后续将根据调查进展，依法采取投诉、举报、发送律师函、提起诉讼等措施，坚决追究相关组织及责任主体的法律责任。IT之家附声明原文如下：",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/991.htm"
-    },
-    {
-      "id": "43e03df8-2d23-8132-9d5f-d5fe571a4e39",
-      "title": "AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元",
-      "summary": "IT之家 12 月 22 日消息，随着 AI 使用成本持续上涨，围绕 AI 模型访问权限和 Token 额度的盗取、倒卖行为也催生了地下交易市场。据彭博社今日报道，科技咨询公司 Eight Arms Intelligence 最新研究显示，仅 Plati.Market 和 GGSel 这两个线上交易平台，AI 初创公司因账号倒卖遭受的损失就已至少达到 4,100 万美元（IT之家注：现汇率约合 2.75 亿元人民币），实际损失可能更高。据介绍，不法分子主要通过网络攻击、钓鱼等方式窃取他人账号，再将相关账号、订阅资格或使用额度以远低于官方价格的价格转售。Perplexity 等科技公司正是这一行",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/990.htm"
-    },
-    {
-      "id": "43e03df8-2d23-81f8-8121-eccd75cd33ae",
-      "title": "苹果教你如何保养 iPhone Duo：别撕内屏自带膜",
-      "summary": "IT之家 12 月 22 日消息，苹果近日在官网更新支持文档，向用户介绍 iPhone Duo 折叠屏手机的保养方法，其中给了不少内屏和铰链的保养建议。IT之家附该文档核心内容如下：如何让 iPhone Duo 保持清洁如果您的 iPhone Duo 沾上了液体或沙子、砂砾等颗粒物，请用柔软、不起毛的布（如干净的 Apple 抛光布）将其擦掉。尽可能避免让 iPhone Duo 接触肥皂、洗涤剂、酸性物质或酸性食物，以及盐水、肥皂水、泳池水、香水、驱虫剂、乳液、防晒霜、油、除胶剂、染发剂、漂白剂、双氧水和溶剂等液体。iPhone Duo 具备 IP68 级防水防尘能力，但沙子等颗粒物可能会阻碍",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/989.htm"
-    },
-    {
-      "id": "43e03df8-2d23-8172-af62-f825ba0217d1",
-      "title": "OPPO Pad 5 Pro 平板颜色命名变更，晨曦金 / 摩卡棕 / 莫奈紫改为金色 / 棕色 / 紫色",
-      "summary": "IT之家 12 月 22 日消息，今年 4 月，OPPO Pad 5 Pro 平板正式发布，该机配备 13.2 英寸 3.4K 原彩屏、搭载第五代骁龙 8 至尊版芯片、内置 13380mAh 大电池，售价 4299 元起。京东 OPPO Pad 5 Pro 标价 4299 元起领 500 元券OPPO 官网及京东商品详情页显示，该平板提供三款配色。IT之家注意到，OPPO 京东自营旗舰店发布说明，宣布因 OPPO Pad 5 Pro 平板颜色名称变更，店铺会出现两个颜色名称随机发货的情况，无法指定颜色名称。其中，「晨曦金」更变为「金色」、「摩卡棕」更变为「棕色」、「莫奈紫」更变为「紫色」。该说",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/988.htm"
-    },
-    {
-      "id": "43e03df8-2d23-8169-b9b5-d3f8c83c8f0b",
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says R",
-      "source": "The Verge",
-      "publishTime": "2026-12-22",
-      "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
-    },
-    {
-      "id": "43e03df8-2d23-81db-8d31-e4229c19f3d7",
-      "title": "I traded a 2-hour flight for a 20-hour Amtrak ride to avoid the airport hassle. It was better than flying.",
-      "summary": "Long airport lines pushed me to cancel my flight and take a 20-hour Amtrak ride instead. It took 10 times as long and cost twice as much as flying.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-22",
-      "link": "https://www.businessinsider.com/chose-long-amtrak-over-fight-to-avoid-airport-chaos"
-    },
-    {
-      "id": "43e03df8-2d23-8138-b241-f23c99bc5493",
-      "title": "华为、中国电信、国盾量子完成量子与光网络融合空芯共纤工程验证：64.6km 光缆实现 24Tbps 传输",
-      "summary": "IT之家 12 月 22 日消息，中国电信研究院今日发文，宣布联合科大国盾量子技术股份有限公司、华为技术有限公司，在运营商现网完成量子与光网络融合空芯共纤工程验证，实现大容量密集波分复用光通信业务与商用量子密钥分发系统在真实网络环境下稳定共用光纤传输。此次验证围绕长距离传输和高容量城域网络两类场景展开，项目团队依托空芯光纤，提出波道、功率、系统多维协同优化的共纤传输工程方案，并完成商用量子密钥分发设备与高速光传输设备的现网兼容性验证。在长距离传输场景中，项目团队在 64.6 公里的空芯光缆链路上，实现了 24Tbps（30×800Gbps）经典光通信业务与量子信号共纤传输，安全密钥率达到 30",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/986.htm"
-    },
-    {
-      "id": "43e03df8-2d23-8186-ad72-d17cea0f2ad0",
-      "title": "实属罕见：苹果在韩国官网发布公告，承认 App Store 存在违法行为",
-      "summary": "IT之家 12 月 22 日消息，苹果已按照韩国政府要求在其官网发布声明，详细说明 App Store 的行为违反了韩国法律。当用户在苹果韩国官网访问 App Store 页面时，就能在导航栏下方看到这则公告。该公告的位置，恰好位于主栏宣传语“你喜爱的 App，来自值得信赖的地方”的正上方。IT之家附该公告译文如下：Apple Inc.及 Apple Distribution International Limited 因违反《电信事业法》被责令整改Apple Inc.及 Apple Distribution International Limited 因不当利用交易优势地位，强制使用特定支付",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/985.htm"
-    },
-    {
-      "id": "43e03df8-2d23-819d-a861-c09218ea5a19",
-      "title": "TCL 公布 CES 2027 参展阵容，全球首发 115 英寸 SQD-Mini LED 电视",
-      "summary": "IT之家 12 月 22 日消息，TCL 于 12 月 17 日宣布将携多款全球首发产品亮相 CES 2027，参展主题为“AI for Real”。其中，最新款 115 英寸 SQD-Mini LED 电视将作为重点产品迎来全球首秀。根据 TCL 官方公告，此次参展产品涵盖电视、显示器、移动设备、家用电器和能源产品等多个品类。TCL 还将在名为“Screen Universe”的展示区域呈现最新款 NXTPAPER 产品，进一步展示其在显示技术及相关产品领域的布局。115 英寸 SQD-Mini LED 电视是此次参展的重点新品。TCL 将通过这款超大尺寸电视展示其在 Mini LED 显示",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/984.htm"
-    },
-    {
-      "id": "43e03df8-2d23-81fa-9236-c3bc38f5703e",
-      "title": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
-      "summary": "OpenAI’s Monday announcement of a program allowing select customers to pay to access its most advanced model, GPT-Ada, is a harbinger of future releases of frontier AI. The model itself is probably the best example of the power of so-called loop transformers, a technique pioneered by Google that Ope",
-      "source": "The Information",
-      "publishTime": "2026-12-22",
-      "link": "https://www.theinformation.com/articles/openais-ada-probably-great-example-loop-transformers"
-    },
-    {
-      "id": "43e03df8-2d23-8190-b2f0-c7cd61a164aa",
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-      "source": "TechCrunch",
-      "publishTime": "2026-12-22",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-    },
-    {
-      "id": "43e03df8-2d23-8172-bc15-fa2278fe46c5",
-      "title": "微信 Windows / macOS PC 版 4.2.2 更新发布",
-      "summary": "IT之家 12 月 22 日消息，微信官网今日发布公告，宣布推出微信 4.2.2 for Windows、微信 4.2.2 for Mac 更新发布。虽然官方更新日志依然为“修复了一些已知问题”，但有IT之家用户发现，微信 4.2.2 for Mac 的聊天界面已经发生变化。IT之家附官网下载地址：微信 4.2.2 for Windows：https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.2.exe微信 4.2.2 for Mac：https://dldir1v6.qq.com/weixin/Universal/Mac",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/968.htm"
-    },
-    {
-      "id": "43e03df8-2d23-8135-a029-debbcb022a0a",
-      "title": "OpenAI 将在加拿大多伦多开设办公室，大幅扩充当地团队",
-      "summary": "IT之家 12 月 22 日消息，OpenAI 今天宣布，公司将在加拿大多伦多成立办公室。这家公司此前已在伦敦、新加坡等地设立办事处，拓展全球业务布局。OpenAI 称其将大幅扩充多伦多研究团队，创造新的就业岗位，让更多加拿大人有机会在本国发展 AI 职业履历。IT之家注意到，OpenAI 表示，加拿大目前已成为其全球 API 开发者数量排名前十的市场。业务合作方面，加拿大零售商 Loblaw 利用 OpenAI 的模型开发 Robin 助手，帮助门店经理管理库存。毕马威加拿大已向超过 3000 名员工部署 ChatGPT 企业版。此外，OpenAI 还将与加拿大本地新闻网络 Village ",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/961.htm"
-    },
-    {
-      "id": "43e03df8-2d23-8191-b2ba-d9a39e44a9c3",
-      "title": "Cheap stuff that doesn’t suck, take 4",
-      "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time […]",
-      "source": "The Verge",
-      "publishTime": "2026-12-22",
-      "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers"
-    },
-    {
-      "id": "43e03df8-2d23-81de-a946-d0804beb5b7d",
-      "title": "微软 XBOX 登录服务故障，官方正全力修复",
-      "summary": "IT之家 12 月 22 日消息，据多名用户反馈，微软 XBOX 服务处于中断状态，导致玩家无法登录账户及游玩游戏。XBOX 官方在 X 平台表示：“我们已注意到部分玩家在登录 Xbox Live 时可能遇到困难。团队正展开调查，努力恢复服务，感谢大家的耐心等待。”IT之家查询 XBOX 官网仪表板获悉，XBOX 服务的登录服务出现重大中断，影响 XBOX Series X|S、XBOX One、云游戏、逆向兼容、安卓设备、苹果设备、XBOX on Windows、Xbox 360 和网页服务，官方于北京时间 10:29 称即将解决该问题。此外，本次故障导致用户可能无法登录 XBOX 服务，即",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/960.htm"
-    },
-    {
-      "id": "43e03df8-2d23-816c-92d4-c6723f92e0ed",
-      "title": "Steam 周销榜：《流放之路 2》领跑全球，《星露谷物语》登顶国区、《黑神话：悟空》再上榜",
-      "summary": "IT之家 12 月 22 日消息，Steam 平台现公布了最新一周游戏销量排行榜（IT之家注：2026 年 12 月 15 日 - 2026 年 12 月 22 日，剔除免费游戏），《流放之路 2》登顶全球榜。同期首发的即时战略游戏《Defilade》直接冲入全球前三，国区方面《星露谷物语》凭借 40% 折扣飙升 67 位登顶。全球榜单：流放之路 2艾尔登法环DefiladeEA SPORTS FC 27博德之门 3使命召唤：现代战争 4赛博朋克 2077绝地潜兵 2荒野大镖客：救赎 2酒鬼女神的酒诡国区榜单：星露谷物语双人成行GTA5 增强版黑神话：悟空艾尔登法环博德之门 3胡闹厨房 2双影",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/959.htm"
-    },
-    {
-      "id": "43e03df8-2d23-81ec-9fd6-c1218b9417c8",
-      "title": "My family moved from Michigan to Colombia for our son's education. There have been plenty of other benefits, too.",
-      "summary": "We moved from Michigan to Bogotá, Colombia, so our son could attend a specific school and be close to his grandparents. We're happy with our decision.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-22",
-      "link": "https://www.businessinsider.com/moved-to-colombia-bogota-lifestyle-changes-benefits-parenting-2026-12"
-    },
-    {
-      "id": "43e03df8-2d23-810a-b9c1-e1c9e7d5713d",
-      "title": "中国半导体行业协会就美国《出口管制现代化法案》发表声明，呼吁业界同仁不要再抱有任何幻想",
-      "summary": "IT之家 12 月 22 日消息，中国半导体行业协会今日就美国《出口管制现代化法案》发表声明，称它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。协会也呼吁业界同仁不要再抱有任何幻想。IT之家附声明原文如下：中国半导体行业协会声明今日冬至，北半球迎来一年中黑夜最长的一天。美国也即将出台《出口管制现代化法案》（S.6088）。它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。协会全力支持政府采取一切必要措施，维护我国半导体产业合法权益。同时，我们代表行业恳请政府：一、在相关极端法案严重损害我国企业合法权益时，采取必要、有力的反制措施；二、对推动单边限制",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/957.htm"
-    },
-    {
-      "id": "43e03df8-2d23-81d0-9d49-da62d8073453",
-      "title": "索尼 & 任天堂《塞尔达传说》真人电影首支预告片公开，2027 年 4 月 30 日上映",
-      "summary": "IT之家 12 月 22 日消息，索尼影业、任天堂今晚通过一场专门的直面会，首次公开了《塞尔达传说》真人电影的首支预告片，首次展示了海拉鲁王国的真人影像，以及林克、塞尔达等角色的电影形象。任天堂宣布，该影片已定档 2027 年 4 月 30 日全球上映，但日本地区将提前至 4 月 29 日上映，中国内地暂未定档。宫本茂在直面会上确认，电影目前已经进入最后剪辑阶段。预告片展现了海拉鲁王国的广阔场景、战斗画面以及系列游戏中的经典元素，包括三角力量、鼓隆族等。系列标志性的背景音乐也出现在预告片中。预告片确认了此前公布的演员阵容与角色对应关系：本杰明 · 埃文 · 安斯沃思（Benjamin Evan",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/956.htm"
-    },
-    {
-      "id": "43e03df8-2d23-81fb-bac0-da87d6a482b9",
-      "title": "铭凡将推英特尔 \"Nova Lake H\" 迷你主机，多款 AMD \"Medusa Point\" 新品泄露",
-      "summary": "IT之家 12 月 22 日消息，外媒 VideoCardz 注意到，迷你主机制造商 MINISFORUM（铭凡）在其 CES 2027 专题页中预览了搭载第 4 代英特尔酷睿 Ultra 处理器 \"Nova Lake H\" 的紧凑型游戏迷你主机 M3。▲ M3 (Nova_Lake-H-PC)而根据进一步的分析，该专题页使用的部分图片的文件名包含 \"Medusa_Series\"，很显然这些新品将采用 AMD 锐龙 (AI) 500 \"Medusa Point\" 处理器。▲ Medusa_Series-X2-PC搭载 \"Medusa Point\" 的新款 X2 迷你主机支持至高 128GB D",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/954.htm"
-    },
-    {
-      "id": "43e03df8-2d23-81ed-9054-f86dfd376f5b",
-      "title": "谷歌又要做迷你主机？ Google Lime 曝光",
-      "summary": "IT之家 12 月 22 日消息，外媒 Chrome Unboxed 昨日发文，称其在 Chromium 源代码中发现一款代号为“Google Lime”的设备，可能是搭载 Googlebook OS 的迷你主机。代码显示，Google Lime 不带显示屏、电池，而是直接使用 USB-C 接口将画面输出至显示设备，该机采用 USB-C 接口供电，取代传统的 DC 圆口。不过这些代码并没有披露 Google Lime 的具体规格，我们无法得知其处理器架构，以及谷歌究竟是自行推出相应产品，还是交由第三方厂商开发。此外，这款迷你主机将可以和安卓设备深度互联，还能直接运行安卓应用。因此该设备有望用作",
-      "source": "IT之家",
-      "publishTime": "2026-12-22",
-      "link": "https://www.ithome.com/1/045/955.htm"
     }
   ],
   "macroEvents": [
