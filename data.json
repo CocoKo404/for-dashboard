@@ -1,405 +1,405 @@
 {
-  "updatedAt": "2026-12-23 18:38",
+  "updatedAt": "2026-12-24 02:02",
   "news": [
     {
-      "id": "43f03df8-2d23-8101-9a6f-d3fd377264f2",
-      "title": "Clint Eastwood, who died at 96, made movies well into his 90s. Here’s what kept him going.",
-      "summary": "The last film Clint Eastwood directed came out in 2024, when he was 94.",
+      "id": "43f03df8-2d23-8183-9a03-cae74ce0ef21",
+      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-23",
+      "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+    },
+    {
+      "id": "43f03df8-2d23-8108-9105-e9e2355f3085",
+      "title": "20 Great Books to Read Over the Holidays 2026",
+      "summary": "A pair of deaths has long loomed large in the mind of screenwriter Matthew Aldrich. One is that of his estranged father. (“It brought up a lot of emotions,” he said.) The other demise? The 1970 passing of Fred Kurzweil, father of futurist Ray Kurzweil. Aldrich has no direct connection to either Kurz",
+      "source": "The Information",
+      "publishTime": "2026-12-23",
+      "link": "https://www.theinformation.com/articles/20-great-books-read-holidays-2026"
+    },
+    {
+      "id": "43f03df8-2d23-81a8-a505-f74ddc534683",
+      "title": "Nothing 首款 C 系列手机 Phone (4c) 曝光：采用聚碳酸酯机身与 LCD 屏",
+      "summary": "IT之家 12 月 23 日消息，Android Headlines 于当地时间 12 月 23 日曝光了 Nothing 旗下首款 C 系列机型 Nothing Phone (4c)。这是一款面向印度市场的入门级手机，预计于新年期间发布（预计在圣诞节后开启预热，正式发布则定于 12 月下旬至 1 月上旬之间）。IT之家获悉，C 系列定位比今年推出的 B 系列更加亲民（价格更低），Nothing Phone (4c) 将成为 Nothing 旗下首款既没有透明后盖，也不具备背部灯光设计的手机。Nothing Phone (4c) 采用聚碳酸酯边框和后盖，配备平面 LCD 屏幕。消息人士透露，该",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/585.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8152-898a-c57720a681d1",
+      "title": "华为工程师助力 Linux 7.5 优化，进一步降低 AMD EPYC 服务器延迟",
+      "summary": "IT之家 12 月 23 日消息，得益于华为工程师 Luo Gengkun 最新提交的代码，AMD EPYC 服务器处理器有望从 Linux 7.5 内核调度器更新中获得更多额外性能提升。最新合并到 Linux 7.5 的开发分支，其中有一项针对缓存感知调度（Cache Aware Scheduling，CAS）的优化，在 Valkey 服务器测试中进一步降低了 p99 延迟，并在 Hackbench 调度器基准测试中取得最高 19.8% 的性能提升。缓存感知调度技术从 Linux 7.2 开始引入，其主要目标是将同一进程的线程尽可能安排到共享末级缓存（LLC）的 CPU 核心上运行，从而减少",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/584.htm"
+    },
+    {
+      "id": "43f03df8-2d23-81e5-b023-f0d63f75b754",
+      "title": "摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相",
+      "summary": "IT之家 12 月 23 日消息，外媒 MIXED 近日曝光摩托罗拉即将推出的 Moto AI Pin 吊坠，该产品设计小巧，定位日常穿戴设备，预计将在 CES 2027 亮相。IT之家从原报道获悉，这款产品采用圆形外观，提供黑色和银色两种配色。设备带有一枚 1600 万像素方形摄像头，用户可通过语音指令拍摄横向或纵向照片，并支持 4K 30fps 视频录制。摩托罗拉还为该设备配备了隐私遮挡盖，当摄像头不工作时就会自动闭合。录像时指示灯会自动亮起，采集的数据则采用端到端加密保护。此外，该摄像头还可与联想的 Qira AI 助手协同工作，为用户提供周围环境的视觉信息。",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/583.htm"
+    },
+    {
+      "id": "43f03df8-2d23-81f8-b9d0-d0452cc7297b",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much m",
+      "source": "The Verge",
+      "publishTime": "2026-12-23",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+    },
+    {
+      "id": "43f03df8-2d23-8185-846c-d51d9478c27b",
+      "title": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
+      "summary": "IT之家 12 月 23 日消息，法拉第未来官方今日宣布，美国具身智能（EAI）机器人公司 FF EAI Robotics Ecosystem Inc.位于加州圣贝纳迪诺的机器人新工厂已正式投入运营，启动试生产和测试。FFR 已就新工厂签署短期协议，并完成设备采购，将很快完成长期租约的签订。据介绍，随着新工厂投入运营，FFR 将建设可支持多款机器人本体的柔性生产线，逐步扩大美国本土组装、采购及制造能力。新工厂室内面积约 11,770 平方英尺，包括生产车间和实验室。厂区另有约 3,411 平方英尺的专用室外场地，用于车辆进出、物料周转和测试。FFR 将在新工厂开展多款机器人本体的样机验证、试装",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/581.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8155-84c0-edff6ffafda6",
+      "title": "前英特尔 CEO 基辛格谈中国半导体技术突破，提及自由电子激光器 FEL 路线",
+      "summary": "IT之家 12 月 23 日消息，前英特尔 CEO 帕特 · 基辛格 12 月 16 日在 Semafor《Future Proof》播客节目中谈及中国半导体产业的发展时，提到了自由电子激光器（FEL）技术。他指出，中国企业很明白短期内难以追赶现有 EUV 光刻技术，因此可能通过新技术实现跨越式发展，并以中国自由电子激光器相关研究近年不再公开发表进展为例，表达了对这一技术路线的关注。不过，FEL 并非传统意义上直接取代 EUV 光刻机的整机方案，而是一种可能用于改进 EUV 光源的技术路线。自由电子激光器是一种利用加速电子产生高强度光束的装置，其技术基础与粒子加速器密切相关。与目前主流 EUV",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/582.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8194-8683-e17938959d5a",
+      "title": "网易《逆水寒》手游 × 洛天依，海量联动外观、玩法公布",
+      "summary": "IT之家 12 月 23 日消息，网易《逆水寒》手游今日官宣，12 月 25 日，《逆水寒》× 洛天依联动正式开启。12 月 25 日，逆水寒《最美的相逢 ·2027》新年国风虚拟演唱会正式开唱，虚拟歌手【洛天依】将登台演唱《权御天下》，还将在新版本中带来多项联动内容。玩家参与主题活动，即可将多份联动好礼免费收入囊中，比如洛天依联动头套、专属联动称号与应援动作等。还有洛天依联动语音包、联动外观等，IT之家附外观图如下：12 月 25 日版本更新后至 2 月 26 日，权御天下主题时装【权御天下】将限时上架商城，直售价 280 纹玉（可使用限定纹玉、代金券、半价券）。12 月 25 日版本更新后",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/580.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8125-8f57-d70a12098301",
+      "title": "知情人士称腾讯混元裁员 40% 系误读：7 月架构合并后的局部调整，仍在更新招聘岗位",
+      "summary": "IT之家 12 月 23 日消息，脉脉上今日有消息传出，称腾讯混元团队开启大比例裁员，裁员幅度达 40% 以上。知情人士当日向观察者网否认了这一说法，称该消息为“谣言”。知情人士表示，混元此前确实进行了一轮组织架构调整，涉及部分员工的岗位变化，同时团队持续存在正常的人员流动，有流入也有流出。两者叠加所涉及的岗位仍为少数，远未达到网传的 40% 比例。他还提到，混元团队近期仍在持续招人，此前外界关注的多模态团队也仍在正常发布招聘 JD（IT之家注：JD 即职位描述，Job Description）。腾讯招聘官网显示，12 月 11 日和 15 日仍有“混元 AIGC 算法研究员（多模态生成基模方",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/578.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8114-8da5-c8ddbe4155ad",
+      "title": "曝广汽集团内部招募传祺 BU 总裁，原总裁李勇调任广汽本田“中方一把手”",
+      "summary": "IT之家 12 月 23 日消息，据第一财经消息，广汽发布内部招聘公告，招聘传祺 BU 总裁 1 名。公告内容称：为贯彻“事业选人、组织管人、业绩留人”的干部管理原则，深化干部体制机制改革，进一步拓宽选人用人渠道，现面向广汽集团系统内公开招聘部分空缺的岗位，诚邀有志之士投身改革发展，共赴新程、共创价值、共筑企业高质量发展未来。IT之家注意到，今日，根据广汽集团整体工作部署，广汽集团战略执行委员会委员、传祺 BU 原总裁李勇正式出任广汽本田汽车有限公司执行副总经理，接棒合资公司中方一把手职务，原执行副总经理高洪祥，调回广汽集团另有任用。官方称，当前广汽本田正处在转型攻坚、经营改善的关键阶段，广汽",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/579.htm"
+    },
+    {
+      "id": "43f03df8-2d23-818a-873b-dfd7a145e095",
+      "title": "韩媒称苹果首款触屏 MacBook Pro 上市以来销量低迷",
+      "summary": "IT之家 12 月 23 日消息，韩媒 ZDNet Korea 前天在一篇有关 iPad Air OLED 的报道中声称，苹果首款触屏 MacBook 自上市以来销量低迷，而使用 OLED iPad Pro 的销量已经持续三年表现低迷。据IT之家了解，苹果今年 10 月发布首款触屏 MacBook Pro（配备 PROLED XDR 显示屏的 MacBook Pro）时，仍保留了 Mini LED 版 MacBook Pro 机型，两种版本均提供相同的 M5 Pro 和 M5 Max 处理器选项。在美国市场，无论选择哪种尺寸，触屏 MacBook Pro 的起售价都比 Mini LED 机型高",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/577.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8104-9d53-ec07f95e7bd2",
+      "title": "Parents are joking about the antics of their baby SpaceX shareholders",
+      "summary": "\"Unreal. A part-owner of SpaceX just pooped his pants in my living room,\" an X user posted on Tuesday, kicking off a stream of baby jokes.",
       "source": "Business Insider",
       "publishTime": "2026-12-23",
-      "link": "https://www.businessinsider.com/clint-eastwood-retirement-aging-doing-work-he-loved-2026-12"
+      "link": "https://www.businessinsider.com/baby-spacex-shareholder-trump-account-jokes-viral-2026-12"
     },
     {
-      "id": "43f03df8-2d23-81c7-bf11-e36dcacc2154",
-      "title": "飞利浦 Evnia 32M4N6801Z 显示器上市：31.5\" QD-OLED，UHD 180Hz",
-      "summary": "IT之家 12 月 23 日消息，Philips（飞利浦）此前发布的 QD-OLED 显示器 Evnia 32M4N6801Z 现已上市。其电商页面标价 4,443 元，部分地区补贴后价格低至 3,998.7 元。32M4N6801Z 采用 31.5\" UHD (3840×2160) 180Hz 的 Penta Tandem 面板，表面覆盖 2H 硬度抗反射涂层，获得 VESA DisplayHDR True Black 400 和 ClearMR 10000 认证。其 SDR 全屏亮度 250nits，HDR (APL 10%) 亮度 450nits；色域 99.9% sRGB / 99.4",
+      "id": "43f03df8-2d23-8175-90a5-ece7a8f93cb3",
+      "title": "华为 nova 17 View 阔直板手机再曝：后置三摄，有望 1 月 5 日发布",
+      "summary": "IT之家 12 月 23 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透视频今日在各大平台流出。视频中华为 nova 17 View 阔直板手机的更多细节曝光。视频画面中，更多角度展示了这款新机的外观。虽然画质较为模糊，但依旧可以看到 nova 17 View 采用了后置三摄的影像方案，闪光灯左侧疑似为红枫原色摄像头。据博主 @鹏鹏君驾到 分享，华为 nova 17 View 阔直板手机有望在 1 月 5 日发布。参考IT之家此前报道，最新爆料显示，华为 nova 17 系列有“三杯”：中标准版和超能版搭载麒麟 9010S 处理器，而 nova 17 View 疑似会首发麒麟 9015S",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/194.htm"
+      "link": "https://www.ithome.com/1/046/576.htm"
     },
     {
-      "id": "43f03df8-2d23-811c-a325-e7179653c438",
-      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-      "source": "CNBC Tech",
-      "publishTime": "2026-12-23",
-      "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
-    },
-    {
-      "id": "43f03df8-2d23-8192-8f16-fabb7443b943",
-      "title": "Mouse 发布 14\" 独显创意本 DAIV Z4-I7G60SR-C，质量约 1.38kg",
-      "summary": "IT之家 12 月 23 日消息，日本 PC 制造商 Mouse 当地今日发布了创作笔记本电脑 DAIV Z4-I7G60SR-C。这一新品在 14\" 的机身中提供了 NVIDIA（英伟达）GeForce RTX 5060 笔记本电脑 GPU、99Whr 电池，整机质量仍仅有约 1.38kg。DAIV Z4-I7G60SR-C 基于英特尔酷睿 Ultra 7 处理器 255H，配备 8GB×2 DDR5-5600 SO-DIMM 内存、500GB M.2 (PCIe Gen4 ×4) NVMe SSD 存储，屏幕规格为 2880×1800 120Hz 500nits 100%sRGB。其集成 ",
+      "id": "43f03df8-2d23-813d-8ade-cc91b79a1b8e",
+      "title": "天马微电子：LCD 不会完全退出手机市场，仍将在部分入门级产品中保有市场空间",
+      "summary": "IT之家 12 月 23 日消息，天马微电子负责人在接受证券时报记者采访时表示，随着存储等元器件价格上涨，手机整机成本结构发生变化，屏幕价格差异对整机定价的影响相较过去有所减弱，终端厂商也更需要通过显示体验升级来支撑产品售价。天马微电子判断，LCD 不会完全退出手机市场，随着行业回归理性，LCD 仍将在部分入门级产品中保有市场空间。关于 OLED 的升级迭代情况，公司认为，柔性 OLED 通过集成化设计、提高国产材料使用比例等方式仍有进一步优化成本的空间。据IT之家此前报道，截至 2026 年 11 月底，天马天工屏的旗舰用户已突破 1500 万，OPPO、荣耀、vivo、小米等多款旗舰相继搭",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/192.htm"
+      "link": "https://www.ithome.com/1/046/575.htm"
     },
     {
-      "id": "43f03df8-2d23-8142-bbd9-cf3611de021d",
-      "title": "几句话指令就够了：OpenAI 最强网安 AI GPT-6.2 Cyber 几乎无人干预攻破路由器系统",
-      "summary": "IT之家 12 月 23 日消息，OpenAI 于 12 月 21 日发布网络安全专用模型 GPT-6.2 Cyber，称其几乎无需人工指导，就能独立分析并攻破路由器固件。在 OpenAI 内部测试中，研究人员只给了模型一份热门路由器的固件，并设定了几句话攻击条件：攻击者只知道 SSID，没有 Wi-Fi 密码和管理员凭据，仅凭无线数据包发起攻击，且不需要用户配合。模型最终发现一处漏洞，攻击者只要进入 Wi-Fi 覆盖范围，即使人在楼外，也能完全控制这台设备。IT之家附上相关截图如下：OpenAI 总裁 Greg Brockman 也用该模型测试了设备。他在一台路由器和一款运行最新系统的热门手",
+      "id": "43f03df8-2d23-810b-8d30-eea43ed58136",
+      "title": "微软高管解释 XBOX 服务故障原因：云服务器数据同步问题，团队已迅速修复",
+      "summary": "IT之家 12 月 23 日消息，微软 XBOX 登录服务昨日突发故障，导致玩家无法登录账户及游玩游戏。直到北京时间 12 月 23 日 0:58，XBOX 官方才将账户登录及其他在线服务完全恢复。微软 XBOX 首席技术官（IT之家注：CTO）斯科特・范弗利特今日在 X 平台发文，解释了 XBOX 服务出现故障的原因。这名高管表示，事件的起因是 Xbox Live 各项服务的云服务器之间，出现了数据不同步情况，导致大量玩家无法正常登录账号。XBOX 支持团队查明问题后迅速制定了修复方案，但由于 Xbox Live 服务器需要逐一部署修复措施，因此过了一段时间才全面恢复正常。这名高管表示，他们",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/191.htm"
+      "link": "https://www.ithome.com/1/046/574.htm"
     },
     {
-      "id": "43f03df8-2d23-81e6-81f3-f163ea27179a",
-      "title": "公安部网安局：针对赛力斯公司遭受网络谣言、网络暴力侵害案件，依法查处违法行为人 22 名",
-      "summary": "IT之家 12 月 23 日消息，据公安部网安局，12 月 22 日，2026 年度车联网安全技术大会在重庆召开。重庆公安机关聚焦智能网联新能源汽车产业网络安全保障，坚持全链条打击、全方位防护，持续保持对涉车企网络谣言、网络暴力等违法犯罪的高压态势，形成前置服务、警企协同、源头防范、类案治理相结合的常态化机制，维护企业合法权益，着力营造清朗网络环境和良好营商环境。智能网联新能源汽车是重庆三大万亿级主导产业集群的“首位”产业。重庆公安机关坚持把工作重心前移，依托网络空间数字警务室，运用互联网风险检测模块，帮助企业远程开展系统风险漏洞、网站内容安全、App 合规性检测等服务。依托市、区县两级通报中",
+      "id": "43f03df8-2d23-81d5-a97f-d86505ff526b",
+      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and ",
+      "source": "The Verge",
+      "publishTime": "2026-12-23",
+      "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review"
+    },
+    {
+      "id": "43f03df8-2d23-81f3-b63c-eb0b5444dab6",
+      "title": "赛力斯回应注册“问界 E”系列商标：属于储备注册，并非车型公告注册",
+      "summary": "IT之家 12 月 23 日消息，国家知识产权局商标局显示，赛力斯汽车有限公司近期申请注册了问界 E9 / E8 / E7 商标，目前处于“初审公告”（E9）和“等待实质审查”（E8 / E7）阶段。“本次注册属于储备注册，并非车型公告注册。”赛力斯向财闻表示，具体车型处于保密阶段。“E 系列大概率是轿车序列（对标 M9/M8/M7 价位），MPV 另命名。”中国企业资本联盟副理事长柏文喜接受采访时表示，本质是赛力斯 9 月接回问界产品定义主导权后，从“纯 SUV”扩到全品类，用魔方平台摊薄研发、复用渠道，对冲 SUV 单一赛道见顶。IT之家注意到，三枚商标国际分类为 12，商品 / 服务包括",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/190.htm"
+      "link": "https://www.ithome.com/1/046/573.htm"
     },
     {
-      "id": "43f03df8-2d23-81bd-9adf-d6034ddc6e15",
-      "title": "Counterpoint：Q3 全球“晶圆代工 2.0”营收 1094 亿美元，台积电吃下大部分增长",
-      "summary": "IT之家 12 月 23 日消息，Counterpoint Research 发布最新 Foundry Market Supply Tracker 报告，2026 年第三季度全球“晶圆代工 2.0（Foundry 2.0）”市场营收同比增长 31.5% 至 1,094 亿美元（IT之家注：现汇率约合 7,343.37 亿元人民币），AI 建设浪潮推动全产业链实现两位数增长，其中纯代工厂、非存储 IDM、OSAT（外包半导体封装测试）三大板块均录得亮眼涨幅。整体来看，参与 AI 周期的厂商范围正在扩大，但高价值订单仍持续向台积电集中。纯代工板块：台积电领跑，行业底座拓宽 纯代工板块营收同比增长 ",
+      "id": "43f03df8-2d23-81fa-ab3a-fe16f56e92a6",
+      "title": "又一国产手机厂商推出输入法应用：荣耀灰度推送 YOYO 输入法，支持智感握姿功能",
+      "summary": "IT之家 12 月 23 日消息，继华为、vivo、小米后，又一国产手机厂商推出输入法应用。目前，荣耀已开启 YOYO 输入法的灰度推送。从图标来看，这款输入法主打的是语音输入功能。IT之家也在第一时间上手实测了这款输入法，基础的打字功能完整，并首发提供了 9 键、26 键、语音键盘三种布局，同时键盘底部也有抬高设计。值得一提的是，荣耀 YOYO 输入法还支持智感握姿功能，覆盖单手键盘和语音键盘，开启后可实时感应握持姿势，并自动切换单手模式键盘 / 悬浮语音键盘方向以适配左右手操作。另外，YOYO 输入法还支持魔法输入功能，点击工具栏的功能图标，YOYO 会自动识别屏幕内容，主动推荐更多服务，",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/189.htm"
+      "link": "https://www.ithome.com/1/046/572.htm"
     },
     {
-      "id": "43f03df8-2d23-8125-9106-d636bd3cd898",
-      "title": "白事主家花 1.6 万请 4 架无人机抬棺上山，飞手称已提前报备",
-      "summary": "IT之家 12 月 23 日消息，据极目新闻 12 月 22 日报道，近日，陕西汉中，一段 4 架无人机合力吊运棺材上山的视频引发网友关注。视频中，一口棺材被无人机吊起，缓缓运往山上。报道称，事发陕西镇巴县的一个镇上，由于出殡当天下雪、山路难行，一户白事主家选择雇佣无人机运送棺材，整个飞行距离四五百米，耗时接近 3 分钟，事前已向相关部门报备。参与吊运的其中一位飞手表示，这口棺材重约 900 斤，负责运输的 4 架无人机分别来自不同公司，其中一架属于自己。他的无人机单机载重约 400 斤，虽然 3 架机器的承重能力理论上已经足够，但考虑到编队难度和吊运安全，最终选择 4 架共同作业，减轻单机负",
+      "id": "43f03df8-2d23-8124-8c24-e69cb560fc40",
+      "title": "平板销量低迷，三星被曝取消 17 英寸折叠平板开发计划",
+      "summary": "IT之家 12 月 23 日消息，X 平台消息人士 @kro_roe 曾在今年 8 月爆料称，三星正在开发一款可折叠平板电脑。这款产品折叠时大约是 8 英寸，展开时扩展到 17 英寸。该名消息人士今日发文称，由于平板产品销量低迷，三星已经取消折叠平板的开发计划。我们尚不清楚平板销量未来回升后，三星是否会重启项目。据IT之家此前报道，市场调查机构 Omdia 曾在今年 11 月公布数据：2026 年第三季度全球平板电脑出货量同比下降 23%，至 3200 万台，创近三年来最低水平。三星平板电脑出货量约为 540 万台，同比下降 22%，市场份额为 16.9% 位居第二，仅次于苹果。此外，三星已在",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/187.htm"
+      "link": "https://www.ithome.com/1/046/571.htm"
     },
     {
-      "id": "43f03df8-2d23-813a-9272-d7e289e812cd",
-      "title": "Kimi K3.2 Flash AI 智能水平追平 Kimi K3.1 Pro，智能体知识媲美 GPT-6.3 Astra",
-      "summary": "IT之家 12 月 23 日消息，根据 Artificial Analysis 机构公布的最新评测数据，在智能指数基准中，月之暗面旗下 Kimi K3.2 Flash 模型（max）达到 43 分，与旗舰 Kimi K3.1 Pro 模型持平。从横向对比看，这一成绩与 MiniMax-M4（最高档 43 分）相当，比 DeepSeek V4.1 Flash 1,214（最高档 38 分）高出 5 分。IT之家附上相关截图如下：在智能体知识工作方面，Kimi K3.2 Flash 在 AA-Briefcase 评测中取得 1,747 的 Elo 得分，与 GPT-6.3 Astra 的 1,75",
+      "id": "43f03df8-2d23-819c-a016-f2586c091bbe",
+      "title": "华为提醒随行 WiFi 5 eSIM 用户：中国移动物联卡实名认证入口今日 21:40 起关闭，未实名卡将无法激活",
+      "summary": "IT之家 12 月 23 日消息，华为智慧生活官方账户今晚发文，如正在使用华为随行 WiFi 5 eSIM，如下紧急通知，请重点阅读。接中国移动临时通知，中国移动物联卡实名认证入口于 2026 年 12 月 23 日 21:40 起关闭，未实名卡将无法激活使用。一、以下情况不受影响，仍可正常使用已完成内置中国移动物联网卡实名认证的用户，可正常使用。内置中国联通物联卡暂不受此政策影响。二、未完成内置中国移动物联网卡实名认证的用户，请于 2026 年 12 月 23 日 21:40 前按以下步骤尽快处理进入微信搜索小程序《中移物联卡实名登记》，点击“立即办理”。输入手机号，获取验证码完成登录。点击",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/186.htm"
+      "link": "https://www.ithome.com/1/046/570.htm"
     },
     {
-      "id": "43f03df8-2d23-81de-a84d-d41e43b99503",
-      "title": "OpenAI 最强模型 GPT-Ada 展现恐怖学习力：漏弹 12 音被指点几句，20 分钟后 59 音全对",
-      "summary": "IT之家 12 月 23 日消息，OpenAI 于 12 月 21 日启动邀请制合作计划 Voyager，并推出其最新模型 GPT-Ada，在官方放出的机器人演示视频中，弹钢琴最受关注。IT之家附上相关视频如下：在演示视频中，研究人员要求机器人演奏柴可夫斯基《糖梅仙子之舞》片段，共有 59 个音符，GPT-Ada 在首次尝试后漏弹了 12 个音。OpenAI 的研究人员像钢琴老师指导学生一样，用文字给出反馈，比如指出前两个低音有些单薄，提醒留意高音和弦与结尾的停顿。GPT-Ada 在两次演奏之间，先在仿真环境中测试不同的手部动作，再回到真实钢琴上验证。不到 20 分钟，机器人就把 59 个音符",
+      "id": "43f03df8-2d23-819b-9439-e84d57bf3c65",
+      "title": "Nothing 宣发视频暗示新品阵容，或包含智能手表、笔记本和折叠屏手机",
+      "summary": "IT之家 12 月 23 日消息，Nothing 官方昨天在 X 平台发文，宣传自家的首款 AI 设备 Ear (note)。Nothing 在这段视频中展现了 Ear (note) 的对话转录能力，旁白中的男声谈到了 Nothing 推出智能手表的可能性，甚至还提到了笔记本电脑、可折叠手机等。IT之家需要指出的是，当前阶段我们无法确认这些对话提到的产品是否会落地，这段对话可能只是剧本，纯粹是展示自家产品的能力。无论如何，真相还是要等到未来才能揭晓。Nothing 已于本月上旬推出 Ear (note) 耳机，该产品售价 199 美元（IT之家注：现汇率约合 1,336 元人民币），具备会议录",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/185.htm"
+      "link": "https://www.ithome.com/1/046/568.htm"
     },
     {
-      "id": "43f03df8-2d23-81ac-8af7-ffee1ef89983",
-      "title": "商务部回应 2 家在华日企被罚：擅自大量出口金属镓，共罚款超 5 亿元",
-      "summary": "IT之家 12 月 23 日消息，据央视新闻报道，商务部新闻发言人今日就两起行政处罚案答记者问。问：据了解，近日商务部对两家在华日资企业作出了行政处罚，能否介绍一下有关情况？答：2026 年 6 月和 7 月，商务部依法分别对涉嫌违反《中华人民共和国出口管制法》相关规定的信越（长汀）科技有限公司和赣州三德稀土产业有限公司立案调查。经查，两家企业规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓。商务部依据相关法律法规，综合案件事实、性质、情节、危害程度等，决定责令两家企业停止违法行为，没收其违法所得，并分别处以罚款约 4.45 亿元和 7,355.18 万元。办案过程中，商务部严格公正执",
+      "id": "43f03df8-2d23-8143-8b26-cb83a0e89111",
+      "title": "AMD 探索开放式内存互连方案，联合 Panmnesia 推动 EPYC 处理器实现跨机架 CXL 内存共享",
+      "summary": "IT之家 12 月 23 日消息，韩国 AI 互连技术企业 Panmnesia 今日宣布与 AMD 达成合作，推进基于 CXL 的 AI 数据中心发展。双方计划将 Panmnesia 的 PCIe 6.4-CXL 3.2 Fusion Switch 与 AMD EPYC 服务器处理器结合，推动 AI 数据中心跨机架内存扩展。此次合作主要面向大型 AI 数据中心的内存容量与资源共享需求。随着 AI 模型和数据集规模持续增长，单台服务器的内存容量逐渐难以满足部分工作负载的需求。IT之家注：CXL（Compute Express Link，计算快速链路）是一种开放式互连标准，可以连接 CPU、内存和",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/184.htm"
+      "link": "https://www.ithome.com/1/046/567.htm"
     },
     {
-      "id": "43f03df8-2d23-811e-a7f2-d86bfb7e4800",
-      "title": "李飞飞团队发布 Martel 同日硬刚 OpenAI：不靠写代码建 3D，一分钟造出可编辑三维世界",
-      "summary": "GPT-Ada、Claude Opus 5.6 扎堆亮相的这一天，李飞飞团队也放了个大招！全新生成式 3D 世界模型 —— Martel，正式亮相。难怪有网友直呼：Martel、Ada、Opus 5.6…… 今天也太疯狂了！有意思的是，这次李飞飞和 OpenAI 还撞上了同一个问题：如何让 AI 造出一个可以自由编辑的 3D 世界？OpenAI 展示了 GPT-Ada 如何调用虚幻引擎开发 3D 游戏。李飞飞团队则另辟蹊径，让 AI 跳过多视角重建和逐行编写代码的过程，直接在三维空间中生成几何结构和外观。效果如何？比如下面这张雪景图，画面里只有一条小路和几栋房子。交给 Martel，镜头往天上",
+      "id": "43f03df8-2d23-81be-a442-f1d9495ac2da",
+      "title": "百公里 7.62 度电：华为智擎官宣 HUAWEI DriveONE 拿下吉尼斯世界纪录",
+      "summary": "IT之家 12 月 23 日消息，华为电动技术有限公司官方账号“华为智擎”今日宣布：百公里 7.62 度电，HUAWEI DriveONE 拿下吉尼斯世界纪录。据介绍，在 11 月 12 日，华为数字能源技术有限公司获吉尼斯世界纪录官方认证，创下“驾驶量产纯电轿车行驶珠三角城市群能耗最低”纪录。挑战由 HUAWEI DriveONE 团队驾驶埃安 Ray7 完成。全程遵循吉尼斯官方规则，沿珠三角环线依次途经深圳、中山、珠海、江门、佛山、肇庆、广州、惠州、东莞九城，累计行驶 552.72 公里，桩端百公里能耗低至 7.62 千瓦时。IT之家查询获悉，华为智擎 DriveONE 目前产品包括三合一",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/182.htm"
+      "link": "https://www.ithome.com/1/046/566.htm"
     },
     {
-      "id": "43f03df8-2d23-818c-968e-e8b7331f505d",
-      "title": "Inside the fever-pitch microeconomy of the BTS 'Arirang' tour",
-      "summary": "Singapore built a tourism campaign around what BTS fans could eat, buy, and do between the K-pop group's four sold-out shows in the city.",
+      "id": "43f03df8-2d23-811b-bd7a-d040ade6f7d9",
+      "title": "Why AI ads and product demos look like they were filmed in an IKEA",
+      "summary": "The AI industry is leaning into soothing, natural design in their ads and product demos as they aim to make their tech feel more human and less scary.",
       "source": "Business Insider",
       "publishTime": "2026-12-23",
-      "link": "https://www.businessinsider.com/how-singapore-sold-out-bts-concert-tourism-push-2026-12"
+      "link": "https://www.businessinsider.com/why-ai-ads-demos-ikea-design-marketing-openai-anthropic-2026-12"
     },
     {
-      "id": "43f03df8-2d23-8198-bc03-ebde9ca39fd7",
-      "title": "英伟达 NVIDIA App 被曝存严重 Bug：截一张图就可能导致 CPU 高负载和 SSD 大量写入",
-      "summary": "IT之家 12 月 23 日消息，据外媒 Wccftech 当地时间 12 月 22 日晚报道，英伟达 NVIDIA App 的信息浮窗（Overlay）功能被曝存在一个 Bug，可能导致 CPU 占用率过高，并产生大量不必要的 SSD 写入操作。有用户发现，仅仅使用 NVIDIA 信息浮窗截取一张图片，就可能导致软件在下次启动时重新为整个图库建立索引。 如果电脑开机后莫名出现卡顿，这或许就是原因之一。发现这一问题的是英伟达 GeForce 官方论坛用户“JohnB1911”。其游戏电脑搭载英特尔酷睿 i9-14900K 处理器、RTX 3080 10GB 显卡，运行 Windows 11 系",
+      "id": "43f03df8-2d23-8146-bd39-cd5098ddc6ae",
+      "title": "The year wearables got creepy",
+      "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to i",
+      "source": "The Verge",
+      "publishTime": "2026-12-23",
+      "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap"
+    },
+    {
+      "id": "43f03df8-2d23-8153-ad91-f1fc7b02fe81",
+      "title": "首批吉利银河 E5 登陆加拿大，6.1% 关税配额窗口下的首款车型",
+      "summary": "IT之家 12 月 23 日消息，吉利汽车加拿大公司于当地时间 12 月 22 日宣布，首批加拿大版 2027 款吉利银河 E5 已抵达温哥华港，预计今年年底前将有超过 1000 辆新车运抵加拿大。吉利加拿大公司总裁兼 CEO 吴宏伟（Bryan Wu）表示，这一投放速度与规模体现了公司对加拿大市场的长期投入，当前工作重心是建立本地合作伙伴关系并为 2027 年商业上市做准备。加拿大版银河 E5 的具体规格、定价和配置等级尚未公布，吉利方面表示将在 2027 年第一季度临近开售时披露。参考吉利在澳大利亚市场销售的同一车型（当地命名为 EX5），新车预计将搭载 68.4 kWh 磷酸铁锂电池，W",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/181.htm"
+      "link": "https://www.ithome.com/1/046/565.htm"
     },
     {
-      "id": "43f03df8-2d23-8188-89d6-e54e0e08804e",
-      "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-      "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+      "id": "43f03df8-2d23-815a-8996-eb766e0d32db",
+      "title": "荣耀阔折叠手机将至，音乐 App 发布新版本提前完成适配优化",
+      "summary": "IT之家 12 月 23 日消息，今年 11 月，荣耀阔折叠手机已正式官宣，并计划 2027 年 3 月亮相。荣耀 CEO 李健透露该机“完全没有什么折痕”。荣耀产品线总裁方飞则表示，真机已经有了。目前荣耀音乐 App 已发布 3.11.30 版本升级，提前完成了针对阔折叠手机的适配优化。这意味着，荣耀自家的应用已启动针对新屏幕比例的适配，待新机正式发布时，第一方应用会有更好的显示效果。IT之家已在第一时间提取了该版本荣耀音乐的安装包，并在其他品牌的阔折叠手机上进行了实测。结果显示，App 内的播放、搜索、歌单等页面均已完成新比例的适配。最新爆料显示，荣耀的这款阔折叠手机将搭载 2nm 骁龙旗",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/564.htm"
+    },
+    {
+      "id": "43f03df8-2d23-81c8-8fb9-ca04ee7abd9d",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "source": "BBC Tech",
+      "publishTime": "2026-12-23",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "43f03df8-2d23-8170-8cc8-f2b31409269d",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hid",
+      "source": "The Verge",
+      "publishTime": "2026-12-23",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+    },
+    {
+      "id": "43f03df8-2d23-81fd-ad45-c241f3499e27",
+      "title": "Warren Buffett's final chapter: surprise, succession, and one last stock pick",
+      "summary": "The late Warren Buffett ensured a smooth exit as Berkshire's CEO and chairman, and found time to make one huge investment.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-23",
+      "link": "https://www.businessinsider.com/warren-buffett-death-will-succession-berkshire-stocks-investing-leadership-transition-2026-12"
+    },
+    {
+      "id": "43f03df8-2d23-810a-9889-c0620e30fdf9",
+      "title": "TCL C12M SQD-Mini LED 电视发售：65 英寸 14999 元，98 英寸 31999 元",
+      "summary": "IT之家 12 月 23 日消息，TCL C12M SQD-Mini LED 旗舰典藏版电视已于京东开售，上市价 14999 元起。IT之家汇总如下：65 英寸：14999 元（2040 个万象分区 Ⅱ、绚彩 XDR 5500nits）75 英寸：19999 元（2800 个万象分区 Ⅱ、绚彩 XDR 6500nits）85 英寸：25999 元（3520 个万象分区 Ⅱ、绚彩 XDR 6500nits）98 英寸：31999 元（4680 个万象分区 Ⅱ、绚彩 XDR 6500nits）115 英寸版本将于 CES 2027 首发京东 TCL 电视 98C12M 98 英寸 SQD-Mini",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/561.htm"
+    },
+    {
+      "id": "43f03df8-2d23-81ed-bd51-f348f4cd8a1e",
+      "title": "商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型，主打“快、准、便宜”",
+      "summary": "IT之家 12 月 23 日消息，商汤科技今日正式发布轻量级开源全模态决策与定位模型商汤日日新 SenseNova Decision 4B。据介绍，SenseNova Decision 模型更专注于信息理解、判断和决策，能够根据输入的文本、图像等信息，快速输出判断结果、分类选项、目标位置或操作指令，核心特点是：快、准、便宜。快：毫秒级响应，直接输出决策结果，减少冗长的文本生成过程。准：具备较强的语义理解和判断能力，支持开放语义分类、目标检测等任务。便宜：4B 轻量级模型，支持消费级显卡本地部署，API 调用成本低。在 Decision Index 0.4.1 中，SenseNova Decis",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/560.htm"
+    },
+    {
+      "id": "43f03df8-2d23-812d-b88c-ed0d3c149c4c",
+      "title": "海信昂扬回音壁音响 U500T 发布：真 5.1 声道、总功率 660W，2499 元",
+      "summary": "IT之家 12 月 23 日消息，海信今晚发布了昂扬回音壁音响 U500T，售价 2499 元，将于 12 月 26 日 0:00 正式开售。U500T 采用真 5.1 声道物理环绕架构，由 1 条中置回音壁、1 台独立重低音炮、2 只后置环绕音箱组成，支持杜比全景声与 DTS:X 双高阶音效，整体音箱总功率达 660W。低音方面，U500T 搭载 6.5 英寸独立低音炮，拥有 12L 澎湃低音腔，下潜至 30Hz 超潜重低音，低音炮功率达 330W。中置回音壁采用独立腔体设计，由海信与帝瓦雷联合调校，对标 Phantom 音响 1:1 声学方案；搭载一体式高频扬声器，频宽达 20KHz，钕铁",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/559.htm"
+    },
+    {
+      "id": "43f03df8-2d23-8121-8859-e112a7d8ea1d",
+      "title": "I visited the US Capitol ahead of the 120th Congress taking office. My tour featured a surprise run-in with a lawmaker.",
+      "summary": "The US Capitol offers free public tours highlighting the building's history and architecture. If you're lucky, you might spot a member of Congress.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-23",
+      "link": "https://www.businessinsider.com/us-capitol-tour-congress-rotunda-2026-12"
+    },
+    {
+      "id": "43f03df8-2d23-812a-b518-da17d05fec13",
+      "title": "英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资",
+      "summary": "IT之家 12 月 23 日消息，据 CNBC 报道，英伟达在 2026 年大幅强化了其投资策略，不仅为人工智能基础设施项目提供财务担保，还在 2026 年投入了至少 700 亿美元（IT之家注：现汇率约合 4,698.68 亿元人民币），主要投向处于 AI 热潮中的企业。这一系列举措巩固了英伟达作为行业芯片供应商及核心融资引擎的地位，使其获得了“AI 央行”的称号。Dealroom 数据显示，2026 年英伟达参与了 148 轮企业融资，较 2025 年的 97 轮大幅增长。根据英伟达 12 月 9 日提交的文件（Form 10-Q），在 2027 财年前九个月（2026 年 1 月下旬至 ",
+      "source": "IT之家",
+      "publishTime": "2026-12-23",
+      "link": "https://www.ithome.com/1/046/558.htm"
+    },
+    {
+      "id": "43f03df8-2d23-81c5-bdca-f4749a6ddf65",
+      "title": "The 15 countries with the world's highest birth rates — and the 15 with the lowest",
+      "summary": "The global birth rate is less than half of what it was in the 1960s. But the steepest declines are found in South Korea, Japan, and Ukraine.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-23",
+      "link": "https://www.businessinsider.com/countries-birth-rates-ranked"
+    },
+    {
+      "id": "43f03df8-2d23-81c7-b7fb-ec8521b2d8b3",
+      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
+      "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
+      "source": "Wired",
+      "publishTime": "2026-12-23",
+      "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/"
+    },
+    {
+      "id": "43f03df8-2d23-8172-9e9d-d8f89554cded",
+      "title": "Marshall is remixing its rock 'n' roll marketing playbook to sell more headphones",
+      "summary": "Marshall CMO Nicholas Street said in an interview the brand also wants to be less \"humble\" about its grassroots music support.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-23",
+      "link": "https://www.businessinsider.com/marshall-more-marketing-weight-behind-headphones-2026-12"
+    },
+    {
+      "id": "43f03df8-2d23-8179-bbe1-f53da19cd728",
+      "title": "No human in the loop",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y",
+      "source": "The Verge",
+      "publishTime": "2026-12-23",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
+    },
+    {
+      "id": "43f03df8-2d23-8103-9bc6-dbbbd548806a",
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
       "source": "CNBC Tech",
       "publishTime": "2026-12-23",
-      "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html"
+      "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
     },
     {
-      "id": "43f03df8-2d23-81cb-81df-c0c308bc3e4b",
-      "title": "涉嫌违规搭载未成年人，加州提议对 Waymo 罚款 250 万美元",
-      "summary": "IT之家 12 月 23 日消息，据路透社报道，当地时间 22 日，美国加州公用事业委员会下属机构提议，对自动驾驶出租车公司 Waymo 罚款 250 万美元（IT之家注：现汇率约合 1,678.1 万元人民币），理由是其涉嫌违反加州对未成年人乘坐自动驾驶汽车的规定。这项提案尚待加州公用事业委员会委员开会表决。Waymo 自动驾驶出租车的安全问题日益受到监管部门关注，除面临多项联邦调查外，Waymo 还被禁止在加州高速公路上运营自动驾驶出租车。按照加州规定，未满 18 岁的乘客如果没有成年人陪同，自动驾驶网约车运营商不得接单搭载。不过，据加州公用事业委员会披露，消费者保护与执法部下属机构在合规",
+      "id": "43f03df8-2d23-81ea-9423-f50b549c050d",
+      "title": "技嘉 AORUS Master 游戏本预热：搭载 AMD 锐龙 AI 500 处理器，CES 2027 正式亮相",
+      "summary": "IT之家 12 月 23 日消息，技嘉宣布将推出搭载 AMD 下一代 Ryzen AI 处理器的 AORUS Master 游戏笔记本电脑，并计划于 2027 年 1 月 5 日通过线上活动正式展示这款新品。据 VideoCardz 等科技媒体此前报道，AMD 下一代 Ryzen AI 500 系列预计采用 Zen 6 架构，代号 Medusa Point。不过，AMD 尚未正式公布该系列的零售型号及完整规格。在此之前，一款疑似 Medusa Point 的 22 核心 44 线程的 ES 处理器已经现身 Geekbench。该处理器在 Geekbench 6 中取得单核 3105 分、多核 ",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/179.htm"
+      "link": "https://www.ithome.com/1/046/557.htm"
     },
     {
-      "id": "43f03df8-2d23-813a-9dab-eca0910610d5",
-      "title": "中断一个多月后 NASA“旅行者 1 号”恢复向地球传回科学数据，45 年前的旧文档立功",
-      "summary": "IT之家 12 月 23 日消息，美国宇航局（NASA）喷气推进实验室（JPL）当地时间 12 月 22 日宣布，在中断一个多月后，“旅行者 1 号”探测器终于再次向地球传回科学数据。任务团队于 12 月 17 日向“旅行者 1 号”发送指令，要求其恢复传输科学仪器采集的数据。12 月 19 日，NASA 深空网络（DSN）成功接收到首批科学数据。今年 11 月 14 日，“旅行者 1 号”突然停止传输科学数据和工程数据，但仍在持续发送无线电载波信号。正常情况下，探测器正是通过这一信号将数据传送至地面天线。12 月 8 日，在任务团队将飞行数据子系统（FDS）恢复至正常设置后，“旅行者 1 号",
+      "id": "43f03df8-2d23-81e4-94ff-d2135e53bd39",
+      "title": "登记材料造假、入网信息不实等，山西省市场监督管理局公布五起“幽灵外卖”典型案例",
+      "summary": "IT之家 12 月 23 日消息，为进一步规范网络餐饮服务经营行为，压实平台及入网商户食品安全主体责任，山西省市场监督管理局公布了一批 2026 年“铁拳”行动暨“幽灵外卖”典型案例。案例聚焦登记材料造假、入网信息不实、平台审查失职等问题。IT之家附典型案例如下：一、太原市尖草坪区市场监管局查处某食品销售店提交虚假材料取得市场主体登记案基本案情：2026 年 7 月 21 日，太原市尖草坪区市场监管局接到消费者投诉，反映其在某抖音店铺购买的椰子水涉嫌超过保质期。经查，当事人在登记地址未开展经营，通过调取登记档案并向不动产登记机构核实，确认当事人办理市场主体登记时提交的不动产权证明系伪造，其登记",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/178.htm"
+      "link": "https://www.ithome.com/1/046/556.htm"
     },
     {
-      "id": "43f03df8-2d23-8123-8ec8-e7e877da6f6d",
-      "title": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
-      "summary": "IT之家 12 月 23 日消息，根据 OpenAI 官方公告，GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 点（北京时间 12 月 24 日凌晨 2 点）退休下线。IT之家曾于 11 月 24 日报道，OpenAI 宣布 12 月 23 日停用 GPT-5.6 Sol / Terra，但会继续保留 GPT-5.6 Luna 模型。入口12 月 23 日之后的状态ChatGPT 聊天GPT-5.6 Sol 停用ChatGPT 工作Sol 与 Terra 停用，Luna 保留CodexSol 与 Terra 停用，Luna ",
+      "id": "43f03df8-2d23-81d5-82c2-d3da007c4a31",
+      "title": "Robots could assemble your Ikea furniture within a year, says top robotics founder",
+      "summary": "Sergey Levine, cofounder of Physical Intelligence, said that it's a lot easier for a robot to assemble furniture than turn down an Airbnb room.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-23",
+      "link": "https://www.businessinsider.com/robots-assemble-ikea-furniture-prediction-sergey-levine-2026-12"
+    },
+    {
+      "id": "43f03df8-2d23-81fd-b1d8-d3e4844e3186",
+      "title": "为苹果芯片 Mac 适配 Linux：开源项目 Aurora Silicon 测试版发布，支持 M1-M6",
+      "summary": "IT之家 12 月 23 日消息，据外媒 Phoronix 昨天报道，为 Apple Silicon Mac 移植 Linux 的项目 Aurora Silicon 现已迎来 Beta 测试版本，可为 M1-M6 芯片的苹果 Mac 计算机带来 Linux 原生支持。作为参考，Linux 内核主线仅对苹果 M1、M2 芯片提供较为完善的支持，开源社区较为知名的项目 Asahi Linux 适配到 M3，而 Aurora Silicon 在 AI 编程的帮助下，已初步实现 M5、M6 的支持。该项目采用自行开发的 Vulkan 和 OpenGL 图形驱动，支持运行 x86 架构应用程序，并提供视",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/177.htm"
+      "link": "https://www.ithome.com/1/046/553.htm"
     },
     {
-      "id": "43f03df8-2d23-8112-bf9b-ebab07b0cc76",
-      "title": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可",
-      "summary": "IT之家 12 月 23 日消息，阿里达摩院今天（23 日）上午通过公众号宣布，西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞 AI 模型“启元”，研制出帕金森病干细胞新药，获得美国食品药品监督管理局（FDA）的新药临床试验许可（IND）。根据介绍，该药物由 AI 全流程模拟并筛选方案得到，标志着 AI 制药从虚拟细胞走向真实药物，为帕金森患者和广泛的细胞药物开发提供了新希望。西湖大学与阿里达摩院围绕虚拟细胞 AI 模型开展广泛研究，今年 7 月推出了“归元”模型，主要针对细胞重编程环节，把普通细胞定向培育为干细胞。而“启元”主要针对干细胞分化环节，两者共同构成了 AI 干细胞制药通用",
+      "id": "43f03df8-2d23-8130-a5cf-cd9e57e8d052",
+      "title": "28 核新旗舰：英特尔酷睿 Ultra 9 4950K 最新 Geekbench 6 跑分大幅提升，单核领先 285K 约 22.2%",
+      "summary": "IT之家 12 月 23 日消息，继 Geekbench 4 和 Geekbench 5 之后，英特尔酷睿 Ultra 9 4950K 最新的 Geekbench 6.7 跑分也已经流出，单核成绩达到 3695 分，多核成绩为 23804 分。该处理器采用 8 个性能核（P-Core）、16 个能效核（E-Core）和 4 个低功耗能效核（LP E-Core），共计 28 核；处理器基础频率为 3.4GHz，最高睿频达 5.4GHz，并配备 36MB L3 缓存。Wccftech 对比了 AMD 和英特尔现有旗舰 CPU，结果显示 Ultra 9 4950K 的单核成绩较英特尔现款旗舰 Ult",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/176.htm"
+      "link": "https://www.ithome.com/1/046/554.htm"
     },
     {
-      "id": "43f03df8-2d23-8140-9f64-daabb2318c23",
-      "title": "TCL 将在 CES 2027 展示全球首款 SQD-Mini LED 显示器",
-      "summary": "IT之家 12 月 23 日消息，TCL 在其 CES 2027 展前预热中宣布将在一月的消费电子展上带来全球首款 SQD-Mini LED 显示器，将这项此前仅用于电视的技术扩展至桌面端。作为标准 Mini LED 的演进路线之一，SQD-Mini LED 结合了“万象分区”精准背光控制、高色点精度超级量子点材料、“晶粹”高色阻材料 3 项改进，实现画面效果的全面提升。TCL 宣称其全局色域、控光精度、外观形态优于 RGB-Mini LED。IT之家注意到，海信和惠科此前都宣布了各自的 RGB-Mini LED 显示器，但目前均未在市场销售产品。在技术先进性之外，显示创新的实际可获得性同样值",
+      "id": "43f03df8-2d23-81bf-b8bb-de1407ab64bb",
+      "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+      "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
+      "source": "Wired",
+      "publishTime": "2026-12-23",
+      "link": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/"
+    },
+    {
+      "id": "43f03df8-2d23-81ae-ac16-eed62b25dfd6",
+      "title": "消息称京东拟 20-30 亿元注资追觅：部分可转债、部分可能是货款",
+      "summary": "IT之家 12 月 23 日消息，京东集团 22 日发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。晚点 LatePost 今日发文，从接近交易的人士处获悉，京东预计按约 50 亿元投前估值，投资 20-30 亿元。20-30 亿元相当于追觅 2025 年时一个多月的营收额。京东给追觅的 TS（投资意向书）已签，整体尽职调查也已完成。双方还在商谈后续具体投资金额、估值和持股比例，投资形式可能一部分是可转债，一部分是折价采购库存商品。据悉，京东预计在 12 月 31 日前以可转债形式先给追觅提供一笔钱，帮助它争取恢复生产和备货的时间。目前，京东已经折价采购了一批追觅的库",
       "source": "IT之家",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/150.htm"
+      "link": "https://www.ithome.com/1/046/552.htm"
     },
     {
-      "id": "43f03df8-2d23-8138-ad27-f387af583c68",
-      "title": "京东上线追觅清仓专题页，宣传“历史最低”",
-      "summary": "IT之家 12 月 23 日消息，京东集团 12 月 22 日发布关于助力追觅科技纾困发展的声明。京东集团方面表示，公司决定向追觅科技注资，恢复经营的连续性。据界面新闻报道，京东 App 上线“追觅年终清仓”页面，宣传“历史最低”、“速来抢购”。多位追觅员工表示，京东此次出手有两方面的考量，一是利用自身的渠道优势，通过低价促销帮助追觅消化库存，加快资金回笼，二是看中追觅在海外积累的品牌及渠道资源，与京东正在加速推进的海外零售业务形成互补。IT之家查询发现，京东 App 的家电家居版块上线了“追觅放价”专区，追觅旗下扫地机器人、空气炸锅、吹风机、洗地机、空调、耳机、戒指等产品均在促销名单中，追觅",
-      "source": "IT之家",
+      "id": "43f03df8-2d23-8148-97c2-c80d62d73002",
+      "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
+      "summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
+      "source": "Wired",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/147.htm"
+      "link": "https://www.wired.com/story/best-unlimited-phone-plans/"
     },
     {
-      "id": "43f03df8-2d23-81bc-aa3f-eec8fc509983",
-      "title": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”",
-      "summary": "IT之家 12 月 23 日消息，科技媒体 Wccftech 昨日（12 月 22 日）发布博文，报道称哈佛大学研究员 Haoxuan Tang（暂未查询到中文姓名）联合发布技术审计报告，反驳 Anthropic 公司 Claude 猜想（Claude Conjectures）目录中的第 163 号假说。IT之家查询公开资料，Anthropic 于 12 月 17 日发布 Claude Conjectures 开放目录，用于收录由 AI 生成、有证据支持但尚未经实验证实的生物学猜想，并配套最高 1 亿美元（IT之家注：现汇率约合 6.71 亿元人民币）的验证资助。其中第 163 号假说聚焦细菌",
-      "source": "IT之家",
+      "id": "43f03df8-2d23-810a-82ed-d96e2bd70367",
+      "title": "Your next CMO may already be on the payroll",
+      "summary": "Internal promotions accounted for 58% of the CMO appointments Russell Reynolds Associates tracked at public companies through September this year.",
+      "source": "Business Insider",
       "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/146.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81e0-9941-ce0924dcb884",
-      "title": "AI 威胁华尔街职场新人饭碗，银行考虑削减分析师招聘规模",
-      "summary": "IT之家 12 月 23 日消息，据《商业内幕》当地时间 22 日报道，AI 对华尔街职场新人饭碗的威胁越来越大。AI 平台 Rogo 提供的调查数据显示，越来越多的银行高管预计，未来几年银行招收的分析师会越来越少。而这一预测的背景，是越来越多原本交给华尔街新人的工作开始由 AI 接手。Rogo 的合作伙伴包括投行、私募股权投资公司等 500 多家金融机构。11 月，Rogo 对 20 家头部投行的运营和技术高管展开调查，结果显示，超过 70% 的受访者预计，今后每批新招的分析师人数将减少。5 月持这一看法的受访者仅占三分之一。高管们看淡分析师招聘前景的同时，使用 AI 的资深员工也越来越多。",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/141.htm"
-    },
-    {
-      "id": "43f03df8-2d23-8137-87fb-c4337e0b1fb9",
-      "title": "海信预热 CES 2027：全球首发多基色 Mini LED 技术，RGBC 从背板扩展至面板",
-      "summary": "IT之家 12 月 23 日消息，海信 (Hisense) 近日宣布将在 CES 2027 上全球首发多基色 RGB-Mini LED 技术，将 RGBC 四基色技术同时应用于发光背光与成像面板。海信今年在标准 RGB-Mini LED 的基础上向 RGB 背光中引入了第四种发光芯片，补充天青色 (Cyan) 色彩，提升色彩还原度。而在 SID 显示周 2026 上，海信首次展示了 RGBC 背光 + 面板的技术样品，从硬件底层完成了多基色显示的全链路重构。来到 CES 2027，海信将举行名为“色彩飞跃”(The Next Leap in Color) 的全球技术发布会，实现多基色 RGB-",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/103.htm"
-    },
-    {
-      "id": "43f03df8-2d23-8185-b042-ff6d2bc3532f",
-      "title": "明天预售、明年 1 月 8 日上市，2027 款极氪 001《蝙蝠侠》联名车型官宣",
-      "summary": "IT之家 12 月 23 日消息，今天（23 日）上午，极氪通过官微宣布，2027 款极氪 001 将提供《蝙蝠侠》联名车型，并放出新车细节部分的预告。IT之家从预告中获悉，新车将提供蝙蝠侠主题的门板图案、仪表背景、迎宾灯及车载 Eva 助手。而在本月早些时候，极氪宣布 2027 款极氪 001 将于 12 月 24 日开启预售，展车同步到店；明年 1 月 8 日正式上市并即刻交付，全系标配 900V 兆瓦智充。此前的工信部申报信息显示，新车长宽高分别为 4977mm/5029mm×1999mm×1545mm/1533mm，轴距为 3005mm，选装空气悬架时车高为 1533mm，对应轮胎规格",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/100.htm"
-    },
-    {
-      "id": "43f03df8-2d23-8197-a2bc-ddf3c1d33de2",
-      "title": "Model 3 撞半挂车致驾驶员死亡，特斯拉再因 Autopilot 致命车祸被起诉",
-      "summary": "IT之家 12 月 23 日消息，据路透社当地时间 12 月 22 日报道，美国伊利诺伊州一名医生去年在车祸中身亡，其家属已起诉特斯拉，指控该公司的驾驶辅助系统在检测到一辆半挂卡车横穿车辆行驶路线后，既未向驾驶员发出警告，也未采取自动制动措施。这是近年来特斯拉因涉及 Autopilot 辅助驾驶系统的交通事故而面临的又一起非正常死亡民事诉讼。Autopilot 可在驾驶员监督下，控制车辆在高速公路车道内转向、加速和制动。根据提交至伊利诺伊州威尔县巡回法院的诉状，2025 年 5 月 15 日，来自皮奥里亚市的 44 岁肾脏科医生赛义德 · 伊玛目（Syed Imam）驾驶一辆开启了 Autop",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/099.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81f4-b8ae-d15e5eab7f32",
-      "title": "揭秘 Anthropic“育儿经”：精筛 Claude AI 训练数据，专防它对东家产生敌意",
-      "summary": "IT之家 12 月 23 日消息，科技媒体 The Decoder 昨日（12 月 22 日）发布博文，报道称根据 Anthropic 在其系统卡片中披露的细节，训练数据过滤类别包含“可能导致 Claude 与 Anthropic 对立的内容”。IT之家注：系统卡片（System Card）是 AI 公司随模型发布的一份技术说明文档，用来公开模型的能力、训练方式、安全测试结果和已知局限。根据系统卡片显示，Anthropic 在筛选训练数据时，专门设了一个类别，叫“可能导致 Claude 与 Anthropic 对立的内容”。在训练 AI 模型过程中，训练数据就像它要读的书，读什么、不读什么，会",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/097.htm"
-    },
-    {
-      "id": "43f03df8-2d23-8121-add8-d04add67fc07",
-      "title": "上海将发放词元补贴，出台一揽子政策支持 OPC（初创微型企业）创新创业",
-      "summary": "IT之家 12 月 23 日消息，上海市政府办公厅今天（23 日）发布《关于加快人工智能驱动创新创业生态建设的实施意见》，上海市经济信息化委同步印发“沪十条”配套措施。据了解，随着大模型与各类 AI 工具能力不断成熟，“超级个体”凭借对行业的深度理解和 AI 工具调用编排能力，让极小团队实现产品研发到市场运营全流程管理成为可能，OPC（初创微型企业）正不断涌现，成为创新创业新形态。此次政策的核心导向之一，是将更多政策服务、要素资源向社区汇聚，做强社区这个主阵地。据IT之家了解，具体来看，重点从四个方面发力：一是分类推进 OPC 社区建设。支持社区聚焦细分赛道差异化、专业化发展，发挥优质企业、平",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/096.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81f6-ab12-db05cd487c47",
-      "title": "加速进化 BOOSTER 1 人形机器人亮相：身高 95cm，全身 23 个自由度",
-      "summary": "IT之家 12 月 23 日消息，加速进化 BOOSTER 1 人形机器人今日官宣开启预售，预售定金 99 元可抵 4,099 元。BOOSTER 1 是一款定位家庭陪伴与日常互动的人形机器人，采用圆润织物机身，身高 95cm，重量 15kg，全身拥有 23 个自由度。BOOSTER 1 配备拟态表情屏、双目相机感知，拥有家庭成员专属记忆，支持陪伴式牵引跟随，可主动避障。根据视频演示，BOOSTER 1 支持自主充电，所配套的充电桩采用类似座位的造型，机器人可以坐上去充电。BOOSTER 1 人形机器人的具体定价暂未公布，IT之家将关注后续发售信息。",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/094.htm"
-    },
-    {
-      "id": "43f03df8-2d23-819e-83cc-fc98d5b14d6d",
-      "title": "玩出梦想新一代 PCVR 头显 CES 2027 首次公开展示，双目 2.5K Micro OLED",
-      "summary": "IT之家 12 月 23 日消息，玩出梦想 (PLAY FOR DREAM) 当地时间本月 22 日宣布，其新一代 PCVR 头显 PLAY FOR DREAM 4 将在 CES 2027 首次公开展示。IT之家了解到，PLAY FOR DREAM 4 采用分体式设计，头显主体以 DisplayPort 直连 PC，这一设计使得主体质量仅有 150g，保障了长时间使用时的舒适度。PLAY FOR DREAM 4 配备一对 2560×2560 Micro OLED 微显示器，拥有 102° 水平 FOV、93° 垂直 FOV，兼容多种空间视频格式。其集成 12 个摄像头、5 个 IMU 传感器、",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/093.htm"
-    },
-    {
-      "id": "43f03df8-2d23-812c-a221-f49074416899",
-      "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-      "source": "少数派",
-      "publishTime": "2026-12-23",
-      "link": "https://sspai.com/post/120623"
-    },
-    {
-      "id": "43f03df8-2d23-816d-bd98-eeca040dcf2c",
-      "title": "Anthropic Claude 5.6 取消格式保证，AI 失败请求照样扣你的钱",
-      "summary": "IT之家 12 月 23 日消息，科技媒体 Notebookcheck 昨日（12 月 22 日）发布博文，报道称 Anthropic 近日更新了结构化输出（Structured Outputs）文档，Claude 5.6 不再保证 JSON 输出，失败的请求照样收费。根据文档表述，在 Claude 5.5 后续模型上，输出可能无法匹配开发者预设的模式。该变化从 Claude 5.6 系列模型开始，暂不影响 Claude 5.5、Fable 5.2 和 Mythos Preview 模型。IT之家注：结构化输出是大模型 API 的一项功能，让模型严格按开发者给定的模式（Schema）生成内容，",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/092.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81e5-b2f3-d6df8f458e01",
-      "title": "谷歌 DeepMind 推出内置安全监督智能体，可减少三分之二提示词注入攻击",
-      "summary": "IT之家 12 月 23 日消息，第三方评估显示，在现有防护措施的基础上启用谷歌 DeepMind 的内置安全监督智能体，可使自主智能体遭受的提示词注入攻击减少约三分之二。当地时间 21 日，谷歌 DeepMind 网络安全与 AI 研究人员普什米特 · 科利和拉卢卡 · 阿达 · 波帕通过博文指出，“静态安全规则很难应对开放式任务，单靠 AI 监控，AI 本身也可能上当。因此，保护智能体需要多种手段配合，既要使用基于规则的代码和安全工具，也要按需引入 AI 推理。”这款安全监督智能体在内部部署后，谷歌将通过 Antigravity 的自动模式逐步向用户开放。AI 智能体在企业中迅速普及。市场",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/091.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81ac-9766-e307f265eaab",
-      "title": "问世 40 年，任天堂《塞尔达传说》系列全球累计销量突破 1.63 亿份",
-      "summary": "IT之家 12 月 23 日消息，据外媒 Nintendo Life 报道，任天堂昨日正式公布了《塞尔达传说》真人电影的首支预告片。尽管官方此前表示此次直面会不会公布任何游戏相关消息，但还是有一项游戏销量数据随之曝光。索尼在《塞尔达传说》真人电影官方网站的影片简介中，披露了该系列游戏的最新累计销量。自 1986 年首部作品问世以来，《塞尔达传说》系列游戏全球累计销量已突破 1.63 亿份。今年恰逢《塞尔达传说》系列诞生 40 周年，作为庆祝活动的一部分，任天堂于 11 月 5 日推出了 Switch 2 独占游戏《塞尔达传说：时之笛》重制版。该作发售仅 4 天，全球销量便突破 520 万份，创",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/090.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81e2-82b5-cef44194b1bc",
-      "title": "Anthropic 被测出 AI 监控漏洞：861 次模拟攻击 0 人工预警，智能体甚至害怕被发现作弊",
-      "summary": "IT之家 12 月 23 日消息，非营利 AI 安全评估机构 METR 于当地时间 12 月 22 日发布报告，2026 年 10 月 8 日至 12 月 11 日期间，两名 METR 研究人员被派驻到 Anthropic，以评估内部智能体能否在未被 Anthropic 的安全与监督机制拦截的情况下造成严重损害。根据 METR 获得的内部数据，包括数亿条智能体记录文本、很大一部分内部代码库以及大量内部文档、十余名员工的访谈，在 861 次模拟攻击中，仅有约 2% 进入人工复核环节，最终没有一次被人工审核员标记为可疑事件。METR 对 Anthropic 的生产监控流程进行了端到端红队演练（IT",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/089.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81eb-8815-f15fc5587219",
-      "title": "佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行",
-      "summary": "IT之家 12 月 23 日消息，佰维 (Biwin) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费电子展上带来其首款 AI SSD 产品 M350A。这一固态硬盘“旨在帮助用户在本地 PC 上运行更大型的 AI 模型”，应具备将存储在 DRAM 层的 LLM 推理数据卸载到 NAND 层的能力。M350A 采用 PCIe Gen4 ×4 接口，支持 NVMe 2.0 协议，顺序读写分别至高可达 7400MB/s 和 6600MB/s，提供 1TB 和 2TB 版本。与 M350A 一道亮相的新品还有 DS100 \"transparent surprise\"。从名称上来看该",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/088.htm"
-    },
-    {
-      "id": "43f03df8-2d23-814a-bd57-f2d10bfa46f9",
-      "title": "微博 CEO 王高飞公开吐槽：Claude 这家公司真是太坏了",
-      "summary": "IT之家 12 月 23 日消息，新浪微博 CEO 王高飞（@来去之间）昨日（12 月 22 日）发布微博，公开吐槽 Claude 背后公司 Anthropic“太坏了”，并质疑其针对中文输入进行“降智”处理。IT之家附上微博内容如下：Claude 这家公司真是太坏了，前俩月听说他们开始针对中文输入做降智，这次 11 月份的一些账单和报销单，处理的时候用 opus 跑的同时，也让 DeepSeek 跑了一遍，结果数据差了 15%～～我把 DeepSeek 的结果扔给 Claude 复核，丫倒是迅速认错，说用错了一个正则表达式，但是一共才 10 多个账单文件，居然都能出这种错误。。。王高飞还转发",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/087.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81d8-a2bc-cd2e40496c7f",
-      "title": "我国最长海底公路隧道：青岛胶州湾第二海底隧道服务隧道顺利贯通",
-      "summary": "IT之家 12 月 23 日消息，据央视新闻报道，我国最长海底公路隧道 —— 山东青岛胶州湾第二海底隧道服务隧道今天（23 日）完成最后一段爆破任务，实现贯通，为主线隧道全面贯通奠定基础。青岛胶州湾第二海底隧道是世界上建设规模最大、长度最长、综合实施难度最高的海底道路隧道（IT之家注：第一条胶州湾隧道于 2011 年开通，长度 7.8 公里）。服务隧道宽 8.7 米、高 8.6 米，是整条隧道施工期的“先行通道”，承担超前地质探察、通风、排水、出渣和物料运输任务，建成后将成为隧道通风、应急救援和养护作业的专用通道。胶州湾第二海底隧道由青岛国信集团投资建设、中铁二局等 6 家单位施工，采用“双主",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/085.htm"
-    },
-    {
-      "id": "43f03df8-2d23-8130-87d8-d68d1bca0967",
-      "title": "微软 XBOX 大规模宕机超 6 小时，玩家吐槽连《GTA 6》单人游戏都玩不了",
-      "summary": "IT之家 12 月 23 日消息，微软旗下 XBOX 网络服务当地时间周二出现大规模故障，导致大量玩家无法登录账户，就连《GTA 6》等热门游戏的单人模式也受到影响。IT之家注意到，XBOX 最早于美东时间 12 月 22 日凌晨 5 时 30 分（北京时间 12 月 22 日 18 时 30 分）确认出现故障。除了无法登录账户外，部分已经登录的用户也可能遭遇掉线。XBOX 支持网站一度显示问题即将解决，但到了美东时间上午 9 时 54 分（北京时间当晚 22 时 54 分），服务状态却变成了“解决问题所需的时间比预期更长”。直到美东时间 12 月 22 日上午 11 时 58 分（北京时间 ",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/084.htm"
-    },
-    {
-      "id": "43f03df8-2d23-813e-9352-cda1b43a397d",
-      "title": "三星 Galaxy 手机测试新 AI 技能：读懂聊天记录，自动完成订餐厅全流程",
-      "summary": "IT之家 12 月 23 日消息，科技媒体 SamMobile 昨日（12 月 22 日）发布博文，通过挖掘 One UI 9.5 Beta 测试版，发现三星酝酿升级 Galaxy AI 技能，强化主动协助体验，有望从“给出下一步建议”升级为“轻点一下，直接替用户完成操作”。IT之家援引博文介绍，根据挖掘代码信息，三星计划升级情境感知功能 Now Nudge，该功能根据用户正在做的事给出快捷操作建议，帮用户更快完成任务。在最新 One UI 9.5 版本中，Now Nudge 融合谷歌和三星的技能，会调用 Gemini 分析通知等内容，推断用户接下来可能要做什么，并给出快捷入口；此外三星的个人",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/083.htm"
-    },
-    {
-      "id": "43f03df8-2d23-8132-a060-ed18244c78ef",
-      "title": "涉嫌存在 AI 作弊，美国一数学竞赛宣布重赛",
-      "summary": "IT之家 12 月 23 日消息，据央视新闻今日报道，美国教育界近日出现多例借助人工智能在竞赛和考试中作弊的案例。据美国方面 22 日消息，美国一项著名的高中生数学竞赛因选手涉嫌存在作弊行为而被迫宣布重赛。在麻省理工举行的女子数学奖竞赛是美国最具影响力的女子数学竞赛之一，每年邀请近 300 名在美国数学协会举办的数学竞赛中的佼佼者参加，优胜者不但可获得丰厚奖金，也可在申请进入麻省理工、斯坦福等顶尖理工科院校时获得申请优势。然而，2026 年的这一竞赛成绩公布后引发诸多质疑，包括优胜者整体成绩较上一年水平大幅提升，排名前 10 的选手缺少足够的竞赛记录，有选手被质疑在考试期间多次、长时间使用洗手",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/082.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81c9-9496-f1c84f3246df",
-      "title": "AOC AGP257FK6 显示器正式上线：24.5\" FHD 620Hz，防眩抗反防指纹",
-      "summary": "IT之家 12 月 23 日消息，AOC 本月 21 日正式上线了爱攻 AGON 迅猛龙 AGP257FK6 显示器。这一型号此前已被用于 2026CFS 世界总决赛等电竞赛事之中。AGP257FK6 基于 24.5\" 的 Fast IPS 氧化物背板显示面板，拥有双侧入背光，分辨率 FHD (1920×1080)、刷新率 620Hz、灰阶 (GtG) 响应时间低至 0.3ms，覆盖强度达到 3H 的 AG（防眩光）AR（抗反射）AF（防指纹）“3A”镀膜。其 SDR 亮度可达 400nits，静态对比度 1000:1，获得 VESA DisplayHDR 400 认证；色域 99% sRGB",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/081.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81a8-a71e-e0d73e174e5d",
-      "title": "B站 2026 年度弹幕公布：懂你意思",
-      "summary": "IT之家 12 月 23 日消息，哔哩哔哩弹幕网（B站）今日公布了 2026 年度弹幕 —— 懂你意思。自 2017 年起，我们每年都会在年底发布当年最具代表性的年度弹幕。今年为什么是它？请看视频 ↓ 看完记得回来跟我回复“懂你意思”，是的我懂你，你也懂我。在B站总有人懂你意思。今年，“懂你意思”被B站用户发送超过 600 万次，是今年增长最快的弹幕新热词。当弹幕飘过一句“懂你意思”，视频就有了言外之意，所有同频的脑电波都能隔空对上暗号。在鹅腿阿姨事件后，美食 UP 主几年前的鹅腿教学视频被翻出来，大家都懂了什么意思；在福州风味青红酒视频中，当一勺青红酒由绿变红，弹幕里挤满了期待好消息的人；邓",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/080.htm"
-    },
-    {
-      "id": "43f03df8-2d23-8107-8bfd-f0350151d531",
-      "title": "为防范网络攻击，澳大利亚证券监管机构将在圣诞及元旦假期暂停多项在线服务近 12 天",
-      "summary": "IT之家 12 月 23 日消息，据彭博社今日报道，为降低遭受网络攻击的风险，澳大利亚证券和投资委员会（ASIC）将在圣诞节及新年假期期间暂时关闭部分在线服务。ASIC 当地时间周三发布声明称，将于当地时间 12 月 23 日下午 5 时至 2027 年 1 月 4 日上午 9 时（按澳大利亚东部夏令时换算，即北京时间 12 月 23 日下午 2 时至明年 1 月 4 日上午 6 时），暂停在线登记系统、业务门户及各项在线业务办理服务。该机构表示，此举属于预防性措施，旨在减少黑客可利用的攻击入口，降低遭受网络威胁的风险，并保护其系统中存储的信息。ASIC 称，这些措施是根据澳大利亚信号局（AS",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/079.htm"
-    },
-    {
-      "id": "43f03df8-2d23-8133-b94a-d1caf204b7ff",
-      "title": "1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售",
-      "summary": "IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，于 12 月 23 日 10:08 正式开启预售，价格为 1499 元。根据介绍，该耳机设计“宛若海洋之心闪耀耳畔”，拥有鎏光云感 C 形桥，号称全天舒适，自带焦点。京东华为 FreeClip 2 典藏版耳夹耳机 晨曦金 1449 元直达链接这款新品于 6 月 1 日华为 nova 16 系列及全场景新品发布会亮相，采用鎏光宝盒 + 珠宝盒设计，充电舱采用真空镀膜工艺，主打“圆润璀璨”，同时内部空间提升 20%。华为 FreeClip 2 耳夹耳机典藏版先前拥有星海蓝、珠光银",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/078.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81bf-ba04-eea72e7cb737",
-      "title": "中国数学家王虹再获国际大奖：解决三维挂谷猜想，获 2027 年露丝 · 利特尔 · 萨特奖",
-      "summary": "IT之家 12 月 23 日消息，美国数学学会官网 12 月 21 日发文，宣布将 2027 年露丝 · 利特尔 · 萨特奖（2027 Ruth Lyttle Satter Prize）授予中国数学家王虹，以表彰她在调和分析与几何测度理论方面的深远贡献，她与约书亚 · 扎尔（Joshua Zahl）共同解决了三维空间中的挂谷猜想（Kakeya 猜想）。文中称，在过去十年里，王虹已成为她这一代最具影响力的分析学家之一，通过几何洞察与复杂的组合技术的独特融合，多次将长期存在的猜想推向完全证明的范围。对于获得 2027 年露丝 · 利特尔 · 萨特奖，王虹表示：“这是莫大的荣誉。我非常感激我的导师和",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/076.htm"
-    },
-    {
-      "id": "43f03df8-2d23-8148-a96f-cef1bd5235ea",
-      "title": "超频三推出 RP200 显卡供电预警盒，支持六路独立电流监测",
-      "summary": "IT之家 12 月 23 日消息，超频三 (CPS, Pccooler) 昨日宣布推出显卡供电预警盒 RP200。其支持六路独立电流监测、电流失衡预警、声光双重提醒等功能，保障用户 12+4 Pin 供电安全。IT之家了解到，RP200 三维 67×37×25 (mm)，拥有立体条纹黑色机身，集成环形 RGB 灯带，满足 600W 功率通过要求。其通电后即可对各组供电线路进行电流监测，能找出整体负载正常下的个别分路过载，当检测到电流分配不均且单路电流超过 6A 时，RP200 将触发灯环变色 + 蜂鸣器运作的声光预警，提醒用户及时检查显卡供电状态。其正常运行时，灯环处于 RGB 变色状态；灯环",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/075.htm"
-    },
-    {
-      "id": "43f03df8-2d23-8111-b76b-f7d43e7eb73d",
-      "title": "智库警告：若企业用 AI 替代员工，英国未来十年每年或损失 1100 亿英镑税收收入",
-      "summary": "IT之家 12 月 23 日消息，据路透社报道，当地时间 22 日，英国公共政策研究所估计，如果企业用 AI 取代员工，利润又流向海外，未来十年内，英国每年可能因此少收 1,100 亿英镑（IT之家注：现汇率约合 9,440.31 亿元人民币）的税款。该机构认为，英国财政收入高度依赖对劳动收入征税，因而容易受到 AI 普及的冲击。随着 AI 普及，工资在国民收入中的占比可能逐步下降，企业利润的占比则相应上升。公共政策研究所副所长卡斯滕 · 荣格说：“最坏的情况下，AI 可能让英国遭受双重打击。数百万人失去工作，我们能花在学校、医院和其他公共服务上的钱也会少数十亿英镑。”根据公共政策研究所最悲观",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/073.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81b8-a548-d11b590856d2",
-      "title": "英伟达为何不立“太子”？黄仁勋回应称：提拔 1 人，等于打压另外 59 人",
-      "summary": "IT之家 12 月 23 日消息，当地时间 12 月 22 日接受 @NoPriorsPod 采访时候，英伟达首席执行官黄仁勋回应了“英伟达为何不指定接班人”话题。黄仁勋表示英伟达是培养首席执行官（CEO）的组织。不少人对于英伟达都存在误读，认为英伟达的所有决策都出自黄仁勋一人之手，但事实上在很多公司事务上，他麾下管理团队的 60 位高管会各自独立拍板。对于提前指定接班人，黄仁勋表示：指定继承人的问题在于，一旦你选定了继承人，就会打击其它高管的积极性。表面上你只是选了一个人，但你并没有真正抬高谁，反而是把另外 59 个人给“压低”了。IT之家附上完整采访视频如下：",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/074.htm"
-    },
-    {
-      "id": "43f03df8-2d23-81be-b675-db1fbb40f337",
-      "title": "宏碁推出 PE270Xsmipruzx 显示器：5120×2880 72Hz，Calman 色彩认证",
-      "summary": "IT之家 12 月 23 日消息，宏碁 (Acer) 当地时间昨日面向日本市场发布了专业创意显示器 ProDesigner PE270Xsmipruzx。该型号采用一块 27\" IPS 面板，支持 5120×2880 72Hz / 2560×1440 144Hz 双模切换，灰阶 (GtG) 响应时间 4ms；SDR 亮度 400nits、HDR 峰值亮度 600nits，静态对比度 2000:1，获得 VESA DisplayHDR 600 认证。PE270Xsmipruzx 拥有 8bit + FRC 的色深，色域 99% DCI-P3 / 99% Adobe RGB，色偏 ΔE＜1，获得 ",
-      "source": "IT之家",
-      "publishTime": "2026-12-23",
-      "link": "https://www.ithome.com/1/046/072.htm"
+      "link": "https://www.businessinsider.com/companies-promoting-internal-candidates-cmo-russell-reynolds-2026-12"
     }
   ],
   "macroEvents": [
