@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-28 03:00",
+  "updatedAt": "2026-12-28 07:05",
   "news": [
+    {
+      "id": "44303df8-2d23-8176-808d-c27149505e55",
+      "title": "Elizabeth Holmes has a new legal team",
+      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-28",
+      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
+    },
+    {
+      "id": "44303df8-2d23-8170-8adb-ec7129180eb2",
+      "title": "White House Warns Chip Bill Makes Chinese Attack on Taiwan ‘Inevitable’",
+      "summary": "The White House is warning Republican lawmakers that the chip export-control bill Congress passed unanimously makes a Chinese attack on Taiwan “inevitable,” Axios reported Sunday. A text message sent on President Trump’s behalf over the holidays called for an emergency meeting with House and ...",
+      "source": "The Information",
+      "publishTime": "2026-12-28",
+      "link": "https://www.theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable"
+    },
+    {
+      "id": "44303df8-2d23-81b1-bdee-dd9ffb40405d",
+      "title": "Google Bars Gemini From Helping Break Encryption",
+      "summary": "Google DeepMind said Sunday it has started rolling out safeguards on its latest Gemini models, Carbon and Neon, meant to stop people from using them to break widely used forms of encryption software. It will also update its prohibited-use policy to explicitly ban using its models to weaken such ...",
+      "source": "The Information",
+      "publishTime": "2026-12-28",
+      "link": "https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption"
+    },
+    {
+      "id": "44303df8-2d23-81a8-a8d9-f7143f21e0b3",
+      "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+      "summary": "In placing the restrictions on Gemini, Google joins Anthropic and OpenAI, who implemented similar blocks earlier this month.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-28",
+      "link": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12"
+    },
+    {
+      "id": "44303df8-2d23-81d5-a7ee-f5bea50a5a80",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-28",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "id": "44303df8-2d23-8142-99cb-ffd0105d8fa1",
+      "title": "Billionaire investor Michael Moritz says AI startups should expect a funding squeeze next year",
+      "summary": "Michael Moritz said during an interview with Axel Springer CEO Mathias Döpfner that investors will be more discerning with their money in 2027.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-28",
+      "link": "https://www.businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12"
+    },
+    {
+      "id": "44303df8-2d23-8113-9815-d8d16a1a176c",
+      "title": "The Best New Tech and Business Podcasts 2026",
+      "summary": "A good podcast has a few essential elements: It’s novel, chatty and enlightening. And while not every sterling-grade pod has exactly the same ratio of the three, all have a good amount of each. Candidly, a measure of wackiness does wonders, too.",
+      "source": "The Information",
+      "publishTime": "2026-12-28",
+      "link": "https://www.theinformation.com/articles/best-new-tech-business-podcasts-2026"
+    },
+    {
+      "id": "44303df8-2d23-811b-b7ca-d89bb8e812c9",
+      "title": "Elon Musk says SpaceX will donate more shares to Trump Accounts 'as soon as possible'",
+      "summary": "Elon Musk says more American children will be getting SpaceX shares added to their Trump Accounts.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-28",
+      "link": "https://www.businessinsider.com/trump-accounts-elon-musk-spacex-shares-2026-12"
+    },
+    {
+      "id": "44303df8-2d23-811e-94af-fcb8510b7631",
+      "title": "I'm a dad of 8 kids, ages 8 to 27. Raising a large family requires a lot of negotiation.",
+      "summary": "Gregory Downey and his wife have raised eight children with an appreciation for secondhand shopping and giving belongings a new life.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-28",
+      "link": "https://www.businessinsider.com/large-family-eight-kids-thrift-shopping-parenting-2026-12"
+    },
+    {
+      "id": "44303df8-2d23-812a-ab73-d443fc9e4c59",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-28",
+      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+    },
+    {
+      "id": "44303df8-2d23-8118-a1b4-ffffb7d1efeb",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch",
+      "publishTime": "2026-12-28",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "id": "44303df8-2d23-8173-b31b-c852e85a8887",
+      "title": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+      "summary": "Geoffrey Hinton says humanity could soon face a large-scale crisis as AI models become smarter and more efficient.",
+      "source": "Business Insider",
+      "publishTime": "2026-12-28",
+      "link": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12"
+    },
     {
       "id": "44303df8-2d23-8170-8827-ed06e6da0782",
       "title": "Epic 喜加一：《纪念碑谷 3》游戏免费领取",
@@ -304,102 +400,6 @@
       "source": "Wired",
       "publishTime": "2026-12-27",
       "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/"
-    },
-    {
-      "id": "44303df8-2d23-81b7-ac96-d314c513708f",
-      "title": "荣耀 800 与 800 Pro Max 现身数据库，数字系列首迎 Pro Max 标识",
-      "summary": "IT之家 12 月 27 日消息，GSMA IMEI 数据库 12 月 21 日登记两款荣耀新机，登记主体为 Honor Device Company Limited，面向海外市场：HONOR 800（LIN-NX9）与 HONOR 800 Pro Max（LNP-NX9）。据数据库截图记录，两条登记仅列出品牌、机型名称与型号信息，未披露处理器、屏幕、影像、电池容量、快充等参数，外观配色、材质与机身厚度重量也未公布。媒体按型号后缀推测，NX9 对应荣耀国际版本；参考荣耀 600 Pro 国际型号为 VKP-NX9，荣耀国行机型型号通常以 AN00 结尾。IT之家注意到，荣耀数字系列此前主要为基",
-      "source": "IT之家",
-      "publishTime": "2026-12-27",
-      "link": "https://www.ithome.com/1/048/222.htm"
-    },
-    {
-      "id": "44303df8-2d23-810b-8577-db9aa70f0b49",
-      "title": "How Anthropic CEO Dario Amodei uses Claude to make company decisions",
-      "summary": "\"It helps me to see through my own biases, the things I might miss because I'm looking through a cloudy lens,\" Anthropic CEO Dario Amodei said.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-27",
-      "link": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions-2026-12"
-    },
-    {
-      "id": "44303df8-2d23-8195-b561-e7236554bef9",
-      "title": "欧盟拒绝在前沿 AI 竞赛中向中美认输，应用、模型双线发力",
-      "summary": "IT之家 12 月 27 日消息，据英国《金融时报》当地时间 12 月 27 日报道，在全球最先进人工智能模型的研发竞赛中，越来越多的欧洲政策制定者和科技企业不愿就此向美国和中国认输。欧盟委员会负责技术主权事务的执行副主席亨娜 · 维尔库宁（Henna Virkkunen）今年 11 月接受《金融时报》采访时表示，欧洲参与这场竞争的紧迫性前所未有，必须加快自主模型的研发，避免完全依赖欧盟以外的国家。不过，欧洲开发者与美国科技巨头之间仍存在明显差距，后者正投入巨额资金建设算力基础设施、研发能力更强的 AI 模型。欧洲政策研究中心的安德烈亚 · 伦达（Andrea Renda）认为，欧洲短期内仍需",
-      "source": "IT之家",
-      "publishTime": "2026-12-27",
-      "link": "https://www.ithome.com/1/048/220.htm"
-    },
-    {
-      "id": "44303df8-2d23-81f8-89c8-c47e19b3c5f2",
-      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
-      "source": "Wired",
-      "publishTime": "2026-12-27",
-      "link": "https://www.wired.com/story/best-air-quality-monitors/"
-    },
-    {
-      "id": "44303df8-2d23-817d-abf2-d063381e737b",
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-      "source": "Wired",
-      "publishTime": "2026-12-27",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
-    },
-    {
-      "id": "44303df8-2d23-819e-aac4-f3e6930ce47f",
-      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
-      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
-      "source": "Wired",
-      "publishTime": "2026-12-27",
-      "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/"
-    },
-    {
-      "id": "44303df8-2d23-8124-9d1d-f38c4ee5e755",
-      "title": "2027 款九号 N3 系列电动摩托车发布，首发 4399 元起",
-      "summary": "IT之家 12 月 27 日消息，九号公司今日发布了 2027 款九号 N3 系列电摩，九号 N3 80 新品首发价 4399 元起，九号 N3 90 新品首发价 4899 元起，12 月 27 日 19:00 正式开启新品预约。据介绍，新品最大功率 2300W，极速可达 55km/h，配备 40L 大座桶及 400mm × 400mm 大踏板，同时标配挂钩与双手套箱；升级 M 系高强度围栏式车架，纵向刚度为 54N/mm，扭转刚度为 340N·m/deg；采用 745mm 座高及 125° 斜踏设计，适配不同身高用户；搭载 RideyFUN 智驾系统。IT之家注意到，官方还公布了全新九号 N",
-      "source": "IT之家",
-      "publishTime": "2026-12-27",
-      "link": "https://www.ithome.com/1/048/219.htm"
-    },
-    {
-      "id": "44303df8-2d23-8184-99ab-c7a47a287b39",
-      "title": "The words that defined tech's bonkers 2026",
-      "summary": "Robots running around, AI threatening our jobs (or giving us abundance?), and some AI slop! Here are the words that described our tech-filled 2026.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-27",
-      "link": "https://www.businessinsider.com/words-define-tech-this-year-2026-12"
-    },
-    {
-      "id": "44303df8-2d23-8120-98c4-d9e9e898aa29",
-      "title": "An investment bank flags 9 tech stocks to buy in a ‘make-or-break year’ for the AI trade",
-      "summary": "William Blair laid out its top tech stock picks for 2027 as it eyes another potentially volatile year for the AI trade.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-27",
-      "link": "https://www.businessinsider.com/ai-tech-stocks-to-buy-in-2027-rbrk-amzn-2026-12"
-    },
-    {
-      "id": "44303df8-2d23-8102-b8df-d8346f550f4e",
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "source": "Wired",
-      "publishTime": "2026-12-27",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
-    },
-    {
-      "id": "44303df8-2d23-8146-baff-d98cc13615c0",
-      "title": "Climate Change Is Coming for Your Cup of Coffee",
-      "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
-      "source": "Wired",
-      "publishTime": "2026-12-27",
-      "link": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/"
-    },
-    {
-      "id": "44303df8-2d23-81a6-89d1-e39a9e32dcbc",
-      "title": "I spent 28 hours in Emirates Premium Economy. The food tasted restaurant-quality, but I was surprised WiFi cost extra.",
-      "summary": "The cabin is elegant, dining is elevated, and there is more than enough space to stretch out. It was easily distinguishable from coach.",
-      "source": "Business Insider",
-      "publishTime": "2026-12-27",
-      "link": "https://www.businessinsider.com/flew-emirates-premium-economy-cabin-review-long-haul-2026-11"
     }
   ],
   "macroEvents": [
